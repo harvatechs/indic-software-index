@@ -54,7 +54,15 @@ const el = {
   drawerTitle: document.getElementById("drawer-title"),
   drawerSubtitle: document.getElementById("drawer-subtitle"),
   drawerBody: document.getElementById("drawer-body"),
-  drawerClose: document.getElementById("drawer-close")
+  drawerClose: document.getElementById("drawer-close"),
+  compTabs: document.getElementById("comp-tabs"),
+  compBody: document.getElementById("comp-body")
+};
+
+const compState = {
+  data: null,
+  activeMatchupId: "communication",
+  sortBy: "total"
 };
 
 function initTheme() {
@@ -506,9 +514,161 @@ function bindEvents() {
   });
 }
 
+async function loadCompetitionIndex() {
+  try {
+    const resp = await fetch("competition-index.json");
+    if (!resp.ok) throw new Error("Failed to load competition-index.json");
+    compState.data = await resp.json();
+    renderCompetitionIndex();
+  } catch (err) {
+    el.compBody.replaceChildren(createNode("p", "results-meta", err.message));
+  }
+}
+
+function calcTotalScore(entry, dimensions) {
+  const sum = dimensions.reduce((acc, d) => acc + (entry.scores[d.key] || 0), 0);
+  return Math.round((sum / (dimensions.length * 10)) * 100);
+}
+
+function renderCompetitionIndex() {
+  if (!compState.data) return;
+  const matchups = compState.data.matchups || [];
+  const active = matchups.find((m) => m.id === compState.activeMatchupId) || matchups[0];
+  if (!active) return;
+
+  el.compTabs.replaceChildren();
+  for (const m of matchups) {
+    const btn = createNode("button", "pill", m.label);
+    btn.type = "button";
+    btn.setAttribute("role", "tab");
+    btn.setAttribute("aria-selected", m.id === active.id ? "true" : "false");
+    btn.setAttribute("aria-pressed", m.id === active.id ? "true" : "false");
+    btn.addEventListener("click", () => {
+      compState.activeMatchupId = m.id;
+      compState.sortBy = "total";
+      renderCompetitionIndex();
+    });
+    el.compTabs.appendChild(btn);
+  }
+
+  el.compBody.replaceChildren();
+
+  // Summary + Opportunity bar
+  const summaryBar = createNode("div", "comp-summary-bar");
+  const summaryText = createNode("div");
+  summaryText.appendChild(createNode("strong", "", active.summary));
+  summaryText.appendChild(createNode("p", "comp-subtitle", active.opportunity));
+  summaryBar.appendChild(summaryText);
+
+  const gapLink = createNode("a", "btn btn-primary", "Contribute via Gap Issue");
+  gapLink.href = active.gap_issue;
+  gapLink.target = "_blank";
+  gapLink.rel = "noopener noreferrer";
+  summaryBar.appendChild(gapLink);
+  el.compBody.appendChild(summaryBar);
+
+  // Leaderboard & Matrix Table
+  const tableWrap = createNode("div", "comp-table-wrap");
+  const table = createNode("table", "comp-table");
+
+  const thead = createNode("thead");
+  const headRow = createNode("tr");
+  headRow.appendChild(createNode("th", "", "Rank"));
+  headRow.appendChild(createNode("th", "", "Product"));
+
+  const totalTh = createNode("th");
+  const totalBtn = createNode("button", "comp-sort-btn", "Index Score (/100)");
+  totalBtn.type = "button";
+  totalBtn.addEventListener("click", () => {
+    compState.sortBy = "total";
+    renderCompetitionIndex();
+  });
+  totalTh.appendChild(totalBtn);
+  headRow.appendChild(totalTh);
+
+  for (const dim of active.dimensions) {
+    const th = createNode("th");
+    const sBtn = createNode("button", "comp-sort-btn", dim.label);
+    sBtn.type = "button";
+    sBtn.addEventListener("click", () => {
+      compState.sortBy = dim.key;
+      renderCompetitionIndex();
+    });
+    th.appendChild(sBtn);
+    headRow.appendChild(th);
+  }
+  thead.appendChild(headRow);
+  table.appendChild(thead);
+
+  const sortedEntries = [...active.entries].sort((a, b) => {
+    if (compState.sortBy === "total") {
+      return calcTotalScore(b, active.dimensions) - calcTotalScore(a, active.dimensions);
+    }
+    return (b.scores[compState.sortBy] || 0) - (a.scores[compState.sortBy] || 0);
+  });
+
+  const tbody = createNode("tbody");
+  sortedEntries.forEach((entry, idx) => {
+    const tr = createNode("tr");
+    tr.appendChild(createNode("td", "score-num", `#${idx + 1}`));
+
+    const nameTd = createNode("td");
+    if (entry.software_id && state.softwareById.has(entry.software_id)) {
+      const linkBtn = createNode("button", "comp-sort-btn", entry.name);
+      linkBtn.type = "button";
+      linkBtn.style.fontWeight = "700";
+      linkBtn.style.textDecoration = "underline";
+      linkBtn.addEventListener("click", () => openDrawer(entry.software_id));
+      nameTd.appendChild(linkBtn);
+    } else {
+      const strong = createNode("strong", "", entry.name);
+      nameTd.appendChild(strong);
+    }
+    const originRow = createNode("div", "sw-meta-row");
+    originRow.style.marginTop = "4px";
+    originRow.appendChild(createNode("span", entry.indigenous ? "badge badge-foss" : "badge", entry.origin));
+    nameTd.appendChild(originRow);
+    tr.appendChild(nameTd);
+
+    const totalScore = calcTotalScore(entry, active.dimensions);
+    tr.appendChild(createNode("td", "comp-total", `${totalScore}/100`));
+
+    for (const dim of active.dimensions) {
+      const val = entry.scores[dim.key] || 0;
+      const td = createNode("td");
+      const cell = createNode("div", "score-cell");
+      cell.appendChild(createNode("span", "score-num", `${val}/10`));
+      const track = createNode("div", "score-bar-track");
+      const fill = createNode("div", entry.indigenous ? "score-bar-fill indigenous" : "score-bar-fill");
+      fill.style.width = `${val * 10}%`;
+      track.appendChild(fill);
+      cell.appendChild(track);
+      td.appendChild(cell);
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  tableWrap.appendChild(table);
+  el.compBody.appendChild(tableWrap);
+
+  // Constructive Strengths & Growth Areas
+  const notesGrid = createNode("div", "comp-cards");
+  for (const entry of sortedEntries) {
+    const card = createNode("article", "comp-note-card");
+    card.appendChild(createNode("h4", "", `${entry.name} — ${entry.origin}`));
+    card.appendChild(createNode("p", "", `Strength: ${entry.strength}`));
+    card.appendChild(createNode("p", "", `Scale opportunity: ${entry.growth_area}`));
+    notesGrid.appendChild(card);
+  }
+  el.compBody.appendChild(notesGrid);
+  el.compBody.appendChild(createNode("p", "results-meta", compState.data.note));
+}
+
 async function init() {
   initTheme();
   bindEvents();
+  loadCompetitionIndex();
 
   try {
     const data = await fetchIndexJson();

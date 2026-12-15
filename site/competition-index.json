@@ -1,0 +1,240 @@
+{
+  "version": "1.0.0",
+  "note": "Editorial capability benchmarks for innovators. Maintained solely for the website roadmap and separate from verified origin records in dist/index.json.",
+  "matchups": [
+    {
+      "id": "communication",
+      "label": "Messaging & Communication",
+      "gap_issue": "https://github.com/harvatechs/indic-software-index/issues/9",
+      "summary": "Comparing indigenous messaging platforms against global benchmarks across privacy, openness, multi-device reach, and Indian-language usability.",
+      "opportunity": "Key areas for Indian contributors and product teams: verifiable end-to-end encryption audits, native Linux/macOS/Windows desktop parity, and open-protocol federation (Matrix/ActivityPub/Beckn-style interoperability).",
+      "dimensions": [
+        { "key": "e2ee", "label": "E2E Encryption & Privacy" },
+        { "key": "openness", "label": "Open Source / Open Protocol" },
+        { "key": "multiplatform", "label": "Desktop & Web Parity" },
+        { "key": "indic_ux", "label": "Indian Language & Low-Bandwidth UX" },
+        { "key": "ecosystem", "label": "Ecosystem Scale & Bots/API" }
+      ],
+      "entries": [
+        {
+          "name": "Arattai",
+          "origin": "India (Zoho)",
+          "indigenous": true,
+          "software_id": "arattai",
+          "scores": { "e2ee": 7, "openness": 4, "multiplatform": 7, "indic_ux": 9, "ecosystem": 6 },
+          "strength": "Clean low-bandwidth calling, domestic data hosting, and zero-ad consumer experience.",
+          "growth_area": "Public cryptographic audit, open federation protocols, and richer bot/developer APIs."
+        },
+        {
+          "name": "Sandes",
+          "origin": "India (NIC)",
+          "indigenous": true,
+          "software_id": "sandes",
+          "scores": { "e2ee": 8, "openness": 3, "multiplatform": 7, "indic_ux": 7, "ecosystem": 5 },
+          "strength": "Government-hosted sovereign infrastructure and native e-Gov workflow integration.",
+          "growth_area": "Broader public developer SDKs and open-source client transparency."
+        },
+        {
+          "name": "Signal",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "e2ee": 10, "openness": 9, "multiplatform": 9, "indic_ux": 6, "ecosystem": 5 },
+          "strength": "Gold-standard audited open-source E2EE protocol and minimal metadata retention.",
+          "growth_area": "Decentralized server federation and lighter regional-language onboarding."
+        },
+        {
+          "name": "Telegram",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "e2ee": 6, "openness": 6, "multiplatform": 10, "indic_ux": 7, "ecosystem": 10 },
+          "strength": "Fast multi-device sync, large group/channel architecture, and rich Bot API.",
+          "growth_area": "Default E2EE for all chats and open server code."
+        },
+        {
+          "name": "WhatsApp",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "e2ee": 9, "openness": 2, "multiplatform": 9, "indic_ux": 9, "ecosystem": 9 },
+          "strength": "Ubiquitous reach across India, Signal-protocol E2EE, and business/payments integration.",
+          "growth_area": "Proprietary closed ecosystem and lack of protocol interoperability."
+        }
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "label": "API Clients (Developer Tools)",
+      "gap_issue": "https://github.com/harvatechs/indic-software-index/issues/10",
+      "summary": "Comparing Indian open-source API clients against global incumbents on Git-native workflows, licensing, and extensibility.",
+      "opportunity": "Bruno and Hoppscotch already lead globally in Git-native and web-first API workflows; contributors can expand gRPC/WebSocket testing, enterprise SSO in OSS editions, and IDE plugins.",
+      "dimensions": [
+        { "key": "git_native", "label": "Offline & Git-Native Workflow" },
+        { "key": "oss", "label": "Open Source License" },
+        { "key": "protocols", "label": "REST / GraphQL / gRPC Coverage" },
+        { "key": "collab", "label": "Team Collaboration" },
+        { "key": "extensibility", "label": "CLI & CI/CD Automation" }
+      ],
+      "entries": [
+        {
+          "name": "Bruno",
+          "origin": "India (Anoop M D)",
+          "indigenous": true,
+          "software_id": "bruno",
+          "scores": { "git_native": 10, "oss": 10, "protocols": 8, "collab": 8, "extensibility": 9 },
+          "strength": "Plain-text .bru files stored directly in Git with zero mandatory cloud sync.",
+          "growth_area": "Expanded gRPC/MQTT protocol parity and visual schema mocking."
+        },
+        {
+          "name": "Hoppscotch",
+          "origin": "India (Hoppscotch)",
+          "indigenous": true,
+          "software_id": "hoppscotch",
+          "scores": { "git_native": 8, "oss": 10, "protocols": 9, "collab": 9, "extensibility": 9 },
+          "strength": "Fast web-first and self-hostable MIT-licensed API workspace with strong GraphQL/WebSocket support.",
+          "growth_area": "Deeper offline local-first file sync without a self-hosted backend."
+        },
+        {
+          "name": "Postman",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "git_native": 4, "oss": 2, "protocols": 10, "collab": 10, "extensibility": 9 },
+          "strength": "Comprehensive protocol support, mock servers, and enterprise API governance.",
+          "growth_area": "Cloud-coupled workflow and proprietary licensing."
+        },
+        {
+          "name": "Insomnia",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "git_native": 7, "oss": 6, "protocols": 9, "collab": 7, "extensibility": 8 },
+          "strength": "Clean desktop UI with OpenAPI design and gRPC support.",
+          "growth_area": "Account requirements and commercial tier restrictions."
+        }
+      ]
+    },
+    {
+      "id": "ai-models",
+      "label": "Multilingual & Reasoning AI Models",
+      "gap_issue": "https://github.com/harvatechs/indic-software-index/issues/5",
+      "summary": "Benchmarking Indian foundation and translation models against global open-weight models on Indic scripts, openness, and practical deployment.",
+      "opportunity": "India excels in Indic NMT and ASR (IndicTrans2, IndicConformer) and emerging reasoning MoEs (Sarvam 105B). Contributors can focus on multimodal VLMs, code models, and quantized edge weights.",
+      "dimensions": [
+        { "key": "indic", "label": "Indic Script & Language Depth" },
+        { "key": "open_weights", "label": "Open Weights & Clear Licensing" },
+        { "key": "reasoning", "label": "Reasoning & Task Capability" },
+        { "key": "efficiency", "label": "Inference & Edge Efficiency" },
+        { "key": "docs", "label": "Model Cards & Reproducibility" }
+      ],
+      "entries": [
+        {
+          "name": "IndicTrans2",
+          "origin": "India (AI4Bharat, IIT Madras)",
+          "indigenous": true,
+          "software_id": "indictrans2",
+          "scores": { "indic": 10, "open_weights": 10, "reasoning": 7, "efficiency": 9, "docs": 10 },
+          "strength": "MIT-licensed translation across all 22 scheduled Indian languages with open datasets.",
+          "growth_area": "Broadening beyond translation into general instruction/multimodal tasks."
+        },
+        {
+          "name": "Sarvam 105B",
+          "origin": "India (Sarvam AI)",
+          "indigenous": true,
+          "software_id": "sarvam-105b",
+          "scores": { "indic": 9, "open_weights": 7, "reasoning": 9, "efficiency": 8, "docs": 7 },
+          "strength": "Reasoning-oriented MoE architecture trained in India with strong Indian-language fluency.",
+          "growth_area": "Independent third-party eval benchmarks and clearer model-card documentation."
+        },
+        {
+          "name": "Qwen 2.5 / Llama 3.3",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "indic": 6, "open_weights": 9, "reasoning": 10, "efficiency": 9, "docs": 10 },
+          "strength": "Strong coding, reasoning, tool-use, and global quantized runtime ecosystem.",
+          "growth_area": "Tokenization efficiency and cultural accuracy across regional Indian languages."
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "label": "ERP & Business Operations",
+      "gap_issue": "https://github.com/harvatechs/indic-software-index/issues/12",
+      "summary": "Comparing Indian ERP and accounting software against global enterprise suites on Indian tax/GST readiness, openness, and extensibility.",
+      "opportunity": "ERPNext and TallyPrime are category leaders in India. Contributors can build open-source HRMS/payroll compliance plugins, manufacturing MES modules, and ONDC connectors.",
+      "dimensions": [
+        { "key": "india_compliance", "label": "GST & Indian Accounting Fit" },
+        { "key": "oss", "label": "Open Source & Self-Hosting" },
+        { "key": "extensibility", "label": "Low-Code & API Extensibility" },
+        { "key": "cost", "label": "Accessible TCO for MSMEs" },
+        { "key": "ux", "label": "Modern Web & Mobile UX" }
+      ],
+      "entries": [
+        {
+          "name": "ERPNext",
+          "origin": "India (Frappe Technologies)",
+          "indigenous": true,
+          "software_id": "erpnext",
+          "scores": { "india_compliance": 9, "oss": 10, "extensibility": 10, "cost": 10, "ux": 8 },
+          "strength": "Full GPL-3.0 ERP built on Frappe Framework with strong GST, manufacturing, and self-hosting.",
+          "growth_area": "Simpler out-of-the-box onboarding for micro-retailers and deeper mobile offline sync."
+        },
+        {
+          "name": "TallyPrime",
+          "origin": "India (Tally Solutions)",
+          "indigenous": true,
+          "software_id": "tallyprime",
+          "scores": { "india_compliance": 10, "oss": 2, "extensibility": 6, "cost": 8, "ux": 7 },
+          "strength": "De facto standard for Indian GST accounting, keyboard-first speed, and local reliability.",
+          "growth_area": "Cross-platform Linux/macOS native support and open REST/GraphQL APIs."
+        },
+        {
+          "name": "Odoo",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "india_compliance": 7, "oss": 7, "extensibility": 9, "cost": 7, "ux": 9 },
+          "strength": "Polished modular UI and large global app marketplace.",
+          "growth_area": "Open-core split (many key accounting modules require paid Enterprise)."
+        }
+      ]
+    },
+    {
+      "id": "maps-mobility",
+      "label": "Maps & Urban Mobility",
+      "gap_issue": "https://github.com/harvatechs/indic-software-index/issues/17",
+      "summary": "Comparing Indian mapping and open-mobility apps against global platforms on local addressing, open protocols, and driver/user fairness.",
+      "opportunity": "Namma Yatri pioneered open-source zero-commission mobility, and Mappls leads in Indian geospatial data. Contributors can build open crowdsourced POI/street-view layers and EV charging discovery.",
+      "dimensions": [
+        { "key": "local_data", "label": "Indian Hyperlocal Addressing" },
+        { "key": "open_protocol", "label": "Open Source / Beckn / ONDC" },
+        { "key": "fairness", "label": "Zero-Commission / User Fairness" },
+        { "key": "transit", "label": "Multimodal Public Transit" },
+        { "key": "sdk", "label": "Developer Maps & Routing SDKs" }
+      ],
+      "entries": [
+        {
+          "name": "Namma Yatri",
+          "origin": "India (Namma Yatri / Juspay)",
+          "indigenous": true,
+          "software_id": "namma-yatri",
+          "scores": { "local_data": 8, "open_protocol": 10, "fairness": 10, "transit": 9, "sdk": 8 },
+          "strength": "AGPL-3.0 open-source ride-hailing on Beckn/ONDC with zero driver commission and metro integration.",
+          "growth_area": "Wider pan-India city coverage and community-maintained open map tiles."
+        },
+        {
+          "name": "Mappls",
+          "origin": "India (MapmyIndia)",
+          "indigenous": true,
+          "software_id": "mappls",
+          "scores": { "local_data": 10, "open_protocol": 4, "fairness": 7, "transit": 7, "sdk": 9 },
+          "strength": "Deep Indian house-level addressing, Mappls IDs, and automotive/enterprise GIS SDKs.",
+          "growth_area": "Open-data community editing and lighter open-source SDKs."
+        },
+        {
+          "name": "Google Maps",
+          "origin": "Global Benchmark",
+          "indigenous": false,
+          "scores": { "local_data": 9, "open_protocol": 2, "fairness": 6, "transit": 9, "sdk": 10 },
+          "strength": "Global POI coverage, live traffic density, and street view.",
+          "growth_area": "Proprietary lock-in and high API pricing at scale."
+        }
+      ]
+    }
+  ]
+}
