@@ -1,0 +1,25 @@
+{
+  "id": "zerodha",
+  "name": "Zerodha",
+  "kind": "company",
+  "aliases": [
+    "Zerodha Broking Ltd",
+    "Zerodha Technology Pvt."
+  ],
+  "homepage": "https://zerodha.com/",
+  "summary": "Bengaluru-headquartered financial services and brokerage technology company behind Kite.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "zerodha-home",
+      "url": "https://zerodha.com/",
+      "publisher": "Zerodha",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Zerodha website showcasing Kite and its trading ecosystem."
+    }
+  ]
+}

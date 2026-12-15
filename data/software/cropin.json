@@ -1,0 +1,67 @@
+{
+  "id": "cropin",
+  "name": "Cropin Cloud",
+  "aliases": [
+    "CropIn"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.cropin.com/",
+  "summary": "Enterprise agritech SaaS and AI intelligence platform combining field records, satellite imagery, and crop models.",
+  "builder_ids": [
+    "cropin"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "agritech",
+    "remote-sensing",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Bengaluru, India by Cropin Technology Solutions, founded in 2010.",
+    "source_ids": [
+      "cropin-home",
+      "cropin-deepdive"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cropin-home",
+      "url": "https://www.cropin.com/",
+      "publisher": "Cropin",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Cropin website describing Cropin Cloud, OrbitAI agents, and field apps."
+    },
+    {
+      "id": "cropin-deepdive",
+      "url": "https://www.indianstartuptimes.com/startup-deep-dive/cropin-deep-dive/",
+      "publisher": "Indian Startup Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Profile confirming Cropin is a Bengaluru-headquartered Indian agritech SaaS company."
+    }
+  ]
+}

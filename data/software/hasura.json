@@ -1,0 +1,79 @@
+{
+  "id": "hasura",
+  "name": "Hasura",
+  "aliases": [
+    "Hasura GraphQL Engine"
+  ],
+  "kind": "platform",
+  "homepage": "https://hasura.io/",
+  "summary": "Generate instant, authorized GraphQL and federated data APIs over SQL, NoSQL, and warehouse databases.",
+  "builder_ids": [
+    "hasura"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "graphql",
+    "data-api",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created in India by Tanmai Gopal and Rajoshi Ghosh with deep engineering roots in Chennai and Bengaluru.",
+    "source_ids": [
+      "forbes-india",
+      "productgrowth"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://github.com/hasura/graphql-engine/blob/master/LICENSE",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license"
+      ],
+      "note": "Official graphql-engine repository LICENSE file confirms Apache License 2.0."
+    },
+    {
+      "id": "forbes-india",
+      "url": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1",
+      "publisher": "Forbes India",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Hasura's founding and early product development in India by Tanmai Gopal and Rajoshi Ghosh."
+    },
+    {
+      "id": "productgrowth",
+      "url": "https://productgrowth.in/tools/developer/hasura/",
+      "publisher": "productgrowth.in",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "Details Hasura GraphQL Engine OSS (Apache-2.0), Hasura DDN, and PromptQL."
+    }
+  ]
+}

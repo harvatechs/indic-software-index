@@ -1,0 +1,22 @@
+{
+  "id": "ogre-head-studio",
+  "name": "Ogre Head Studio",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://store.steampowered.com/app/524640/Asura_Vengeance_Edition/",
+  "summary": "Independent game studio based in Hyderabad, India, founded in 2014 by Zainuddeen Fahadh, Aubhik Nath, and Neeraj Kumar.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/524640/Asura_Vengeance_Edition/",
+      "publisher": "Valve / Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Steam store page identifying Ogre Head Studio as an indie game company based in Hyderabad, India."
+    }
+  ]
+}

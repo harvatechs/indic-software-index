@@ -1,0 +1,69 @@
+{
+  "id": "shiprocket",
+  "name": "Shiprocket",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.shiprocket.in/ai-instructions/",
+  "summary": "E-commerce shipping aggregation, fulfillment, checkout, and ONDC seller enablement platform for Indian merchants.",
+  "builder_ids": [
+    "shiprocket"
+  ],
+  "category": "commerce",
+  "tags": [
+    "shipping",
+    "logistics",
+    "commerce",
+    "fulfillment"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Gurugram, Haryana by Shiprocket Limited (originally Bigfoot Retail Solutions).",
+    "source_ids": [
+      "shiprocket-facts",
+      "swadeshiapps-shiprocket"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "shiprocket-facts",
+      "url": "https://www.shiprocket.in/ai-instructions/",
+      "publisher": "Shiprocket",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official factsheet detailing multi-carrier shipping, Shiprocket Cargo, ONDC enablement, and Gurugram HQ."
+    },
+    {
+      "id": "swadeshiapps-shiprocket",
+      "url": "https://swadeshiapps.com/e-commerce/shiprocket",
+      "publisher": "Swadeshi Apps",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "Confirms incorporation in India and Gurugram-based engineering/operations team."
+    }
+  ]
+}

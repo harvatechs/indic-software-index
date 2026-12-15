@@ -1,0 +1,79 @@
+{
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "aliases": [],
+  "previous_names": [
+    "Postwoman"
+  ],
+  "kind": "web-service",
+  "homepage": "https://hoppscotch.io/",
+  "summary": "Build, test, and debug HTTP, GraphQL, and WebSocket APIs in a lightweight open-source workspace.",
+  "builder_ids": [
+    "hoppscotch"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "foss",
+    "api-client",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Kochi, Kerala",
+    "note": "Created in Kerala by Liyas Thomas in 2019 (originally as Postwoman) and developed with the Hoppscotch team.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "web",
+    "linux",
+    "macos",
+    "windows",
+    "cli"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/hoppscotch/hoppscotch",
+  "release_year": 2019,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://hoppscotch.io/",
+      "publisher": "Hoppscotch",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Hoppscotch product website."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "publisher": "GitHub (hoppscotch)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license",
+        "history"
+      ],
+      "note": "GitHub repository documenting MIT license, Postwoman rename history, and Liyas Thomas's authorship."
+    }
+  ]
+}

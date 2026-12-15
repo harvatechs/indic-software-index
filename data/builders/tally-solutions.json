@@ -1,0 +1,25 @@
+{
+  "id": "tally-solutions",
+  "name": "Tally Solutions",
+  "kind": "company",
+  "aliases": [
+    "Tally",
+    "Tally Solutions Private Limited"
+  ],
+  "homepage": "https://tallysolutions.com/",
+  "summary": "Bengaluru-headquartered enterprise software company developing accounting and business management software.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "tally-about",
+      "url": "https://tallysolutions.com/about-tally/",
+      "publisher": "Tally Solutions",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official company history documenting incorporation in 1991 and development of TallyPrime."
+    }
+  ]
+}

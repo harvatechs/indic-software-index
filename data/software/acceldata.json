@@ -1,0 +1,76 @@
+{
+  "id": "acceldata",
+  "name": "Acceldata",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.acceldata.io/",
+  "summary": "Monitor data quality, pipelines, and compute costs across hybrid cloud data and AI platforms.",
+  "builder_ids": [
+    "acceldata"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "data-observability",
+    "data-quality",
+    "finops"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "co-developed-in-india",
+    "note": "Co-developed across Bengaluru, India and Campbell, California by founder Rohit Choudhary and engineering leadership in Bengaluru.",
+    "source_ids": [
+      "newsroom",
+      "inc42"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.acceldata.io/",
+      "publisher": "Acceldata",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site describes autonomous data observability, governance, and runtime control across hybrid clouds."
+    },
+    {
+      "id": "newsroom",
+      "url": "https://www.acceldata.io/newsroom/acceldata-open-sources-data-platform-and-data-observability-libraries",
+      "publisher": "Acceldata",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Official press release datelined Campbell, Calif. and Bangalore, India."
+    },
+    {
+      "id": "inc42",
+      "url": "https://inc42.com/person/rohit-choudhary/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Identifies founder and CEO Rohit Choudhary as based in Bengaluru."
+    }
+  ]
+}

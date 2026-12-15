@@ -1,0 +1,76 @@
+{
+  "id": "esanjeevani",
+  "name": "eSanjeevani",
+  "aliases": [
+    "ई-संजीवनी"
+  ],
+  "kind": "web-service",
+  "homepage": "https://esanjeevani.mohfw.gov.in/",
+  "summary": "Conduct remote doctor-to-patient and doctor-to-doctor telemedicine consultations across India.",
+  "builder_ids": [
+    "cdac"
+  ],
+  "category": "health",
+  "tags": [
+    "healthcare",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mohali, Punjab",
+    "note": "Developed by C-DAC Mohali for the Ministry of Health and Family Welfare, Government of India.",
+    "source_ids": [
+      "portal",
+      "cdac"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2019,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://esanjeevani.mohfw.gov.in/",
+      "publisher": "MoHFW / C-DAC Mohali",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official eSanjeevani telemedicine portal crediting C-DAC Mohali."
+    },
+    {
+      "id": "cdac",
+      "url": "https://www.cdac.in/index.aspx?id=hi_ehs_eSanjeevani",
+      "publisher": "C-DAC",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "C-DAC product page describing eSanjeevani architecture and rollout."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "mapmyindia",
+  "name": "C.E. Info Systems Ltd. (MapmyIndia / Mappls)",
+  "kind": "company",
+  "aliases": [
+    "MapmyIndia",
+    "Mappls",
+    "C.E. Info Systems"
+  ],
+  "homepage": "https://about.mappls.com/about/",
+  "summary": "New Delhi geospatial and digital mapping company founded in 1995 by Rakesh and Rashmi Verma.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "mappls-about",
+      "url": "https://about.mappls.com/about/",
+      "publisher": "C.E. Info Systems Ltd.",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official company history and New Delhi headquarters details."
+    }
+  ]
+}

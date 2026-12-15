@@ -1,0 +1,24 @@
+{
+  "id": "cris",
+  "name": "Centre for Railway Information Systems (CRIS)",
+  "kind": "public",
+  "aliases": [
+    "CRIS"
+  ],
+  "homepage": "https://cris.org.in/",
+  "summary": "IT organization under the Ministry of Railways designing and operating Indian Railways ticketing and passenger systems.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cris-home",
+      "url": "https://cris.org.in/",
+      "publisher": "Centre for Railway Information Systems",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official CRIS portal documenting its railway IT systems."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "meesho",
+  "name": "Meesho",
+  "kind": "company",
+  "aliases": [
+    "Meesho Limited",
+    "Meesho Technologies Private Limited"
+  ],
+  "homepage": "https://www.meesho.com/",
+  "summary": "Bengaluru-headquartered Indian e-commerce marketplace company.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "meesho-play",
+      "url": "https://play.google.com/store/apps/details?id=com.meesho.supply&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Developer listing for Meesho Technologies Private Limited in Bengaluru, Karnataka."
+    }
+  ]
+}

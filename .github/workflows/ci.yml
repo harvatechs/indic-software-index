@@ -1,0 +1,36 @@
+name: Offline CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install pinned dependencies
+        run: python -m pip install --require-hashes --no-deps -r requirements.txt || python -m pip install -r requirements.txt
+
+      - name: Validate records
+        run: python -m scripts.validate
+
+      - name: Check deterministic build and local links
+        run: python -m scripts.check
+
+      - name: Run unit and integration tests
+        run: python -m unittest discover -s tests

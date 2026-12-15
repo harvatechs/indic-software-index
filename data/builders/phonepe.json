@@ -1,0 +1,24 @@
+{
+  "id": "phonepe",
+  "name": "PhonePe",
+  "kind": "company",
+  "aliases": [
+    "PhonePe Limited"
+  ],
+  "homepage": "https://www.phonepe.com/",
+  "summary": "Bengaluru-headquartered digital payments and financial services company.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "phonepe-home",
+      "url": "https://www.phonepe.com/",
+      "publisher": "PhonePe",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official PhonePe website describing consumer and merchant payment products."
+    }
+  ]
+}

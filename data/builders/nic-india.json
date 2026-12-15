@@ -1,0 +1,26 @@
+{
+  "id": "nic-india",
+  "name": "National Informatics Centre",
+  "kind": "public",
+  "aliases": [
+    "NIC"
+  ],
+  "homepage": "https://www.nic.in/",
+  "summary": "Government of India technology organization under MeitY building e-governance platforms and communication tools.",
+  "location": "New Delhi",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.nic.in/",
+      "publisher": "National Informatics Centre",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official NIC portal under the Ministry of Electronics and Information Technology."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "devtron",
+  "name": "Devtron",
+  "kind": "company",
+  "aliases": [
+    "Devtron Labs Private Limited",
+    "Devtron Inc"
+  ],
+  "homepage": "https://devtron.ai/",
+  "summary": "Cloud-native DevOps company in Gurugram, India developing the Devtron Kubernetes platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/devtron-labs",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official GitHub organization listing India location and devtron.ai homepage."
+    }
+  ]
+}

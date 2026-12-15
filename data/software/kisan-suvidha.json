@@ -1,0 +1,73 @@
+{
+  "id": "kisan-suvidha",
+  "name": "Kisan Suvidha",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://kisansuvidha.gov.in/",
+  "summary": "Unified farmer information portal and app covering PM-KISAN status, market prices, soil health cards, dealers, and agro-advisories.",
+  "builder_ids": [
+    "nic-india"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "farmers",
+    "advisory"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and maintained in India by the National Informatics Centre (NIC), MeitY, for the Ministry of Agriculture & Farmers Welfare.",
+    "source_ids": [
+      "kisansuvidha-home",
+      "pib-kisansuvidha"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "as",
+    "ml",
+    "gu",
+    "ta",
+    "mr"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "kisansuvidha-home",
+      "url": "https://kisansuvidha.gov.in/",
+      "publisher": "National Informatics Centre (NIC)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official portal stating it is an initiative of NIC, MeitY."
+    },
+    {
+      "id": "pib-kisansuvidha",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1847506",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "PIB release documenting Kisan Suvidha under the Ministry of Agriculture & Farmers Welfare."
+    }
+  ]
+}

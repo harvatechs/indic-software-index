@@ -1,0 +1,79 @@
+{
+  "id": "where-is-my-train",
+  "name": "Where is My Train",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://whereismytrain.in/",
+  "summary": "Track live Indian Railways train running status, coach positions, and offline timetables.",
+  "builder_ids": [
+    "sigmoid-labs"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "transit",
+    "indic-languages"
+  ],
+  "status": "available",
+  "current_owner": "Google",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Created by Sigmoid Labs in Bengaluru in 2015 before acquisition by Google in 2018.",
+    "source_ids": [
+      "home",
+      "wiki"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "home"
+    ]
+  },
+  "platforms": [
+    "android"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "mr",
+    "gu",
+    "kn",
+    "ml"
+  ],
+  "release_year": 2015,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://whereismytrain.in/",
+      "publisher": "Where is My Train",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Where is My Train website."
+    },
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Where_is_My_Train",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "ownership"
+      ],
+      "note": "Documents Sigmoid Labs creation in Bengaluru and 2018 Google acquisition."
+    }
+  ]
+}

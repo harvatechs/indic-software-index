@@ -1,0 +1,71 @@
+{
+  "id": "aarogya-setu",
+  "name": "Aarogya Setu 2.0",
+  "aliases": [
+    "Aarogya Setu",
+    "AarogyaSetu 2.0"
+  ],
+  "kind": "app",
+  "homepage": "https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu&hl=en_IN",
+  "summary": "National personal health record and ABDM gateway app for ABHA creation, hospital QR OPD registration, and consent-based record sharing.",
+  "builder_ids": [
+    "nha",
+    "nic-india"
+  ],
+  "category": "health",
+  "tags": [
+    "abdm",
+    "phr",
+    "public-health"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Originally developed by NIC/MeitY and relaunched as Aarogya Setu 2.0 in June 2026 by India's National Health Authority (NHA).",
+    "source_ids": [
+      "pib-aarogya2",
+      "play-aarogya2"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "pib-aarogya2",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278988&reg=3&lang=1",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official June 29, 2026 PIB press release announcing the launch of Aarogya Setu 2.0 under MoHFW/NHA."
+    },
+    {
+      "id": "play-aarogya2",
+      "url": "https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "Play Store listing updated Nov 19, 2026, published by National Health Authority, New Delhi."
+    }
+  ]
+}

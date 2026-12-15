@@ -1,0 +1,70 @@
+{
+  "id": "bharos",
+  "name": "BharOS",
+  "aliases": [
+    "IndOS"
+  ],
+  "kind": "os",
+  "homepage": "https://jandkops.in/",
+  "summary": "Operate an Android-based mobile operating system designed for privacy and security in government and enterprise deployments.",
+  "builder_ids": [
+    "jandk-operations"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "mobile-os",
+    "android-based",
+    "privacy"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by JandK Operations Private Limited, incubated by IIT Madras Pravartak Technologies Foundation.",
+    "source_ids": [
+      "iitm",
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "or",
+    "pa"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "iitm",
+      "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-incubated-firm-develops-indigenous-atmanirbhar",
+      "publisher": "IIT Madras",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin",
+        "function"
+      ],
+      "note": "IIT Madras press release confirming BharOS development by IIT Madras-incubated JandK Operations Private Limited."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BharOS",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "license"
+      ],
+      "note": "Documents BharOS as closed-source, Android-based, and active for government/public systems."
+    }
+  ]
+}

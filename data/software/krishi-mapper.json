@@ -1,0 +1,68 @@
+{
+  "id": "krishi-mapper",
+  "name": "Krishi Mapper",
+  "aliases": [
+    "Krishi MApper LITE"
+  ],
+  "kind": "platform",
+  "homepage": "https://krishimapper.dac.gov.in/",
+  "summary": "Geospatial web and mobile application for geo-fencing agricultural land, geo-tagging assets, and monitoring farm schemes.",
+  "builder_ids": [
+    "moafw"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "geospatial",
+    "scheme-monitoring"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed and developed in New Delhi, India by DAD/IT, Department of Agriculture & Farmers Welfare.",
+    "source_ids": [
+      "krishimapper-home",
+      "pib-krishimapper"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "krishimapper-home",
+      "url": "https://krishimapper.dac.gov.in/",
+      "publisher": "Department of Agriculture & Farmers Welfare",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official portal crediting DAD/IT, Ministry of Agriculture, New Delhi."
+    },
+    {
+      "id": "pib-krishimapper",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=1",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "Aug 2026 PIB parliamentary reply confirming active use of Krishi Mapper for geo-referencing farms."
+    }
+  ]
+}

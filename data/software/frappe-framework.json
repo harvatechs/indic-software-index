@@ -1,0 +1,91 @@
+{
+  "id": "frappe-framework",
+  "name": "Frappe Framework",
+  "aliases": [
+    "Frappe"
+  ],
+  "kind": "framework",
+  "homepage": "https://github.com/frappe/frappe",
+  "summary": "Full-stack low-code web application framework in Python and JavaScript powering ERPNext and business apps.",
+  "builder_ids": [
+    "frappe"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "framework",
+    "low-code",
+    "python",
+    "javascript"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Mumbai-based Frappe Technologies as the foundation for ERPNext.",
+    "source_ids": [
+      "launchbase-oss",
+      "swadeshiapps-frappe"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "linux",
+    "macos"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github-frappe",
+      "url": "https://github.com/frappe/frappe",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official repository describing the Python/JS low-code web framework."
+    },
+    {
+      "id": "github-frappe-org",
+      "url": "https://github.com/orgs/frappe/repositories",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license"
+      ],
+      "note": "Lists MIT License for the frappe/frappe repository."
+    },
+    {
+      "id": "launchbase-oss",
+      "url": "https://launchbase.in/articles/how-to-build-a-business-on-open-source-software-in-india",
+      "publisher": "Launchbase",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "Profiles Frappe Framework as Indian open-source software under MIT license."
+    },
+    {
+      "id": "swadeshiapps-frappe",
+      "url": "https://swadeshiapps.com/business/frappe-helpdesk",
+      "publisher": "Swadeshi Apps",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Mumbai-based Frappe Technologies leadership and engineering team in India."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "tooljet",
+  "name": "ToolJet",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://tooljet.com/",
+  "summary": "Build and deploy internal business applications, dashboards, and AI agent workflows using visual builders and code.",
+  "builder_ids": [
+    "tooljet"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "low-code",
+    "internal-tools",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in Bengaluru in 2021 by Navaneeth PK with core product development based in India.",
+    "source_ids": [
+      "origin-investor",
+      "origin-review"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "AGPL-3.0"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/tooljet/tooljet",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official repository lists AGPL-3.0 license, visual app builder, 90+ data sources, and Docker self-hosting."
+    },
+    {
+      "id": "origin-investor",
+      "url": "https://medium.com/january-capital/our-investment-in-tooljet-cf16614ae441",
+      "publisher": "January Capital",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Identifies ToolJet as based in Bangalore and led by Navaneeth PK."
+    },
+    {
+      "id": "origin-review",
+      "url": "https://workflowautomation.net/reviews/tooljet",
+      "publisher": "WorkflowAutomation",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "Confirms 2021 founding in Bangalore and AGPL v3 licensing."
+    }
+  ]
+}

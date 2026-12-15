@@ -1,0 +1,25 @@
+{
+  "id": "jio-platforms",
+  "name": "Jio Platforms",
+  "kind": "company",
+  "aliases": [
+    "Jio Platforms Limited",
+    "Jio"
+  ],
+  "homepage": "https://www.jio.com/apps/jiochat/",
+  "summary": "Indian technology company headquartered in Navi Mumbai, Maharashtra, developing telecommunications and consumer digital applications.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jio_Platforms",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Documents Jio Platforms Limited as an Indian technology company headquartered in Navi Mumbai and lists JioChat among its apps."
+    }
+  ]
+}

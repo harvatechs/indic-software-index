@@ -1,0 +1,67 @@
+{
+  "id": "swayam",
+  "name": "SWAYAM",
+  "aliases": [
+    "Study Webs of Active-Learning for Young Aspiring Minds"
+  ],
+  "kind": "platform",
+  "homepage": "https://swayam.gov.in/",
+  "summary": "Indian national MOOC platform delivering university, college, and teacher-training courses with academic credit transfer.",
+  "builder_ids": [
+    "ministry-of-education-india"
+  ],
+  "category": "education",
+  "tags": [
+    "mooc",
+    "higher-education",
+    "e-learning"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Initiated and operated by the Ministry of Education, Government of India, with national coordinators including IITs, IISc, and UGC.",
+    "source_ids": [
+      "site",
+      "wiki"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://swayam.gov.in/about",
+      "publisher": "Ministry of Education, Government of India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin",
+        "status"
+      ],
+      "note": "Official about page for SWAYAM."
+    },
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/SWAYAM",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "origin"
+      ],
+      "note": "Details SWAYAM's four-quadrant MOOC model, launch in 2017, and UGC credit transfer."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cowin",
+  "name": "CoWIN",
+  "aliases": [
+    "Co-WIN",
+    "Covid Vaccine Intelligence Network"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.cowin.gov.in/",
+  "summary": "National portal for COVID-19 vaccination registration, appointment scheduling, and verifiable digital certification; transitioned into U-WIN.",
+  "builder_ids": [
+    "mohfw",
+    "nic-india"
+  ],
+  "category": "public-services",
+  "tags": [
+    "vaccination",
+    "public-health",
+    "historical"
+  ],
+  "status": "discontinued",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed, developed, and maintained in India by NIC and MoHFW, leveraging Indian digital assets including eVIN, DIVOC, and DigiLocker.",
+    "source_ids": [
+      "india-portal-cowin",
+      "cowin-uwin"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "india-portal-cowin",
+      "url": "https://xn--i1bj3fqcyde.xn--11b7cb3a6a.xn--h2brj9c/services/details/information-on-cowin",
+      "publisher": "National Portal of India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official National Portal entry stating CoWIN was designed, developed, and maintained by NIC under MoHFW."
+    },
+    {
+      "id": "cowin-uwin",
+      "url": "https://blog.lukmaanias.com/2026/05/12/cowin-to-u-win/",
+      "publisher": "Lukmaan IAS",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "May 2026 report documenting CoWIN's transition into the U-WIN Universal Immunization Programme platform."
+    }
+  ],
+  "status_note": "National portal for COVID-19 vaccination registration, appointment scheduling, and verifiable digital certification; transitioned into U-WIN."
+}

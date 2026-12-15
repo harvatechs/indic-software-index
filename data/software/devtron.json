@@ -1,0 +1,77 @@
+{
+  "id": "devtron",
+  "name": "Devtron",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://devtron.ai/",
+  "summary": "Deploy, monitor, and manage Kubernetes applications and GitOps CI/CD pipelines from a unified dashboard.",
+  "builder_ids": [
+    "devtron"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "kubernetes",
+    "gitops",
+    "cicd"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Devtron Labs Private Limited in Gurugram, Haryana, India.",
+    "source_ids": [
+      "github-org",
+      "theorg"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux",
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github-org",
+      "url": "https://github.com/devtron-labs",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official GitHub organization lists India as location and describes the Kubernetes management platform."
+    },
+    {
+      "id": "license",
+      "url": "https://github.com/devtron-labs/devtron/blob/main/LICENSE",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license"
+      ],
+      "note": "Repository LICENSE file confirms Apache License 2.0."
+    },
+    {
+      "id": "theorg",
+      "url": "https://theorg.com/org/devtron",
+      "publisher": "The Org",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists Devtron's software and DevOps engineering teams in Gurugram, India."
+    }
+  ]
+}

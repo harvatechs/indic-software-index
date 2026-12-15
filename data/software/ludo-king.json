@@ -1,0 +1,77 @@
+{
+  "id": "ludo-king",
+  "name": "Ludo King",
+  "aliases": [],
+  "kind": "game",
+  "homepage": "https://gametion.com/",
+  "summary": "Digital multiplayer board game adaptation of Ludo for mobile and web.",
+  "builder_ids": [
+    "gametion-technologies"
+  ],
+  "category": "games",
+  "tags": [
+    "board-game",
+    "multiplayer",
+    "casual"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created by Vikash Jaiswal and Navi Mumbai-based Gametion Technologies, launched in December 2016.",
+    "source_ids": [
+      "wikipedia",
+      "blog"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://gametion.com/",
+      "publisher": "Gametion Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Gametion website featuring Ludo King."
+    },
+    {
+      "id": "blog",
+      "url": "https://blog.gametion.com/2020/01/icons-of-navi-mumbai/",
+      "publisher": "Gametion Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Navi Mumbai base of Gametion Technologies."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vikash_Jaiswal",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status",
+        "function"
+      ],
+      "note": "Documents Ludo King's creation in Mumbai by Vikash Jaiswal and Gametion."
+    }
+  ]
+}

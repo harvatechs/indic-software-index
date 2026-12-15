@@ -1,0 +1,75 @@
+{
+  "id": "digilocker",
+  "name": "DigiLocker",
+  "aliases": [
+    "डिजीलॉकर"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.digilocker.gov.in/",
+  "summary": "Access, store, and verify official government-issued digital documents and certificates.",
+  "builder_ids": [
+    "negd"
+  ],
+  "category": "public-services",
+  "tags": [
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "New Delhi",
+    "note": "Built and operated by the National e-Governance Division (NeGD) under MeitY, Government of India.",
+    "source_ids": [
+      "portal",
+      "negd"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2015,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://www.digilocker.gov.in/",
+      "publisher": "DigiLocker (NeGD)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official DigiLocker portal."
+    },
+    {
+      "id": "negd",
+      "url": "https://www.digitalindia.gov.in/initiative/digilocker/",
+      "publisher": "Digital India (MeitY)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Digital India initiative page describing DigiLocker and NeGD."
+    }
+  ]
+}

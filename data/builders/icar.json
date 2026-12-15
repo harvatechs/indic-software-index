@@ -1,0 +1,24 @@
+{
+  "id": "icar",
+  "name": "Indian Council of Agricultural Research (ICAR)",
+  "kind": "public",
+  "aliases": [
+    "ICAR"
+  ],
+  "homepage": "https://icar.org.in/",
+  "summary": "Apex agricultural research organization in India under DARE, Ministry of Agriculture and Farmers Welfare.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "icar-home",
+      "url": "https://icar.org.in/",
+      "publisher": "Indian Council of Agricultural Research",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official ICAR homepage."
+    }
+  ]
+}

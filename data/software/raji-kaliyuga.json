@@ -1,0 +1,70 @@
+{
+  "id": "raji-kaliyuga",
+  "name": "Raji: Kaliyuga",
+  "aliases": [],
+  "kind": "game",
+  "homepage": "https://store.steampowered.com/app/4096880/Raji_Kaliyuga/",
+  "summary": "Play the sequel to Raji: An Ancient Epic, continuing the story of Raji and Darsh in an action-adventure setting.",
+  "builder_ids": [
+    "nodding-heads-games"
+  ],
+  "category": "games",
+  "tags": [
+    "game"
+  ],
+  "status": "beta",
+  "status_note": "Steam listing marked 'Coming soon' as of 2026-12-15.",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Pune, Maharashtra",
+    "note": "Developed by Nodding Heads Games in Pune, India.",
+    "source_ids": [
+      "studio",
+      "steam"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "steam"
+    ]
+  },
+  "platforms": [
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/4096880/Raji_Kaliyuga/",
+      "publisher": "Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license",
+        "origin"
+      ],
+      "note": "Steam store listing showing 'Coming soon' status and Nodding Heads Games as developer."
+    },
+    {
+      "id": "studio",
+      "url": "https://www.rajithegame.com/",
+      "publisher": "Nodding Heads Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official game portal for Nodding Heads Games."
+    }
+  ]
+}

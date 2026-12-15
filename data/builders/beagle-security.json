@@ -1,0 +1,22 @@
+{
+  "id": "beagle-security",
+  "name": "Beagle Security",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://beaglesecurity.com/",
+  "summary": "Application security company in Kerala, India building an AI-powered penetration testing platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://beaglesecurity.com/about",
+      "publisher": "Beagle Security",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "About page identifies co-founders Rejah Rehim and Prathap."
+    }
+  ]
+}

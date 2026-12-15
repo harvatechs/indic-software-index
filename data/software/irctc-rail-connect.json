@@ -1,0 +1,69 @@
+{
+  "id": "irctc-rail-connect",
+  "name": "IRCTC Rail Connect",
+  "aliases": [
+    "IRCTC"
+  ],
+  "kind": "app",
+  "homepage": "https://www.irctc.co.in/",
+  "summary": "Official Indian Railways reserved train ticket booking, PNR enquiry, and passenger management portal and mobile app.",
+  "builder_ids": [
+    "cris"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "railways",
+    "ticketing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed, hosted, and developed in India by CRIS for IRCTC.",
+    "source_ids": [
+      "irctc-portal",
+      "irctc-play"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "irctc-portal",
+      "url": "https://www.irctc.co.in/",
+      "publisher": "IRCTC / CRIS",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin",
+        "status"
+      ],
+      "note": "Official IRCTC portal footer states 'Designed and Hosted by CRIS'."
+    },
+    {
+      "id": "irctc-play",
+      "url": "https://play.google.com/store/apps/details?id=cris.org.in.prs.ima&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "Play Store listing updated Nov 22, 2026, detailing biometric login, Tatkal/General booking, and PNR features."
+    }
+  ]
+}

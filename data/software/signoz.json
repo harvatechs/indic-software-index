@@ -1,0 +1,74 @@
+{
+  "id": "signoz",
+  "name": "SigNoz",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://signoz.io/",
+  "summary": "Monitor logs, metrics, and distributed traces using an OpenTelemetry-native observability platform.",
+  "builder_ids": [
+    "signoz"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "foss",
+    "observability",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Founded by Pranay Prateek and Ankit Nayan with core engineering teams in India.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "web",
+    "linux",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/SigNoz/signoz",
+  "release_year": 2021,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://signoz.io/",
+      "publisher": "SigNoz",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official SigNoz website describing OpenTelemetry-native APM and observability."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/SigNoz/signoz",
+      "publisher": "GitHub (SigNoz)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "origin"
+      ],
+      "note": "GitHub repository documenting MIT license for core code and separate enterprise directory terms."
+    }
+  ]
+}

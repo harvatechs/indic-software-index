@@ -1,0 +1,16 @@
+# Enterprise
+
+ERP systems, accounting suites, CRM, and business operations platforms.
+
+- **[Darwinbox](https://darwinbox.com/)** — Enterprise human capital management suite covering core HR, payroll, recruitment, attendance, and HR service delivery. · [Darwinbox](../../directory/builders/README.md#darwinbox) · `proprietary` · [Origin](https://techcrunch.com/2019/09/25/india-darwinbox-raises-15m-to-bring-hr-tech-platform-to-more-asian-markets/) · [Details](../../directory/details/darwinbox.md)
+- **[ERPNext](https://erpnext.com/)** — Manage accounting, inventory, manufacturing, HR, and CRM in an open-source ERP suite. · [Frappe Technologies](../../directory/builders/README.md#frappe-technologies) · `open-source` · [Origin](https://erpnext.com/) · [Details](../../directory/details/erpnext.md)
+- **[Frappe Framework](https://github.com/frappe/frappe)** — Full-stack low-code web application framework in Python and JavaScript powering ERPNext and business apps. · [Frappe Technologies](../../directory/builders/README.md#frappe-technologies) · `open-source` · [Origin](https://launchbase.in/articles/how-to-build-a-business-on-open-source-software-in-india) · [Details](../../directory/details/frappe-framework.md)
+- **[Freshdesk](https://www.freshworks.com/freshdesk/)** — Cloud customer support and helpdesk ticketing software with omnichannel workflows and AI automation. · [Freshworks](../../directory/builders/README.md#freshworks) · `proprietary` · [Origin](https://www.freshworks.com/theworks/company-news/the-freshdesk-story/) · [Details](../../directory/details/freshdesk.md)
+- **[Keka HR](https://www.keka.com/)** — Cloud HR and payroll platform covering attendance, leave, onboarding, performance management, and Indian statutory compliance. · [Keka HR](../../directory/builders/README.md#keka-hr) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Keka_HR) · [Details](../../directory/details/keka-hr.md)
+- **[TallyPrime](https://tallysolutions.com/)** — Business management and accounting software for GST billing, inventory, banking, and statutory compliance. · [Tally Solutions](../../directory/builders/README.md#tally-solutions) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Tally_Solutions) · [Details](../../directory/details/tallyprime.md)
+- **[Vyapar](https://vyaparapp.in/)** — GST billing, invoicing, inventory, and accounting application for Indian small and medium businesses. · [Simply Vyapar Apps](../../directory/builders/README.md#simply-vyapar-apps) · `proprietary` · [Origin](https://vyaparapp.in/contact-us) · [Details](../../directory/details/vyapar.md)
+- **[Zoho Books](https://www.zoho.com/in/books/)** — Cloud accounting software for invoicing, expense tracking, banking, inventory, and GST compliance. · [Zoho](../../directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](../../directory/details/zoho-books.md)
+- **[Zoho CRM](https://www.zoho.com/en-in/crm/)** — Cloud customer relationship management platform for sales pipeline, lead management, and workflow automation. · [Zoho](../../directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](../../directory/details/zoho-crm.md)
+
+---
+[Back to Directory](../README.md)

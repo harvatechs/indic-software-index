@@ -1,0 +1,75 @@
+{
+  "id": "last9",
+  "name": "Last9",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://last9.io/",
+  "summary": "Correlate high-cardinality metrics, logs, traces, and profiles for cloud-native systems and AI workloads.",
+  "builder_ids": [
+    "last9"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "observability",
+    "sre",
+    "opentelemetry"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2020 in Pune, Maharashtra by Nishant Modak and Piyush Verma (Last9 Private Limited).",
+    "source_ids": [
+      "blog",
+      "tracxn"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://last9.io/",
+      "publisher": "Last9",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Homepage describes unified high-cardinality observability across metrics, logs, traces, and profiles."
+    },
+    {
+      "id": "blog",
+      "url": "https://last9.io/blog/one-year-at-last9/",
+      "publisher": "Last9",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Recounts Last9's early days and founders Nishant Modak and Piyush Verma in the Pune tech ecosystem."
+    },
+    {
+      "id": "tracxn",
+      "url": "https://tracxn.com/d/companies/last9/__THMJ-Gr4hXgkGeaAlLkyeFQFrCENqvp7djg3vuTlSg8",
+      "publisher": "Tracxn",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Records Last9 Private Limited registered in Pune, Maharashtra, India."
+    }
+  ]
+}

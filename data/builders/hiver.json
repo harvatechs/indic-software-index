@@ -1,0 +1,24 @@
+{
+  "id": "hiver",
+  "name": "Hiver",
+  "kind": "company",
+  "aliases": [
+    "GrexIt"
+  ],
+  "homepage": "https://hiverhq.com/",
+  "summary": "Customer service and shared-inbox software company founded as GrexIt in 2011 by Niraj Ranjan Rout and Nitesh Nandy with engineering in Bengaluru.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://hiverhq.com/about-us",
+      "publisher": "Hiver",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Hiver About Us page identifying co-founders Niraj Ranjan Rout and Nitesh Nandy and its products."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "idc-iit-bombay",
+  "name": "IDC School of Design, IIT Bombay",
+  "kind": "lab",
+  "aliases": [
+    "IDC IIT Bombay"
+  ],
+  "homepage": "https://www.idc.iitb.ac.in/",
+  "summary": "Design research and academic department at IIT Bombay developing Indic interaction and keyboard tools.",
+  "location": "Mumbai, Maharashtra",
+  "repository": "https://github.com/IDC-IITBombay",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.idc.iitb.ac.in/",
+      "publisher": "IDC, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official department website at IIT Bombay."
+    }
+  ]
+}

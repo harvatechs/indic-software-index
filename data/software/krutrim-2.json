@@ -1,0 +1,71 @@
+{
+  "id": "krutrim-2",
+  "name": "Krutrim-2",
+  "aliases": [
+    "Krutrim-2-12B",
+    "Krutrim-2-instruct"
+  ],
+  "kind": "model",
+  "homepage": "https://github.com/ola-krutrim/Krutrim-2-12B",
+  "summary": "12-billion-parameter multilingual language model based on Mistral-NeMo architecture for English and Indian languages.",
+  "builder_ids": [
+    "krutrim"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "llm",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and trained by Bengaluru-based Krutrim AI Labs (Ola group).",
+    "source_ids": [
+      "github",
+      "scaler"
+    ]
+  },
+  "access": {
+    "code": "source-available",
+    "weights": "open",
+    "license": null
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/ola-krutrim/Krutrim-2-12B",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official repository specifying code and weights are licensed under the custom Krutrim Community License."
+    },
+    {
+      "id": "scaler",
+      "url": "https://www.scaler.com/topics/indian-llms-sarvam-krutrim-bharatgen/",
+      "publisher": "Scaler",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license",
+        "weights"
+      ],
+      "note": "Confirms Krutrim is an Indian AI company and Krutrim-2 uses a custom non-commercial/community license."
+    }
+  ]
+}

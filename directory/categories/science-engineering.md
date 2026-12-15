@@ -1,0 +1,15 @@
+# Science & Engineering
+
+Scientific computing, CAD, simulation, and academic research software.
+
+- **[Bhoonidhi](https://bhoonidhi.nrsc.gov.in/)** — ISRO's Earth observation data hub and API for browsing, visualizing, and ordering remote sensing data from 47 satellites. · [National Remote Sensing Centre (ISRO)](../../directory/builders/README.md#national-remote-sensing-centre-isro) · `proprietary` · [Origin](https://bhoonidhi.nrsc.gov.in/) · [Details](../../directory/details/bhoonidhi.md)
+- **[Bhuvan](https://bhuvan.nrsc.gov.in/)** — ISRO's national geospatial platform providing satellite imagery, 2D/3D terrain visualization, and thematic disaster and governance services. · [National Remote Sensing Centre (ISRO)](../../directory/builders/README.md#national-remote-sensing-centre-isro) · [Origin](https://bhuvan.nrsc.gov.in/) · [Details](../../directory/details/isro-bhuvan.md)
+- **[eSim](https://esim.fossee.in/)** — Design schematics, run SPICE/HDL circuit simulations, and lay out PCBs with an open-source EDA suite. · [FOSSEE, IIT Bombay](../../directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://esim.fossee.in/) · [Details](../../directory/details/esim.md)
+- **[FOSSEE Optimization Toolbox](https://github.com/FOSSEE/FOSSEE-Optimization-toolbox)** — Open-source optimization toolbox for Scilab interfacing CLP, CBC, IPOPT, and BONMIN solvers. · [FOSSEE, IIT Bombay](../../directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://github.com/FOSSEE/FOSSEE-Optimization-toolbox) · [Details](../../directory/details/fossee-optimization-toolbox.md)
+- **[MOSDAC](https://mosdac.gov.in/)** — Satellite meteorological and oceanographic data archival, weather forecasting, and nowcasting portal developed by SAC/ISRO. · [Space Applications Centre (ISRO)](../../directory/builders/README.md#space-applications-centre-isro) · [Origin](https://mosdac.gov.in/) · [Details](../../directory/details/mosdac.md)
+- **[Osdag](https://osdag.fossee.in/resources/developer-tools)** — Cross-platform desktop software for designing and detailing steel structures according to Indian Standard IS 800:2007. · [FOSSEE, IIT Bombay](../../directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://osdag.fossee.in/resources/developer-tools) · [Details](../../directory/details/osdag.md)
+- **[VEDAS](https://vedas.sac.gov.in/)** — Web-based Earth observation analytics portal and geospatial tool suite for agriculture, hydrology, air quality, and energy mapping. · [Space Applications Centre (ISRO)](../../directory/builders/README.md#space-applications-centre-isro) · [Origin](https://vedas.sac.gov.in/) · [Details](../../directory/details/vedas.md)
+- **[Xcos on Cloud](https://github.com/FOSSEE/xcos_on_cloud)** — Browser-based graphical block diagram simulator bringing Scilab's Xcos simulation environment to the web. · [FOSSEE, IIT Bombay](../../directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://github.com/FOSSEE/xcos_on_cloud) · [Details](../../directory/details/xcos-on-cloud.md)
+
+---
+[Back to Directory](../README.md)

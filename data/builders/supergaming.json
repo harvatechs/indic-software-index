@@ -1,0 +1,22 @@
+{
+  "id": "supergaming",
+  "name": "SuperGaming",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.supergaming.com/",
+  "summary": "Game development company headquartered in Singapore with studios in Pune, India, building multiplayer games including Indus Battle Royale.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://www.supergaming.com/",
+      "publisher": "SuperGaming",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official SuperGaming site listing its Pune studio (SuperGaming Indus Studio) and Singapore HQ."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sigmoid-labs",
+  "name": "Sigmoid Labs",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://whereismytrain.in/",
+  "summary": "Bengaluru-based startup that created the Where is My Train app before its acquisition by Google in 2018.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://whereismytrain.in/",
+      "publisher": "Where is My Train",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Where is My Train website."
+    }
+  ]
+}

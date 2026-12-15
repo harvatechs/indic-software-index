@@ -1,0 +1,25 @@
+{
+  "id": "gameeon-studios",
+  "name": "GameEon Studios",
+  "kind": "company",
+  "aliases": [
+    "GameEon"
+  ],
+  "homepage": "https://store.steampowered.com/app/1569890/Mumbai_Gullies/",
+  "summary": "Mumbai-based independent game development studio founded by Nikhil Malankar.",
+  "location": "Mumbai, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/1569890/Mumbai_Gullies/",
+      "publisher": "Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Steam store listing identifying GameEon Studios as developer and publisher."
+    }
+  ]
+}

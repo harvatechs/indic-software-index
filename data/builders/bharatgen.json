@@ -1,0 +1,35 @@
+{
+  "id": "bharatgen",
+  "name": "BharatGen",
+  "kind": "lab",
+  "aliases": [
+    "BharatGen AI"
+  ],
+  "homepage": "https://bharatgen.com/models/",
+  "summary": "IIT Bombay-led sovereign AI consortium developing multilingual text, speech, and vision foundation models for India.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://bharatgen.com/models/",
+      "publisher": "BharatGen",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official BharatGen models portal listing the Param, Patram, Shrutam, and Sooktam model families."
+    },
+    {
+      "id": "pib",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194204",
+      "publisher": "Press Information Bureau",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Government of India briefing detailing BharatGen led by Prof. Ganesh Ramakrishnan at IIT Bombay."
+    }
+  ]
+}

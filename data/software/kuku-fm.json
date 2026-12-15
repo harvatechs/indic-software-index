@@ -1,0 +1,78 @@
+{
+  "id": "kuku-fm",
+  "name": "Kuku FM",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://kukufm.com/",
+  "summary": "Listen to audiobooks, book summaries, and audio series in Indian regional languages.",
+  "builder_ids": [
+    "kuku-fm"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "audio",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Founded and built in India by Lal Chand Bisu, Vinod Kumar Meena, and Vikas Goyal.",
+    "source_ids": [
+      "home",
+      "play"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "home"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "mr",
+    "bn",
+    "ta",
+    "te",
+    "gu"
+  ],
+  "release_year": 2018,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://kukufm.com/",
+      "publisher": "Kuku FM",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Kuku FM platform page."
+    },
+    {
+      "id": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.vlv.aravali",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Google Play listing for Kuku FM identifying Indian publisher details."
+    }
+  ]
+}

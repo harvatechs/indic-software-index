@@ -1,0 +1,61 @@
+{
+  "id": "arattai",
+  "name": "Arattai",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.arattai.in/",
+  "summary": "Send messages, share files and make voice or video calls.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "communication",
+  "tags": [
+    "messaging"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Zoho founder Sridhar Vembu identified India as the development location for Zoho products, including Arattai.",
+    "source_ids": [
+      "origin"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.arattai.in/",
+      "publisher": "Arattai",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "The official site and FAQ credit Zoho and describe chat, file sharing, and voice/video calls."
+    },
+    {
+      "id": "origin",
+      "url": "https://upstox.com/news/business-news/latest-updates/zoho-founder-sridhar-vembu-sets-record-straight-on-arattai-data-hosting-and-development/article-182222/",
+      "publisher": "Upstox",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Reports Zoho founder Sridhar Vembu's statement that Arattai is developed in India."
+    }
+  ]
+}

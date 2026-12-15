@@ -1,0 +1,24 @@
+{
+  "id": "drdo",
+  "name": "Defence Research and Development Organisation",
+  "kind": "public",
+  "aliases": [
+    "DRDO"
+  ],
+  "homepage": "https://www.drdo.gov.in/",
+  "summary": "India's defence research agency that co-developed Maya OS with C-DAC and NIC for the Ministry of Defence.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ddnews",
+      "url": "https://ddnews.gov.in/%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%AF-%E0%A4%A8%E0%A5%87-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%B8%E0%A4%BF%E0%A4%A4/",
+      "publisher": "DD News",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Government broadcaster report identifying DRDO, C-DAC, and NIC as the agencies behind Maya OS."
+    }
+  ]
+}

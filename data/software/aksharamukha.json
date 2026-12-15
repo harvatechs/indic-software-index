@@ -1,0 +1,90 @@
+{
+  "id": "aksharamukha",
+  "name": "Aksharamukha",
+  "aliases": [
+    "Aksharamukha Script Converter"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.aksharamukha.com/",
+  "summary": "Script converter and transliteration tool supporting 120 Indic and related scripts and 21 romanization schemes.",
+  "builder_ids": [
+    "vinod-rajan"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "transliteration",
+    "script-conversion",
+    "indic-scripts"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created by Dr. Vinod Rajan for Indic and Brahmic-sphere script conversion.",
+    "source_ids": [
+      "github",
+      "quora"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "AGPL-3.0"
+  },
+  "platforms": [
+    "web",
+    "android",
+    "linux"
+  ],
+  "languages": [
+    "hi",
+    "ta",
+    "te",
+    "kn",
+    "ml",
+    "bn",
+    "gu",
+    "mr",
+    "or",
+    "pa",
+    "sa"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://www.aksharamukha.com/",
+      "publisher": "Aksharamukha",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "status"
+      ],
+      "note": "Official web application."
+    },
+    {
+      "id": "github",
+      "url": "https://github.com/virtualvinodh/aksharamukha",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "license"
+      ],
+      "note": "Official source repository specifying GNU AGPL 3.0 license."
+    },
+    {
+      "id": "quora",
+      "url": "https://www.quora.com/Who-translated-the-Indian-Constitution-from-English-to-Kannada",
+      "publisher": "Quora",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Attributes Aksharamukha to Dr. Vinod Rajan."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "indicconformer",
+  "name": "IndicConformer",
+  "aliases": [
+    "IndicConformerASR"
+  ],
+  "kind": "model",
+  "homepage": "https://github.com/AI4Bharat/IndicConformerASR",
+  "summary": "Hybrid CTC-RNNT Conformer automatic speech recognition model suite for all 22 official Indian languages.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "asr",
+    "speech-recognition",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by AI4Bharat at IIT Madras and listed on IndiaAI's AIKosh model portal.",
+    "source_ids": [
+      "github",
+      "aikosh"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "MIT"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "as",
+    "bn",
+    "brx",
+    "doi",
+    "gom",
+    "gu",
+    "hi",
+    "kn",
+    "ks",
+    "mai",
+    "ml",
+    "mr",
+    "mni",
+    "ne",
+    "or",
+    "pa",
+    "sa",
+    "sat",
+    "sd",
+    "ta",
+    "te",
+    "ur"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/AI4Bharat/IndicConformerASR",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official repository confirming MIT license and support for 22 official Indian languages."
+    },
+    {
+      "id": "aikosh",
+      "url": "https://aikosh.indiaai.gov.in/home/models/details/aibharat_indicconformer.html",
+      "publisher": "AIKosh (IndiaAI)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "license",
+        "weights"
+      ],
+      "note": "IndiaAI model catalog listing IndicConformer under MIT license."
+    }
+  ]
+}

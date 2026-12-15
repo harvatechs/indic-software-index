@@ -1,0 +1,24 @@
+{
+  "id": "floydwiz-technologies",
+  "name": "Floydwiz Technologies Pvt Ltd",
+  "kind": "company",
+  "aliases": [
+    "Primebook"
+  ],
+  "homepage": "https://www.primebook.in/",
+  "summary": "Delhi-based Indian hardware and software company behind Primebook laptops and PrimeOS.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "primebook",
+      "url": "https://www.primebook.in/",
+      "publisher": "Primebook",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Footer identifies Floydwiz Technologies Pvt Ltd in Sultanpur, Delhi."
+    }
+  ]
+}

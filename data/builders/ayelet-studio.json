@@ -1,0 +1,24 @@
+{
+  "id": "ayelet-studio",
+  "name": "Ayelet Studio",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://ayelet.studio/",
+  "summary": "Independent narrative-first video game development studio based in Chennai, Tamil Nadu.",
+  "location": "Chennai, Tamil Nadu",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://ayelet.studio/",
+      "publisher": "Ayelet Studio",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Ayelet Studio website listing Chennai, Tamil Nadu studio location."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "smc",
+  "name": "Swathanthra Malayalam Computing",
+  "kind": "community",
+  "aliases": [
+    "SMC",
+    "Indic Project"
+  ],
+  "homepage": "https://github.com/smc/Indic-Keyboard",
+  "summary": "Free software collective in India developing Indic language fonts, input methods, and computing tools.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "smc-blog",
+      "url": "https://blog.smc.org.in/tag/announcements/page/2/",
+      "publisher": "Swathanthra Malayalam Computing",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official SMC announcement blog referencing Indic Keyboard releases."
+    }
+  ]
+}

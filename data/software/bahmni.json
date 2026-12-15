@@ -1,0 +1,81 @@
+{
+  "id": "bahmni",
+  "name": "Bahmni",
+  "aliases": [
+    "OpenMRS Distro Bahmni"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.bahmni.org/",
+  "summary": "Open-source hospital management system and electronic medical record (EMR) combining OpenMRS, OpenELIS, and ERP modules for low-resource clinics.",
+  "builder_ids": [
+    "thoughtworks-india"
+  ],
+  "category": "health",
+  "tags": [
+    "emr",
+    "hmis",
+    "foss",
+    "digital-public-good"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created by Thoughtworks engineering teams in India starting with Jan Swasthya Sahyog (Bilaspur) and maintained with the Bahmni Coalition.",
+    "source_ids": [
+      "bahmni-home",
+      "tw-bahmni-dpg",
+      "bahmni-notice"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MPL-2.0"
+  },
+  "platforms": [
+    "linux",
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "bahmni-home",
+      "url": "https://www.bahmni.org/",
+      "publisher": "Bahmni Coalition",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official website describing Bahmni's EMR/HMIS architecture and Digital Public Good recognition."
+    },
+    {
+      "id": "tw-bahmni-dpg",
+      "url": "https://www.thoughtworks.com/en-in/about-us/news/2021/bahmni-dpg",
+      "publisher": "Thoughtworks India",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Thoughtworks India MD statement confirming Thoughtworks designed Bahmni in India."
+    },
+    {
+      "id": "bahmni-notice",
+      "url": "https://github.com/Bahmni/openmrs-distro-bahmni/blob/master/NOTICE",
+      "publisher": "GitHub / Bahmni",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "States source code was generated at Thoughtworks and bundled Bahmni modules are licensed under MPL-2.0 (with bahmni.ie.apps under AGPL-3.0)."
+    }
+  ]
+}

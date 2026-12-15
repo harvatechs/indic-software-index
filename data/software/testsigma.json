@@ -1,0 +1,80 @@
+{
+  "id": "testsigma",
+  "name": "Testsigma",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://testsigma.com/",
+  "summary": "Automate web, mobile, API, and desktop software testing with an open-source and AI-assisted quality engineering platform.",
+  "builder_ids": [
+    "testsigma"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "testing",
+    "test-automation"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Bengaluru and Chennai by Testsigma's engineering teams.",
+    "source_ids": [
+      "github",
+      "astaqc"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "web",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/testsigmahq/testsigma",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin",
+        "license"
+      ],
+      "note": "Official repository states Apache License 2.0 and notes engineering teams in Bangalore and Chennai."
+    },
+    {
+      "id": "license",
+      "url": "https://github.com/testsigmahq/testsigma/blob/dev/LICENSE",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license"
+      ],
+      "note": "Repository LICENSE file confirms Apache License 2.0."
+    },
+    {
+      "id": "astaqc",
+      "url": "https://www.astaqc.com/software-testing-blog/top-qa-outsourcing-companies-india-2026",
+      "publisher": "AstaQC",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Describes Testsigma as an AI-powered test automation platform built in Bangalore."
+    }
+  ]
+}

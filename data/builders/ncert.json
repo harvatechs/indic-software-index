@@ -1,0 +1,24 @@
+{
+  "id": "ncert",
+  "name": "NCERT",
+  "kind": "public",
+  "aliases": [
+    "National Council of Educational Research and Training"
+  ],
+  "homepage": "https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf",
+  "summary": "Autonomous Indian public education body under the Ministry of Education overseeing DIKSHA.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "sop",
+      "url": "https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf",
+      "publisher": "CIET-NCERT",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "NCERT document stating DIKSHA is an initiative of NCERT under the Ministry of Education."
+    }
+  ]
+}

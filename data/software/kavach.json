@@ -1,0 +1,84 @@
+{
+  "id": "kavach",
+  "name": "Kavach",
+  "aliases": [
+    "Kavach Authentication"
+  ],
+  "kind": "app",
+  "homepage": "https://kavach.mail.gov.in/",
+  "summary": "Authenticate logins to Indian government @gov.in and @nic.in email and IT systems using push notifications and time-based OTPs.",
+  "builder_ids": [
+    "nic-india"
+  ],
+  "category": "security",
+  "tags": [
+    "2fa",
+    "authentication",
+    "government"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and operated by the National Informatics Centre (NIC) in New Delhi, India.",
+    "source_ids": [
+      "play-store",
+      "nic-guide"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "play-store",
+      "url": "https://play.google.com/store/apps/details?id=com.gov.in&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official Google Play listing by National Informatics Centre describing OTP and one-click login."
+    },
+    {
+      "id": "nic-guide",
+      "url": "https://www.tndistricts.nic.in/kavach/kavach_install_guide_eng.pdf",
+      "publisher": "National Informatics Centre",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "origin"
+      ],
+      "note": "NIC Tamil Nadu guide documenting https://kavach.mail.gov.in/ desktop and mobile installation."
+    },
+    {
+      "id": "cbic-guide",
+      "url": "https://cgstcustvmzone.gov.in/hindi/wp-content/uploads/PDFs/20210629%20kavach%20app.pdf",
+      "publisher": "Central Board of Indirect Taxes and Customs",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "Government circular mandating NIC Kavach 2FA for @gov.in and @nic.in email access."
+    }
+  ]
+}

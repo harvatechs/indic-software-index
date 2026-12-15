@@ -1,0 +1,25 @@
+{
+  "id": "cropin",
+  "name": "Cropin Technology Solutions",
+  "kind": "company",
+  "aliases": [
+    "Cropin",
+    "CropIn"
+  ],
+  "homepage": "https://www.cropin.com/company/",
+  "summary": "Bengaluru-based agritech AI and SaaS company founded in 2010 by Krishna Kumar and Kunal Prasad.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cropin-about",
+      "url": "https://www.cropin.com/company/",
+      "publisher": "Cropin",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Cropin company page detailing its founding in 2010 and leadership."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "aeos-games",
+  "name": "Aeos Games",
+  "kind": "company",
+  "aliases": [
+    "Aeos Ventures"
+  ],
+  "homepage": "https://www.aeoscompany.com/",
+  "summary": "Bengaluru-based video game studio developing Unleash the Avatar.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.aeoscompany.com/",
+      "publisher": "AEOS",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official parent company portal identifying Aeos Games in Bengaluru."
+    }
+  ]
+}

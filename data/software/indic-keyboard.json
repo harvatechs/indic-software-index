@@ -1,0 +1,83 @@
+{
+  "id": "indic-keyboard",
+  "name": "Indic Keyboard",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://github.com/smc/Indic-Keyboard",
+  "summary": "Open-source Android keyboard supporting 23 languages and 60 layouts for typing Indian scripts and transliteration.",
+  "builder_ids": [
+    "smc"
+  ],
+  "category": "utilities",
+  "tags": [
+    "keyboard",
+    "indic-languages",
+    "foss",
+    "android"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Swathanthra Malayalam Computing (SMC), an Indian free-software collective.",
+    "source_ids": [
+      "fdroid-indic",
+      "globalvoices-indic"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "android"
+  ],
+  "languages": [
+    "ml",
+    "hi",
+    "ta",
+    "bn",
+    "gu",
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github-indic",
+      "url": "https://github.com/smc/Indic-Keyboard",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official SMC mirror repository noting support for 23 languages and 60 layouts."
+    },
+    {
+      "id": "fdroid-indic",
+      "url": "https://gitlab.com/fdroid/fdroiddata/tree/master/metadata/org.smc.inputmethod.indic.yml",
+      "publisher": "F-Droid",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "origin"
+      ],
+      "note": "Confirms Apache-2.0 license, SMC authorship, and active F-Droid packaging."
+    },
+    {
+      "id": "globalvoices-indic",
+      "url": "https://globalvoices.org/2015/06/12/the-newly-updated-indic-keyboard-app-now-supports-22-asian-languages/",
+      "publisher": "Global Voices",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Reports on Swathanthra Malayalam Computing's development of Indic Keyboard."
+    }
+  ]
+}

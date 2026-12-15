@@ -1,0 +1,85 @@
+{
+  "id": "boss-linux",
+  "name": "BOSS GNU/Linux",
+  "aliases": [
+    "BOSS Linux",
+    "Bharat Operating System Solutions"
+  ],
+  "kind": "os",
+  "homepage": "https://bosslinux.in/",
+  "summary": "Run a Debian-derived Linux operating system localized for Indian languages and public-sector deployments.",
+  "builder_ids": [
+    "cdac"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "foss",
+    "linux",
+    "indic-languages",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Chennai, Tamil Nadu",
+    "note": "Developed and maintained by C-DAC Chennai under MeitY, Government of India.",
+    "source_ids": [
+      "portal",
+      "cdac"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "GPL-2.0-or-later",
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "as", "bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "pa", "ta", "te", "ur"
+  ],
+  "upstream": {
+    "name": "Debian",
+    "url": "https://www.debian.org/",
+    "note": "Derived from Debian GNU/Linux with Indian-language localization, desktop tooling, and hardened government editions.",
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "release_year": 2007,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://bosslinux.in/",
+      "publisher": "C-DAC (BOSS)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "upstream"
+      ],
+      "note": "Official BOSS GNU/Linux portal documenting Debian base, Indian-language support, and GPL licensing."
+    },
+    {
+      "id": "cdac",
+      "url": "https://www.cdac.in/index.aspx?id=pk_oss_oss_boss",
+      "publisher": "C-DAC",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "C-DAC project page detailing BOSS development and editions."
+    }
+  ]
+}

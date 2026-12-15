@@ -1,0 +1,88 @@
+{
+  "id": "sharechat",
+  "name": "ShareChat",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://sharechat.com/",
+  "summary": "Multilingual social media and content-sharing platform supporting 15 Indian languages.",
+  "builder_ids": [
+    "mohalla-tech"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "social-media",
+    "indic-languages",
+    "video"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created by Bengaluru-based Mohalla Tech Pvt Ltd, incorporated in January 2015 by IIT Kanpur graduates and launched in October 2015.",
+    "source_ids": [
+      "about",
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "hi",
+    "te",
+    "ml",
+    "mr",
+    "ta",
+    "kn",
+    "bn",
+    "gu",
+    "pa",
+    "as"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://sharechat.com/",
+      "publisher": "ShareChat",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official ShareChat web portal."
+    },
+    {
+      "id": "about",
+      "url": "https://sharechat.com/about",
+      "publisher": "ShareChat",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Documents Bengaluru headquarters and product timeline from 2015 to 2026."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ShareChat",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Confirms Mohalla Tech Pvt Ltd in Bengaluru and 15 Indian languages."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nha",
+  "name": "National Health Authority (NHA)",
+  "kind": "public",
+  "aliases": [
+    "NHA"
+  ],
+  "homepage": "https://abdm.gov.in/",
+  "summary": "Attached office of MoHFW implementing the Ayushman Bharat Digital Mission and citizen health apps.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "abdm-home",
+      "url": "https://abdm.gov.in/",
+      "publisher": "National Health Authority",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official NHA Ayushman Bharat Digital Mission website."
+    }
+  ]
+}

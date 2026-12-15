@@ -1,0 +1,80 @@
+{
+  "id": "indus-os",
+  "name": "Indus OS",
+  "aliases": [
+    "Firstouch OS"
+  ],
+  "kind": "os",
+  "homepage": "https://www.jswvc.com/indusos",
+  "summary": "Historical regional-language Android mobile operating system developed in Mumbai before pivoting to an app store in 2019.",
+  "builder_ids": [
+    "oslabs"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "mobile-os",
+    "android-based",
+    "indic-languages"
+  ],
+  "status": "discontinued",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Mumbai, India by OSLabs Technology (India) Private Limited.",
+    "source_ids": [
+      "jswvc",
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "phonepe-scope",
+      "url": "https://www.phonepe.com/report-vulnerability/",
+      "publisher": "PhonePe",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "status"
+      ],
+      "note": "Official PhonePe security scope listing Indus OS App Store and Indus OS Developer Dashboard after acquisition."
+    },
+    {
+      "id": "jswvc",
+      "url": "https://www.jswvc.com/indusos",
+      "publisher": "JSW Ventures",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Describes IndusOS as an Android-based mobile OS with vernacular support headquartered in Mumbai."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Indus_Appstore",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "origin"
+      ],
+      "note": "Documents that Indus OS was originally a custom Android distribution that switched to an app store in 2019 and was acquired by PhonePe."
+    }
+  ],
+  "status_note": "Historical regional-language Android mobile operating system developed in Mumbai before pivoting to an app store in 2019."
+}

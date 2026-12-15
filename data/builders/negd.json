@@ -1,0 +1,26 @@
+{
+  "id": "negd",
+  "name": "National e-Governance Division",
+  "kind": "public",
+  "aliases": [
+    "NeGD"
+  ],
+  "homepage": "https://negd.gov.in/",
+  "summary": "Public division under MeitY implementing Digital India platforms such as DigiLocker.",
+  "location": "New Delhi",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://negd.gov.in/",
+      "publisher": "NeGD",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official National e-Governance Division portal."
+    }
+  ]
+}

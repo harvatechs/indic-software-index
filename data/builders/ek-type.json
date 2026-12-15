@@ -1,0 +1,22 @@
+{
+  "id": "ek-type",
+  "name": "Ek Type",
+  "kind": "community",
+  "aliases": [],
+  "homepage": "https://ektype.in/",
+  "summary": "Mumbai-based collective of type designers creating open-source and contemporary Indic and multi-script typefaces.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://ektype.in/",
+      "publisher": "Ek Type",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Ek Type website listing its Mumbai studio address and contact details."
+    }
+  ]
+}

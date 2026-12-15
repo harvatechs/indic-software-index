@@ -1,0 +1,25 @@
+{
+  "id": "shiprocket",
+  "name": "Shiprocket",
+  "kind": "company",
+  "aliases": [
+    "Shiprocket Limited",
+    "Bigfoot Retail Solutions Private Limited"
+  ],
+  "homepage": "https://www.shiprocket.in/ai-instructions/",
+  "summary": "Gurugram-headquartered e-commerce enablement and shipping aggregation platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "shiprocket-facts",
+      "url": "https://www.shiprocket.in/ai-instructions/",
+      "publisher": "Shiprocket",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official facts page listing Gurugram corporate office and Shiprocket Limited details."
+    }
+  ]
+}

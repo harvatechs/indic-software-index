@@ -1,0 +1,75 @@
+{
+  "id": "jiochat",
+  "name": "JioChat",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.jio.com/apps/jiochat/",
+  "summary": "Multilingual messaging and video calling application supporting 10 Indian languages.",
+  "builder_ids": [
+    "jio-platforms"
+  ],
+  "category": "communication",
+  "tags": [
+    "messaging",
+    "video-calls",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Jio Platforms, an Indian technology company headquartered in Navi Mumbai, Maharashtra.",
+    "source_ids": [
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.jio.com/apps/jiochat/",
+      "publisher": "Jio",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official JioChat page describing messaging, video calling, and 10 Indian languages."
+    },
+    {
+      "id": "faq",
+      "url": "https://www.jio.com/help/faq/jio-apps/jiochat/what-is-jiochat/",
+      "publisher": "Jio",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "Official FAQ confirming availability on Android, iPhone, and JioPhone."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jio_Platforms",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Lists JioChat under Jio apps built by Navi Mumbai-headquartered Jio Platforms."
+    }
+  ]
+}

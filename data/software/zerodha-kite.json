@@ -1,0 +1,82 @@
+{
+  "id": "zerodha-kite",
+  "name": "Zerodha Kite",
+  "aliases": [
+    "Kite"
+  ],
+  "kind": "platform",
+  "homepage": "https://zerodha.com/products/kite/",
+  "summary": "Web and mobile stock trading and investment platform with charting, order management, and Kite Connect APIs.",
+  "builder_ids": [
+    "zerodha"
+  ],
+  "category": "finance",
+  "tags": [
+    "trading",
+    "investing",
+    "brokerage",
+    "api-client"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Bengaluru by Zerodha's in-house technology team.",
+    "source_ids": [
+      "kite-manual",
+      "et-kite"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "kite-home",
+      "url": "https://zerodha.com/products/kite/",
+      "publisher": "Zerodha",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Kite product page detailing trading, charting, GTT orders, and Kite Connect."
+    },
+    {
+      "id": "kite-manual",
+      "url": "https://kite.trade/docs/kite/",
+      "publisher": "Zerodha",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license"
+      ],
+      "note": "User manual copyrighted to Zerodha Technology Pvt."
+    },
+    {
+      "id": "et-kite",
+      "url": "https://m.economictimes.com/small-biz/startups/discount-broking-firm-zerodha-throws-open-its-kite-connect-to-financial-technology-startups/articleshow/50165572.cms",
+      "publisher": "The Economic Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Reports Bengaluru-based Zerodha opening Kite Connect APIs."
+    }
+  ]
+}

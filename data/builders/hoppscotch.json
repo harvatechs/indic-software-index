@@ -1,0 +1,24 @@
+{
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://hoppscotch.io/",
+  "summary": "Open-source API development platform founded by Liyas Thomas in Kerala, India.",
+  "location": "Kochi, Kerala",
+  "repository": "https://github.com/hoppscotch/hoppscotch",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "publisher": "GitHub (Hoppscotch)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official open-source repository identifying the Hoppscotch organization."
+    }
+  ]
+}

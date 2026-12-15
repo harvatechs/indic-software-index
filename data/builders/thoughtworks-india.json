@@ -1,0 +1,26 @@
+{
+  "id": "thoughtworks-india",
+  "name": "Thoughtworks India",
+  "kind": "company",
+  "aliases": [
+    "ThoughtWorks India",
+    "Thoughtworks",
+    "Bahmni Coalition"
+  ],
+  "homepage": "https://www.thoughtworks.com/en-in/about-us/news/2021/bahmni-dpg",
+  "summary": "Technology consultancy whose India engineering teams created and maintain the Bahmni open-source EMR.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "tw-bahmni",
+      "url": "https://www.thoughtworks.com/en-in/about-us/news/2021/bahmni-dpg",
+      "publisher": "Thoughtworks India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Thoughtworks India announcement detailing its creation and stewardship of Bahmni."
+    }
+  ]
+}

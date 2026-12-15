@@ -1,0 +1,68 @@
+{
+  "id": "fossee-optimization-toolbox",
+  "name": "FOSSEE Optimization Toolbox",
+  "aliases": [
+    "FOT"
+  ],
+  "kind": "library",
+  "homepage": "https://github.com/FOSSEE/FOSSEE-Optimization-toolbox",
+  "summary": "Open-source optimization toolbox for Scilab interfacing CLP, CBC, IPOPT, and BONMIN solvers.",
+  "builder_ids": [
+    "fossee-iit-bombay"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "optimization",
+    "scilab",
+    "scientific-computing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by the FOSSEE team at IIT Bombay.",
+    "source_ids": [
+      "github",
+      "fossee"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "EPL-2.0"
+  },
+  "platforms": [
+    "linux",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/FOSSEE/FOSSEE-Optimization-toolbox",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "license",
+        "status"
+      ],
+      "note": "Official repository showing EPL-2.0 license and Linux/Windows support."
+    },
+    {
+      "id": "fossee",
+      "url": "https://fossee.in/list-of-fellowship-tasks",
+      "publisher": "FOSSEE",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists ongoing development of FOSSEE Optimization Toolbox at IIT Bombay."
+    }
+  ]
+}

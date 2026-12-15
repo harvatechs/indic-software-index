@@ -1,0 +1,25 @@
+{
+  "id": "one97-communications",
+  "name": "One97 Communications",
+  "kind": "company",
+  "aliases": [
+    "Paytm",
+    "One 97 Communications Ltd"
+  ],
+  "homepage": "https://paytm.com/",
+  "summary": "Noida-headquartered digital payments and financial services company operating Paytm.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "paytm-contact",
+      "url": "https://paytm.com/contact-us",
+      "publisher": "Paytm",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official corporate headquarters and office details for One97 Communications in Noida."
+    }
+  ]
+}

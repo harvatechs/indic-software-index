@@ -1,0 +1,24 @@
+{
+  "id": "keka",
+  "name": "Keka HR",
+  "kind": "company",
+  "aliases": [
+    "Keka"
+  ],
+  "homepage": "https://www.keka.com/",
+  "summary": "Hyderabad-headquartered HR technology company building payroll, attendance, and talent management software.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "keka-about",
+      "url": "https://www.keka.com/about-keka",
+      "publisher": "Keka HR",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official company story describing Keka's founding and product development."
+    }
+  ]
+}

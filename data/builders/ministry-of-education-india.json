@@ -1,0 +1,25 @@
+{
+  "id": "ministry-of-education-india",
+  "name": "Ministry of Education, Government of India",
+  "kind": "public",
+  "aliases": [
+    "MoE",
+    "MHRD"
+  ],
+  "homepage": "https://swayam.gov.in/",
+  "summary": "Union ministry overseeing national digital education platforms including SWAYAM and Virtual Labs under NMEICT.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "swayam",
+      "url": "https://swayam.gov.in/about",
+      "publisher": "SWAYAM",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official SWAYAM about page identifying it as a Government of India Ministry of Education programme."
+    }
+  ]
+}

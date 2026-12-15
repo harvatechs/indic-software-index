@@ -1,0 +1,27 @@
+{
+  "id": "cdac",
+  "name": "Centre for Development of Advanced Computing",
+  "kind": "public",
+  "aliases": [
+    "C-DAC",
+    "CDAC"
+  ],
+  "homepage": "https://www.cdac.in/",
+  "summary": "Indian public R&D organization under MeitY developing operating systems, telemedicine, and computing systems.",
+  "location": "Pune, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.cdac.in/",
+      "publisher": "C-DAC",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official C-DAC portal."
+    }
+  ]
+}

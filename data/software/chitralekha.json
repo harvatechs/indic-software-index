@@ -1,0 +1,71 @@
+{
+  "id": "chitralekha",
+  "name": "Chitralekha",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://github.com/AI4Bharat/Chitralekha",
+  "summary": "Open-source video transcreation platform for Indic languages supporting transcription, translation, subtitling, and voice-over.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "subtitling",
+    "dubbing",
+    "transcreation",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by AI4Bharat at IIT Madras integrating IndicASR, IndicTrans, IndicXlit, and IndicTTS.",
+    "source_ids": [
+      "github",
+      "aim"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/AI4Bharat/Chitralekha",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official repository specifying MIT license and IIT Madras AI4Bharat authorship."
+    },
+    {
+      "id": "aim",
+      "url": "https://analyticsindiamag.com/ai-trends/indian-ai-models-that-made-history-in-2024",
+      "publisher": "Analytics India Magazine",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Covers Chitralekha as an Indian Indic-language video annotation and dubbing tool."
+    }
+  ]
+}

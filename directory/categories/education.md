@@ -1,0 +1,14 @@
+# Education
+
+Learning platforms, digital textbooks, and open educational infrastructure.
+
+- **[DIKSHA](https://diksha.gov.in/)** — India's national digital education platform for school teachers and students, providing QR-coded textbooks, courses, and assessments. · [NCERT](../../directory/builders/README.md#ncert), [EkStep Foundation](../../directory/builders/README.md#ekstep-foundation) · [Origin](https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf) · [Details](../../directory/details/diksha.md)
+- **[e-Yantra IoT Platform](https://github.com/E-yantra/iot-platform)** — Open-source Java-based IoT device management and telemetry platform developed by e-Yantra for engineering institutes. · [e-Yantra, IIT Bombay](../../directory/builders/README.md#e-yantra-iit-bombay) · `open-source` · [Origin](https://github.com/E-yantra/iot-platform) · [Details](../../directory/details/e-yantra-iot-platform.md)
+- **[OLabs](https://www.amrita.edu/project/online-labs/)** — Interactive school science, mathematics, and English virtual lab simulations aligned with NCERT/SCERT curricula for classes 9 to 12. · [Amrita CREATE & C-DAC Mumbai](../../directory/builders/README.md#amrita-create--c-dac-mumbai) · [Origin](https://www.amrita.edu/project/online-labs/) · [Details](../../directory/details/olabs.md)
+- **[Spoken Tutorial](https://spoken-tutorial.org/)** — IIT Bombay open-source online learning and testing platform offering FOSS audio-video tutorials across 22 Indian languages. · [Spoken Tutorial Project, IIT Bombay](../../directory/builders/README.md#spoken-tutorial-project-iit-bombay) · `open-source` · [Origin](https://github.com/Spoken-tutorial/spoken-website) · [Details](../../directory/details/spoken-tutorial.md)
+- **[Sunbird](https://www.sunbird.org/)** — Build and deploy population-scale digital learning, credentialing, and textbook platforms. · [EkStep Foundation](../../directory/builders/README.md#ekstep-foundation) · `open-source` · [Origin](https://www.sunbird.org/) · [Details](../../directory/details/sunbird.md)
+- **[SWAYAM](https://swayam.gov.in/)** — Indian national MOOC platform delivering university, college, and teacher-training courses with academic credit transfer. · [Ministry of Education, Government of India](../../directory/builders/README.md#ministry-of-education-government-of-india) · [Origin](https://swayam.gov.in/about) · [Details](../../directory/details/swayam.md)
+- **[Virtual Labs](https://www.vlab.co.in/)** — Remote-access and simulation-based science and engineering laboratory platform under the Ministry of Education's NMEICT. · [Ministry of Education, Government of India](../../directory/builders/README.md#ministry-of-education-government-of-india) · [Origin](https://www.vlab.co.in/) · [Details](../../directory/details/virtual-labs.md)
+
+---
+[Back to Directory](../README.md)

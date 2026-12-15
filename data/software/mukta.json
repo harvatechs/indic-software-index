@@ -1,0 +1,80 @@
+{
+  "id": "mukta",
+  "name": "Mukta",
+  "aliases": [
+    "Mukta Vaani",
+    "Mukta Malar",
+    "Mukta Mahee"
+  ],
+  "kind": "other",
+  "homepage": "https://github.com/EkType/Mukta",
+  "summary": "Open-source, Unicode-compliant mono-linear font family supporting Devanagari, Gujarati, Gurmukhi, Tamil, and Latin scripts.",
+  "builder_ids": [
+    "ek-type"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "fonts",
+    "typography",
+    "foss",
+    "indian-scripts"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed and led by Ek Type, a collective of type designers based in Mumbai, India.",
+    "source_ids": [
+      "github",
+      "google-fonts"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "OFL-1.1"
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "web"
+  ],
+  "languages": [
+    "hi",
+    "mr",
+    "gu",
+    "pa",
+    "ta",
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/EkType/Mukta",
+      "publisher": "GitHub / Ek Type",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license"
+      ],
+      "note": "Official repository including OFL.txt (OFL-1.1) and stating the project is led by Ek Type in Mumbai."
+    },
+    {
+      "id": "google-fonts",
+      "url": "https://fonts.google.com/specimen/Mukta",
+      "publisher": "Google Fonts",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin",
+        "status"
+      ],
+      "note": "Credits Ek Type designers (Girish Dalvi, Yashodeep Gholap, Noopur Datye, Pallavi Karambelkar, Aadarsh Rajan, Shuchita Grover)."
+    }
+  ]
+}

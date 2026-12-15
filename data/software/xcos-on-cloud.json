@@ -1,0 +1,66 @@
+{
+  "id": "xcos-on-cloud",
+  "name": "Xcos on Cloud",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://github.com/FOSSEE/xcos_on_cloud",
+  "summary": "Browser-based graphical block diagram simulator bringing Scilab's Xcos simulation environment to the web.",
+  "builder_ids": [
+    "fossee-iit-bombay"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "simulation",
+    "scilab",
+    "control-systems"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by the FOSSEE team at IIT Bombay and Indian engineering fellows as a web frontend/backend for Xcos.",
+    "source_ids": [
+      "github",
+      "newsletter"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/FOSSEE/xcos_on_cloud",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license"
+      ],
+      "note": "Official repository under MIT license crediting FOSSEE IIT Bombay developers."
+    },
+    {
+      "id": "newsletter",
+      "url": "https://static.fossee.in/fossee/newsletters/Newsletter-May2017.pdf",
+      "publisher": "FOSSEE",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Documents FOSSEE's development of Scilab & Xcos on Cloud on C-DAC GARUDA."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nodding-heads-games",
+  "name": "Nodding Heads Games",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.noddingheadsgames.com/",
+  "summary": "Independent video game studio based in Pune, India, founded by Shruti Ghosh, Avichal Singh, and Ian Maude.",
+  "location": "Pune, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.noddingheadsgames.com/",
+      "publisher": "Nodding Heads Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Nodding Heads Games studio website."
+    }
+  ]
+}

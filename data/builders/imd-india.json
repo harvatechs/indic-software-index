@@ -1,0 +1,26 @@
+{
+  "id": "imd-india",
+  "name": "India Meteorological Department",
+  "kind": "public",
+  "aliases": [
+    "IMD"
+  ],
+  "homepage": "https://mausam.imd.gov.in/",
+  "summary": "National meteorological agency of India providing weather forecasts and agro-meteorological advisories.",
+  "location": "New Delhi",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://mausam.imd.gov.in/",
+      "publisher": "India Meteorological Department",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official IMD portal."
+    }
+  ]
+}

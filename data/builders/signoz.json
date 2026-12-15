@@ -1,0 +1,24 @@
+{
+  "id": "signoz",
+  "name": "SigNoz",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://signoz.io/",
+  "summary": "Observability software company founded by Pranay Prateek and Ankit Nayan with engineering teams in India.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/SigNoz/signoz",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://signoz.io/",
+      "publisher": "SigNoz",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official SigNoz website."
+    }
+  ]
+}

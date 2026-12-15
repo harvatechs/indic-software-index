@@ -1,0 +1,67 @@
+{
+  "id": "chalo",
+  "name": "Chalo",
+  "aliases": [
+    "Chalo App"
+  ],
+  "kind": "app",
+  "homepage": "https://chalo.com/",
+  "summary": "Live city bus tracking, crowd indicator, mobile bus tickets/passes, and smart card transit app across Indian cities.",
+  "builder_ids": [
+    "chalo-mobility"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "bus-transit",
+    "ticketing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Navi Mumbai, Maharashtra by Chalo Mobility Private Limited, founded in 2014.",
+    "source_ids": [
+      "chalo-home",
+      "chalo-wef"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "chalo-home",
+      "url": "https://chalo.com/",
+      "publisher": "Chalo Mobility",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Chalo site detailing live bus tracking, mobile tickets/passes, and Navi Mumbai office."
+    },
+    {
+      "id": "chalo-wef",
+      "url": "https://www.weforum.org/organizations/chalo-mobility-private-limited",
+      "publisher": "World Economic Forum",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "WEF profile confirming Navi Mumbai, India origin and deployments across 52+ Indian cities."
+    }
+  ]
+}

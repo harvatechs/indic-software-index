@@ -1,0 +1,27 @@
+{
+  "id": "ekstep-foundation",
+  "name": "EkStep Foundation",
+  "kind": "community",
+  "aliases": [
+    "EkStep"
+  ],
+  "homepage": "https://ekstep.org/",
+  "summary": "Bengaluru-based non-profit foundation stewarding the open-source Sunbird digital learning infrastructure.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/project-sunbird",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://ekstep.org/",
+      "publisher": "EkStep Foundation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official EkStep Foundation website."
+    }
+  ]
+}

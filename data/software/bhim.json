@@ -1,0 +1,77 @@
+{
+  "id": "bhim",
+  "name": "BHIM",
+  "aliases": [
+    "Bharat Interface for Money",
+    "भीम"
+  ],
+  "kind": "app",
+  "homepage": "https://www.bhimupi.org.in/",
+  "summary": "Send and receive instant bank-to-bank payments using India's Unified Payments Interface (UPI).",
+  "builder_ids": [
+    "npci"
+  ],
+  "category": "finance",
+  "tags": [
+    "finance",
+    "payments",
+    "upi"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Developed by the National Payments Corporation of India (NPCI).",
+    "source_ids": [
+      "portal",
+      "npci"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2016,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://www.bhimupi.org.in/",
+      "publisher": "NPCI (BHIM)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official BHIM portal detailing UPI payments and NPCI ownership."
+    },
+    {
+      "id": "npci",
+      "url": "https://www.npci.org.in/what-we-do/bhim/product-overview",
+      "publisher": "NPCI",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "NPCI product overview for BHIM."
+    }
+  ]
+}

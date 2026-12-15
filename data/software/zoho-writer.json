@@ -1,0 +1,71 @@
+{
+  "id": "zoho-writer",
+  "name": "Zoho Writer",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/writer/",
+  "summary": "Create, edit, and collaborate on documents with mail merge, automation, and offline sync.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "productivity",
+  "tags": [
+    "office"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Chennai, Tamil Nadu",
+    "note": "Built by Zoho Corporation, whose core product engineering is based in India.",
+    "source_ids": [
+      "product",
+      "origin"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "product"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "macos",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.zoho.com/writer/",
+      "publisher": "Zoho",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Zoho Writer product page."
+    },
+    {
+      "id": "origin",
+      "url": "https://upstox.com/news/business-news/latest-updates/zoho-founder-sridhar-vembu-sets-record-straight-on-arattai-data-hosting-and-development/article-182222/",
+      "publisher": "Upstox",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Reports Zoho founder Sridhar Vembu stating all Zoho products are developed in India."
+    }
+  ]
+}

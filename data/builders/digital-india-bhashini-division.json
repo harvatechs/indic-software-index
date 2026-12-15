@@ -1,0 +1,36 @@
+{
+  "id": "digital-india-bhashini-division",
+  "name": "Digital India BHASHINI Division",
+  "kind": "public",
+  "aliases": [
+    "DIBD",
+    "BHASHINI"
+  ],
+  "homepage": "https://bhashini.gov.in/",
+  "summary": "Division under Digital India Corporation (MeitY) operating India's national AI-driven multilingual language translation platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://bhashini.gov.in/about-bhashini",
+      "publisher": "BHASHINI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official BHASHINI about page describing its mission and voice-first multilingual AI solutions."
+    },
+    {
+      "id": "pib",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341811",
+      "publisher": "Press Information Bureau",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Identifies Digital India BHASHINI Division under Digital India Corporation, MeitY."
+    }
+  ]
+}

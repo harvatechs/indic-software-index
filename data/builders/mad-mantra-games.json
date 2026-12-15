@@ -1,0 +1,24 @@
+{
+  "id": "mad-mantra-games",
+  "name": "Mad-Mantra Games",
+  "kind": "company",
+  "aliases": [
+    "Mad Mantra Games"
+  ],
+  "homepage": "https://www.madmantragames.com/",
+  "summary": "Pune-based Indian indie game studio that developed the survival horror game KAMLA.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://www.madmantragames.com/",
+      "publisher": "Mad-Mantra Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official studio website showcasing KAMLA."
+    }
+  ]
+}

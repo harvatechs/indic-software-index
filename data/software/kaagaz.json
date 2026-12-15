@@ -1,0 +1,74 @@
+{
+  "id": "kaagaz",
+  "name": "Kaagaz",
+  "aliases": [
+    "Kaagaz Scanner",
+    "कागज़"
+  ],
+  "kind": "app",
+  "homepage": "https://kaagaz.app/",
+  "summary": "Scan documents, convert images to PDF, and organize files offline on mobile devices.",
+  "builder_ids": [
+    "ordenado-labs"
+  ],
+  "category": "utilities",
+  "tags": [
+    "privacy",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in India by Ordenado Labs (co-founded by Snehanshu Gandhi, Gaurav Shrishrimal, and Tamanjit Singh Bindra).",
+    "source_ids": [
+      "home",
+      "yc"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "home"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://kaagaz.app/",
+      "publisher": "Kaagaz",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Kaagaz website."
+    },
+    {
+      "id": "yc",
+      "url": "https://www.ycombinator.com/companies/kaagaz",
+      "publisher": "Y Combinator",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Y Combinator company profile documenting Kaagaz's Indian founders and Ordenado Labs."
+    }
+  ]
+}

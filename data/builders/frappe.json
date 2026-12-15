@@ -1,0 +1,30 @@
+{
+  "id": "frappe",
+  "name": "Frappe Technologies",
+  "kind": "company",
+  "aliases": [
+    "Frappe"
+  ],
+  "previous_names": [
+    "Web Notes Technologies"
+  ],
+  "homepage": "https://frappe.io/",
+  "summary": "Mumbai-based open-source software company building the Frappe Framework and ERPNext.",
+  "location": "Mumbai, Maharashtra",
+  "repository": "https://github.com/frappe",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://frappe.io/",
+      "publisher": "Frappe Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "history"
+      ],
+      "note": "Official Frappe Technologies website."
+    }
+  ]
+}

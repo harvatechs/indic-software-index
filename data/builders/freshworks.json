@@ -1,0 +1,25 @@
+{
+  "id": "freshworks",
+  "name": "Freshworks",
+  "kind": "company",
+  "aliases": [
+    "Freshworks Inc.",
+    "Freshdesk"
+  ],
+  "homepage": "https://www.freshworks.com/",
+  "summary": "Cloud SaaS company founded in Chennai building customer service, IT service, and CRM software.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "freshworks-story",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/",
+      "publisher": "Freshworks",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Founder account detailing Freshdesk's founding and initial engineering team in Chennai."
+    }
+  ]
+}

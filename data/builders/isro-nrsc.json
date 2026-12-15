@@ -1,0 +1,25 @@
+{
+  "id": "isro-nrsc",
+  "name": "National Remote Sensing Centre (ISRO)",
+  "kind": "public",
+  "aliases": [
+    "NRSC",
+    "NRSC/ISRO"
+  ],
+  "homepage": "https://bhuvan.nrsc.gov.in/",
+  "summary": "ISRO centre in Hyderabad responsible for Earth observation data reception, processing, and geospatial platforms.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "isro",
+      "url": "https://www.isro.gov.in/SpaceApplications.html",
+      "publisher": "ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "ISRO official page identifying NRSC Hyderabad as a major ISRO centre."
+    }
+  ]
+}

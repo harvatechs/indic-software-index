@@ -1,0 +1,22 @@
+{
+  "id": "testsigma",
+  "name": "Testsigma",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://testsigma.com/",
+  "summary": "Test automation company with engineering teams in Bengaluru and Chennai.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/testsigmahq/testsigma",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Repository README notes headquarters in San Francisco with engineering teams in Bangalore and Chennai."
+    }
+  ]
+}

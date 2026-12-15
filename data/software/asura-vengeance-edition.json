@@ -1,0 +1,70 @@
+{
+  "id": "asura-vengeance-edition",
+  "name": "Asura: Vengeance Edition",
+  "aliases": [
+    "Asura"
+  ],
+  "kind": "game",
+  "homepage": "https://store.steampowered.com/app/524640/Asura_Vengeance_Edition/",
+  "summary": "Top-down hack-and-slash action roguelike inspired by Indian mythology featuring a procedural skill tree.",
+  "builder_ids": [
+    "ogre-head-studio"
+  ],
+  "category": "games",
+  "tags": [
+    "roguelike",
+    "action",
+    "indie-game",
+    "mythology"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Hyderabad-based indie studio Ogre Head Studio and released on Steam on April 13, 2017.",
+    "source_ids": [
+      "steam",
+      "edexlive"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/524640/Asura_Vengeance_Edition/",
+      "publisher": "Valve / Steam",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Steam store page confirming April 13, 2017 release and Ogre Head Studio's Hyderabad, India base."
+    },
+    {
+      "id": "edexlive",
+      "url": "https://www.edexlive.com/news/how-ogre-head-studios-asura-is-a-game-changer-in-the-indian-gaming-industry-2835.html",
+      "publisher": "EdexLive",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Interview with founder Zainuddeen Fahadh on building Asura at Ogre Head Studio in India."
+    }
+  ]
+}

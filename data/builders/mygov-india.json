@@ -1,0 +1,24 @@
+{
+  "id": "mygov-india",
+  "name": "MyGov",
+  "kind": "public",
+  "aliases": [
+    "MyGov India"
+  ],
+  "homepage": "https://www.mygov.in/",
+  "summary": "Citizen engagement division under MeitY operating the MyGov participatory governance platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "mygov-home",
+      "url": "https://www.mygov.in/",
+      "publisher": "MyGov India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official MyGov portal footer crediting MyGov and NIC."
+    }
+  ]
+}

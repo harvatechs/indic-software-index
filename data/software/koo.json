@@ -1,0 +1,86 @@
+{
+  "id": "koo",
+  "name": "Koo",
+  "aliases": [
+    "कू"
+  ],
+  "kind": "web-service",
+  "homepage": "https://en.wikipedia.org/wiki/Koo_(social_network)",
+  "reviewed_exception": "Historical reference URL shared with builder entry after domain retirement.",
+  "summary": "Post and read short-form updates across multiple Indian languages (discontinued in July 2024).",
+  "builder_ids": [
+    "bombinate-technologies"
+  ],
+  "category": "communication",
+  "tags": [
+    "indic-languages"
+  ],
+  "status": "discontinued",
+  "status_note": "Shut down public operations in July 2024 after failed partnership and acquisition talks.",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Developed in Bengaluru by Bombinate Technologies (Aprameya Radhakrishna and Mayank Bidawatka).",
+    "source_ids": [
+      "wiki",
+      "forbes"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "wiki"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "kn",
+    "ta",
+    "te",
+    "mr",
+    "bn",
+    "gu",
+    "as",
+    "pa"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Koo_(social_network)",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license",
+        "history"
+      ],
+      "note": "Historical documentation of Koo; live domain replaced with Wikipedia reference after shutdown."
+    },
+    {
+      "id": "forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2024/07/03/indian-x-rival-koo-shuts-down-after-failing-to-find-buyer/",
+      "publisher": "Forbes",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "origin",
+        "history"
+      ],
+      "note": "Reports the July 2024 shutdown announcement by Koo's founders."
+    }
+  ]
+}

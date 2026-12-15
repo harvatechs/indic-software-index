@@ -1,0 +1,79 @@
+{
+  "id": "groww",
+  "name": "Groww",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://groww.in/",
+  "summary": "Online investment and trading platform for stocks, direct mutual funds, ETFs, IPOs, and derivatives.",
+  "builder_ids": [
+    "groww"
+  ],
+  "category": "finance",
+  "tags": [
+    "investing",
+    "mutual-funds",
+    "stocks",
+    "finance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and built in Bengaluru by former Flipkart engineers and product leaders.",
+    "source_ids": [
+      "groww-blog",
+      "techcrunch-groww"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "groww-home",
+      "url": "https://groww.in/",
+      "publisher": "Groww",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site for stock trading, mutual funds, ETFs, and IPO investing."
+    },
+    {
+      "id": "groww-blog",
+      "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+      "publisher": "Groww",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents Groww's founding and product development in India."
+    },
+    {
+      "id": "techcrunch-groww",
+      "url": "https://techcrunch.com/2025/09/16/groww-backed-by-satya-nadella-set-to-become-first-indian-startup-to-go-public-after-u-s-to-india-move/",
+      "publisher": "TechCrunch",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Groww as an Indian retail brokerage firm."
+    }
+  ]
+}

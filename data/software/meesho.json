@@ -1,0 +1,78 @@
+{
+  "id": "meesho",
+  "name": "Meesho",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.meesho.com/",
+  "summary": "Online shopping marketplace and seller platform connecting Indian consumers and small merchants across fashion, home, and electronics.",
+  "builder_ids": [
+    "meesho"
+  ],
+  "category": "commerce",
+  "tags": [
+    "marketplace",
+    "commerce",
+    "retail"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and engineered in Bengaluru by Vidit Aatrey and Sanjeev Barnwal.",
+    "source_ids": [
+      "wiki-meesho",
+      "bs-meesho"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "meesho-home",
+      "url": "https://www.meesho.com/",
+      "publisher": "Meesho",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Meesho online shopping storefront."
+    },
+    {
+      "id": "wiki-meesho",
+      "url": "https://en.wikipedia.org/wiki/Meesho",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Meesho was founded in December 2015 and is headquartered in Bengaluru."
+    },
+    {
+      "id": "bs-meesho",
+      "url": "https://www.business-standard.com/companies/start-ups/meesho-co-founder-built-e-commerce-price-conscious-india-126021800847_1.html",
+      "publisher": "Business Standard",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Profiles Meesho's engineering in Bengaluru for low-end smartphones and regional shoppers."
+    }
+  ]
+}

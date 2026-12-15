@@ -1,0 +1,66 @@
+{
+  "id": "sarvam-105b",
+  "name": "Sarvam 105B",
+  "aliases": [],
+  "kind": "model",
+  "homepage": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+  "summary": "A reasoning model for language tasks, including work in Indian languages.",
+  "builder_ids": [
+    "sarvam-ai"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "llm",
+    "reasoning",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Sarvam describes building its foundation models in India and documents training the 105B model from scratch in India.",
+    "source_ids": [
+      "release",
+      "origin"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "unknown",
+    "license": null
+  },
+  "platforms": [
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "release",
+      "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+      "publisher": "Sarvam AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "The opening release notes describe model development, training location, and distribution."
+    },
+    {
+      "id": "origin",
+      "url": "https://www.sarvam.ai/blogs/introducing-indus",
+      "publisher": "Sarvam AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "The Indus announcement identifies the 105B model and describes building foundational models in India."
+    }
+  ]
+}

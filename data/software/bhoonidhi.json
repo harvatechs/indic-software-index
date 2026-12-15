@@ -1,0 +1,67 @@
+{
+  "id": "bhoonidhi",
+  "name": "Bhoonidhi",
+  "aliases": [
+    "ISRO EO Data Hub"
+  ],
+  "kind": "web-service",
+  "homepage": "https://bhoonidhi.nrsc.gov.in/",
+  "summary": "ISRO's Earth observation data hub and API for browsing, visualizing, and ordering remote sensing data from 47 satellites.",
+  "builder_ids": [
+    "isro-nrsc"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "satellite-data",
+    "remote-sensing",
+    "api-client"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and operated by ISRO's National Remote Sensing Centre (NRSC), Hyderabad.",
+    "source_ids": [
+      "portal",
+      "terms"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://bhoonidhi.nrsc.gov.in/",
+      "publisher": "NRSC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Bhoonidhi portal including Bhoonidhi Vista, PLANNeR, and API."
+    },
+    {
+      "id": "terms",
+      "url": "https://bhoonidhi.nrsc.gov.in/bhoonidhi/login.html",
+      "publisher": "NRSC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "Terms confirming NRSC/ISRO Hyderabad stewardship under Indian Space Policy 2023."
+    }
+  ]
+}

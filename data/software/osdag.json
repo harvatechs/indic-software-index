@@ -1,0 +1,70 @@
+{
+  "id": "osdag",
+  "name": "Osdag",
+  "aliases": [
+    "Open Steel Design and Graphics"
+  ],
+  "kind": "app",
+  "homepage": "https://osdag.fossee.in/resources/developer-tools",
+  "summary": "Cross-platform desktop software for designing and detailing steel structures according to Indian Standard IS 800:2007.",
+  "builder_ids": [
+    "fossee-iit-bombay"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "cad",
+    "structural-engineering",
+    "civil-engineering"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by the FOSSEE team at IIT Bombay led by Prof. Siddhartha Ghosh.",
+    "source_ids": [
+      "site",
+      "report"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "LGPL-3.0"
+  },
+  "platforms": [
+    "linux",
+    "windows",
+    "macos"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://osdag.fossee.in/resources/developer-tools",
+      "publisher": "FOSSEE",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Documents Osdag stack (Python, PySide6, PythonOCC, SQLite) and GitHub repo."
+    },
+    {
+      "id": "report",
+      "url": "https://static.fossee.in/fossee/reports-2026/Fellowship-2026/Osdag/fossee_report%20-%20Mehendi%20Hasan%20%281%29.pdf",
+      "publisher": "FOSSEE",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "origin",
+        "status"
+      ],
+      "note": "2026 FOSSEE report confirming LGPL-3.0 license and IIT Bombay Civil Engineering PI."
+    }
+  ]
+}

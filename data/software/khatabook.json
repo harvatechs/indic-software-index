@@ -1,0 +1,77 @@
+{
+  "id": "khatabook",
+  "name": "Khatabook",
+  "aliases": [
+    "खाताबुक"
+  ],
+  "kind": "app",
+  "homepage": "https://khatabook.com/",
+  "summary": "Record credit, debit, and customer ledger entries for small shops and merchants.",
+  "builder_ids": [
+    "khatabook"
+  ],
+  "category": "commerce",
+  "tags": [
+    "accounting",
+    "finance",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Built in Bengaluru by Khatabook for Indian MSMEs and shopkeepers.",
+    "source_ids": [
+      "home",
+      "play"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "home"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2018,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://khatabook.com/",
+      "publisher": "Khatabook",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Khatabook site listing Bengaluru headquarters and ledger features."
+    },
+    {
+      "id": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Google Play listing identifying Khatabook's Bengaluru developer address."
+    }
+  ]
+}

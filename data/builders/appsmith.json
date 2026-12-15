@@ -1,0 +1,24 @@
+{
+  "id": "appsmith",
+  "name": "Appsmith",
+  "kind": "company",
+  "aliases": [
+    "Appsmith Inc."
+  ],
+  "homepage": "https://www.appsmith.com/",
+  "summary": "Software company founded in Bengaluru building an open-source low-code platform for internal tools.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "review",
+      "url": "https://mith.tech/blog/open-source-retool-alternative",
+      "publisher": "Mith",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Identifies Appsmith Inc. as founded in Bengaluru in 2019."
+    }
+  ]
+}

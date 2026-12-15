@@ -1,0 +1,24 @@
+{
+  "id": "garuda-linux-team",
+  "name": "Garuda Linux Team",
+  "kind": "community",
+  "aliases": [
+    "Garuda Linux"
+  ],
+  "homepage": "https://garudalinux.org/",
+  "summary": "Open-source community co-founded by Indian developer Shrinivas Vishnu Kumbhar (Librewish) and international maintainers.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/garuda-linux",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Verified GitHub organization for garudalinux.org."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "cloudsek",
+  "name": "CloudSEK",
+  "aliases": [
+    "XVigil",
+    "BeVigil",
+    "AIVigil"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.cloudsek.com/",
+  "summary": "Detect cyber threats, brand impersonation, leaked credentials, and exposed AI and cloud attack surfaces using predictive threat intelligence.",
+  "builder_ids": [
+    "cloudsek"
+  ],
+  "category": "security",
+  "tags": [
+    "threat-intelligence",
+    "attack-surface-management"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2015 in Bengaluru, India by Rahul Sasi (CloudSEK Information Security Pvt Ltd).",
+    "source_ids": [
+      "about",
+      "contact"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.cloudsek.com/",
+      "publisher": "CloudSEK",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Homepage details XVigil, BeVigil, SVigil, AIVigil, and Nexus AI."
+    },
+    {
+      "id": "about",
+      "url": "https://www.cloudsek.com/company/about-us",
+      "publisher": "CloudSEK",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents founding by Rahul Sasi and early XVigil development."
+    },
+    {
+      "id": "contact",
+      "url": "https://www.cloudsek.com/contact",
+      "publisher": "CloudSEK",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists CloudSEK Information Security Pvt Ltd in Bengaluru, Karnataka, India."
+    }
+  ]
+}

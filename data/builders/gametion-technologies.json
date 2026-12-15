@@ -1,0 +1,24 @@
+{
+  "id": "gametion-technologies",
+  "name": "Gametion Technologies",
+  "kind": "company",
+  "aliases": [
+    "Gametion"
+  ],
+  "homepage": "https://gametion.com/",
+  "summary": "Navi Mumbai-based mobile and casual game studio founded by Vikash Jaiswal, creator of Ludo King.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://gametion.com/",
+      "publisher": "Gametion Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Gametion Technologies website listing Ludo King and other casual games."
+    }
+  ]
+}

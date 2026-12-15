@@ -1,0 +1,24 @@
+{
+  "id": "digiboxx",
+  "name": "Digiboxx Technologies",
+  "kind": "company",
+  "aliases": [
+    "Digiboxx Technologies and Digital India Pvt. Ltd."
+  ],
+  "homepage": "https://digiboxx.com/",
+  "summary": "Mumbai-based cloud storage and file-sharing software company.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "digiboxx-about",
+      "url": "https://digiboxx.com/about-us",
+      "publisher": "Digiboxx Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official about page detailing founding and Indian data-residency cloud storage products."
+    }
+  ]
+}

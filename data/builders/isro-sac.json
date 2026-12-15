@@ -1,0 +1,25 @@
+{
+  "id": "isro-sac",
+  "name": "Space Applications Centre (ISRO)",
+  "kind": "public",
+  "aliases": [
+    "SAC",
+    "SAC/ISRO"
+  ],
+  "homepage": "https://vedas.sac.gov.in/",
+  "summary": "ISRO centre in Ahmedabad developing satellite payloads, meteorological/oceanographic data systems, and Earth observation analytics.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "isro",
+      "url": "https://www.isro.gov.in/SpaceApplications.html",
+      "publisher": "ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "ISRO official page identifying SAC Ahmedabad as a major ISRO centre."
+    }
+  ]
+}

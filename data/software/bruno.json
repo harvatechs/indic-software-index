@@ -1,0 +1,75 @@
+{
+  "id": "bruno",
+  "name": "Bruno",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.usebruno.com/",
+  "summary": "Store and run API collections offline using plain-text .bru files versioned directly in Git.",
+  "builder_ids": [
+    "anoop-md"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "foss",
+    "api-client",
+    "desktop",
+    "privacy"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Created by Anoop M D in Bengaluru, India.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "cli"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/usebruno/bruno",
+  "release_year": 2021,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.usebruno.com/",
+      "publisher": "Bruno",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Bruno website describing offline, Git-friendly API collections."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/usebruno/bruno",
+      "publisher": "GitHub (usebruno)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "GitHub repository confirming MIT license and Anoop M D's authorship."
+    }
+  ]
+}

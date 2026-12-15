@@ -1,0 +1,90 @@
+{
+  "id": "olake",
+  "name": "OLake",
+  "aliases": [
+    "OLake Go",
+    "OLake Fusion"
+  ],
+  "kind": "platform",
+  "homepage": "https://olake.io/",
+  "summary": "Replicate databases, Kafka streams, and object storage into Apache Iceberg tables and maintain lakehouse storage.",
+  "builder_ids": [
+    "datazip"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "apache-iceberg",
+    "elt",
+    "data-replication"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Bengaluru, India by Datazip (founded by Shubham Satish Baldava, Sandeep Devarapalli, and Rohan Khameshra).",
+    "source_ids": [
+      "inc42",
+      "tracxn"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux",
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://olake.io/compare/what-is-airbyte/",
+      "publisher": "OLake",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Documents OLake Go as an Apache-2.0 open-source EL engine for Apache Iceberg."
+    },
+    {
+      "id": "license",
+      "url": "https://github.com/datazip-inc/olake/blob/master/LICENCE",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license"
+      ],
+      "note": "Official datazip-inc/olake repository LICENCE file confirms Apache License 2.0."
+    },
+    {
+      "id": "inc42",
+      "url": "https://inc42.com/person/rohan-khameshra/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Identifies co-founder Rohan Khameshra and Datazip in Bengaluru, Karnataka, India."
+    },
+    {
+      "id": "tracxn",
+      "url": "https://tracxn.com/d/companies/datazip/__RZSXPRC_4I3djG-EBwnK4PbI1KuV7Z5EYMJcnt0N-U8",
+      "publisher": "Tracxn",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Records Datazip Solutions India Private Limited."
+    }
+  ]
+}

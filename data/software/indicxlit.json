@@ -1,0 +1,90 @@
+{
+  "id": "indicxlit",
+  "name": "IndicXlit",
+  "aliases": [],
+  "kind": "model",
+  "homepage": "https://github.com/AI4Bharat/IndicXlit",
+  "summary": "11M-parameter transformer transliteration model supporting Roman-to-native and native-to-Roman conversion across 21 Indic languages.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "transliteration",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by AI4Bharat at IIT Madras with support from EkStep Foundation, MeitY, and C-DAC Param Siddhi.",
+    "source_ids": [
+      "github",
+      "aikosh"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "MIT"
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "languages": [
+    "as",
+    "bn",
+    "brx",
+    "gom",
+    "gu",
+    "hi",
+    "kn",
+    "ks",
+    "mai",
+    "ml",
+    "mr",
+    "mni",
+    "ne",
+    "or",
+    "pa",
+    "sa",
+    "sd",
+    "si",
+    "ta",
+    "te",
+    "ur"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/AI4Bharat/IndicXlit",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official repository confirming MIT license for both code and models."
+    },
+    {
+      "id": "aikosh",
+      "url": "https://aikosh.indiaai.gov.in/home/model-tryout/details/indicxlit.html",
+      "publisher": "AIKosh (IndiaAI)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license",
+        "weights"
+      ],
+      "note": "IndiaAI portal listing IndicXlit under MIT license."
+    }
+  ]
+}

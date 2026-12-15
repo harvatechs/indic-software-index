@@ -1,0 +1,68 @@
+{
+  "id": "isro-bhuvan",
+  "name": "Bhuvan",
+  "aliases": [
+    "ISRO Bhuvan"
+  ],
+  "kind": "web-service",
+  "homepage": "https://bhuvan.nrsc.gov.in/",
+  "summary": "ISRO's national geospatial platform providing satellite imagery, 2D/3D terrain visualization, and thematic disaster and governance services.",
+  "builder_ids": [
+    "isro-nrsc"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "gis",
+    "geospatial",
+    "satellite-imagery",
+    "remote-sensing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and operated in India by ISRO's National Remote Sensing Centre (NRSC), Hyderabad.",
+    "source_ids": [
+      "portal",
+      "isro"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://bhuvan.nrsc.gov.in/",
+      "publisher": "NRSC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Bhuvan geoportal."
+    },
+    {
+      "id": "isro",
+      "url": "https://www.isro.gov.in/BhuvanTool_Greening_Restoration_Wastelands.html",
+      "publisher": "ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Documents Bhuvan-based tools developed with NRSC/ISRO and SAC/ISRO."
+    }
+  ]
+}

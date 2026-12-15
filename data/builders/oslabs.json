@@ -1,0 +1,25 @@
+{
+  "id": "oslabs",
+  "name": "Indus Appstore Private Limited",
+  "kind": "company",
+  "aliases": [
+    "OS Labs Technology (India) Private Limited",
+    "Indus OS"
+  ],
+  "homepage": "https://www.phonepeappstore.com/",
+  "summary": "Mumbai-founded mobile software company that originally developed Indus OS before pivoting to app distribution and being acquired by PhonePe.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "jswvc",
+      "url": "https://www.jswvc.com/indusos",
+      "publisher": "JSW Ventures",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Investor profile listing Mumbai headquarters and 2013 founding for Indus OS."
+    }
+  ]
+}

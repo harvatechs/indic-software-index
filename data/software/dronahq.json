@@ -1,0 +1,78 @@
+{
+  "id": "dronahq",
+  "name": "DronaHQ",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.dronahq.com/",
+  "summary": "Build enterprise internal tools, web and mobile apps, and governed AI agents with a low-code visual studio.",
+  "builder_ids": [
+    "dronahq"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "low-code",
+    "internal-tools",
+    "ai-agents"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Deltecs InfoTech Pvt. Ltd. in Mumbai, India, founded by Jinen Dedhia and Divyesh Kharade.",
+    "source_ids": [
+      "about",
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.dronahq.com/",
+      "publisher": "DronaHQ",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site describes the enterprise low-code platform, MCP integration, and AI agent builder."
+    },
+    {
+      "id": "about",
+      "url": "https://www.dronahq.com/about/",
+      "publisher": "DronaHQ",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "About page details Mumbai roots and founders Jinen Dedhia and Divyesh Kharade."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DronaHQ",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Deltecs InfoTech Pvt. Ltd. in Mumbai, India as the developer."
+    }
+  ]
+}

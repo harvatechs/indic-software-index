@@ -1,0 +1,27 @@
+{
+  "id": "nammayatri",
+  "name": "Namma Yatri",
+  "kind": "community",
+  "aliases": [
+    "Moving Tech"
+  ],
+  "homepage": "https://nammayatri.in/",
+  "summary": "Open-source, direct-to-driver mobility initiative built in Bengaluru with technology backing from Juspay.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/nammayatri/nammayatri",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://nammayatri.in/",
+      "publisher": "Namma Yatri",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Namma Yatri website."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sarvam-ai",
+  "name": "Sarvam AI",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.sarvam.ai/",
+  "summary": "AI company developing language and speech models with Indian-language support.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "release",
+      "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+      "publisher": "Sarvam AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "The release announcement identifies Sarvam AI as the team behind Sarvam 30B and 105B."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "krutrim",
+  "name": "Krutrim AI Labs",
+  "kind": "company",
+  "aliases": [
+    "Krutrim",
+    "Ola Krutrim"
+  ],
+  "homepage": "https://ai-labs.olakrutrim.com/",
+  "summary": "AI research lab and company of the Ola group building Indic language, speech, and vision models.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "labs",
+      "url": "https://ai-labs.olakrutrim.com/",
+      "publisher": "Krutrim AI Labs",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Krutrim AI Labs website detailing its Indic LLM, speech, and vision milestones."
+    }
+  ]
+}

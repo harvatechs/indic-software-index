@@ -1,0 +1,70 @@
+{
+  "id": "kisan-sarathi",
+  "name": "Kisan Sarathi",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://kisansarathi.in/",
+  "summary": "Multilingual agricultural advisory platform connecting farmers with Krishi Vigyan Kendra and ICAR scientists via web, app, and IVRS.",
+  "builder_ids": [
+    "icar",
+    "dic"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "advisory",
+    "ivrs",
+    "farmers"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Jointly developed and implemented in India by ICAR and Digital India Corporation (DIC), MeitY.",
+    "source_ids": [
+      "kisansarathi-home",
+      "pib-kisansarathi"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "kisansarathi-home",
+      "url": "https://kisansarathi.in/",
+      "publisher": "ICAR / Digital India Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official portal documenting 3.08 crore registered farmers and implementation by ICAR and DIC, MeitY."
+    },
+    {
+      "id": "pib-kisansarathi",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "June 2026 PIB release describing Kisan Sarathi's active farmer advisory operations."
+    }
+  ]
+}

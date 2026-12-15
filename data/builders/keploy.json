@@ -1,0 +1,24 @@
+{
+  "id": "keploy",
+  "name": "Keploy",
+  "kind": "company",
+  "aliases": [
+    "Hybridk8s Private Limited"
+  ],
+  "homepage": "https://keploy.io/",
+  "summary": "Developer testing company with its engineering team in Bengaluru building automated API and integration testing tools.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/keploy/keploy",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Keploy repository."
+    }
+  ]
+}

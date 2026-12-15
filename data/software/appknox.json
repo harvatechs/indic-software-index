@@ -1,0 +1,80 @@
+{
+  "id": "appknox",
+  "name": "Appknox",
+  "aliases": [
+    "XyScan"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.appknox.com/",
+  "summary": "Scan compiled Android and iOS mobile apps for security vulnerabilities using binary SAST, real-device DAST, API testing, and app store monitoring.",
+  "builder_ids": [
+    "appknox"
+  ],
+  "category": "security",
+  "tags": [
+    "mobile-security",
+    "appsec",
+    "dast"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in Bengaluru, India in 2014 by Harshit Agarwal, Subho Halder, and Prateek Panda.",
+    "source_ids": [
+      "about",
+      "deep-dive"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.appknox.com/",
+      "publisher": "Appknox",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site describes binary SAST, agentic DAST on real devices, API testing, and Storeknox."
+    },
+    {
+      "id": "about",
+      "url": "https://www.appknox.com/about-us",
+      "publisher": "Appknox",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents founding in Bangalore, India by Subho Halder and Harshit Agarwal."
+    },
+    {
+      "id": "deep-dive",
+      "url": "https://www.indianstartuptimes.com/startup-deep-dive/appknox-deep-dive/",
+      "publisher": "Indian Startup Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms 2014 founding in India and participation in Microsoft Accelerator Bangalore."
+    }
+  ]
+}

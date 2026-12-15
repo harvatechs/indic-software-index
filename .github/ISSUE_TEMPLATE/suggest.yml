@@ -1,0 +1,37 @@
+name: Suggest software built in India
+description: Help maintain the Indic Software Index.
+title: '[Suggest] '
+body:
+- type: markdown
+  attributes:
+    value: Please search existing submissions first. Omit personal data and private security information.
+- type: textarea
+  id: field0
+  attributes:
+    label: Product name and official URL
+  validations:
+    required: true
+- type: textarea
+  id: field1
+  attributes:
+    label: What does it do and who built it?
+  validations:
+    required: true
+- type: textarea
+  id: field2
+  attributes:
+    label: Where was the core work done? Link evidence or explain what is missing.
+  validations:
+    required: true
+- type: textarea
+  id: field3
+  attributes:
+    label: Category, related entries and other links
+  validations:
+    required: false
+- type: textarea
+  id: field4
+  attributes:
+    label: Affiliation, if any
+  validations:
+    required: true

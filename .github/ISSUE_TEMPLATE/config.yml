@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Eligibility & Methodology
+    url: https://github.com/harvatechs/indic-software-index/blob/main/docs/methodology.md
+    about: Read inclusion criteria and evidence standards before submitting.
+  - name: Security Vulnerabilities
+    url: https://github.com/harvatechs/indic-software-index/blob/main/SECURITY.md
+    about: Report build or CI security issues privately instead of opening a public issue.

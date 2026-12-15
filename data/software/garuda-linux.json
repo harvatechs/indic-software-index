@@ -1,0 +1,65 @@
+{
+  "id": "garuda-linux",
+  "name": "Garuda Linux",
+  "aliases": [],
+  "kind": "os",
+  "homepage": "https://garudalinux.org/",
+  "summary": "Run a rolling-release, Arch Linux-based desktop operating system featuring Btrfs snapshots and GUI system management tools.",
+  "builder_ids": [
+    "garuda-linux-team"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "linux",
+    "arch-based",
+    "desktop-os"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "co-developed-in-india",
+    "note": "Co-founded and co-developed in India by Shrinivas Vishnu Kumbhar (Librewish) alongside international contributors.",
+    "source_ids": [
+      "wikipedia",
+      "github"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "GPL-3.0"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/garuda-linux",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "status",
+        "license"
+      ],
+      "note": "Verified GitHub organization shows GPL-3.0 licensing across core Garuda Linux tools and PKGBUILDs."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Garuda_Linux",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "origin"
+      ],
+      "note": "Documents initial release in 2020 by Shrinivas Vishnu Kumbhar from India and SGS from Germany."
+    }
+  ]
+}

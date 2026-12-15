@@ -1,0 +1,22 @@
+{
+  "id": "acceldata",
+  "name": "Acceldata",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.acceldata.io/",
+  "summary": "Data and AI observability company operating out of Campbell, California and Bengaluru, India.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "newsroom",
+      "url": "https://www.acceldata.io/newsroom/acceldata-open-sources-data-platform-and-data-observability-libraries",
+      "publisher": "Acceldata",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official press release datelined Campbell, Calif. and Bangalore, India."
+    }
+  ]
+}

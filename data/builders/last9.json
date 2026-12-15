@@ -1,0 +1,24 @@
+{
+  "id": "last9",
+  "name": "Last9",
+  "kind": "company",
+  "aliases": [
+    "Last9 Private Limited"
+  ],
+  "homepage": "https://last9.io/",
+  "summary": "Cloud-native observability and site reliability engineering company founded in Pune, India.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "blog",
+      "url": "https://last9.io/blog/one-year-at-last9/",
+      "publisher": "Last9",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Company blog identifies founders Nishant Modak and Piyush Verma from the Pune tech community."
+    }
+  ]
+}

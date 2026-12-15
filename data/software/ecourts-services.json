@@ -1,0 +1,75 @@
+{
+  "id": "ecourts-services",
+  "name": "eCourts Services",
+  "aliases": [
+    "eCourt India Services"
+  ],
+  "kind": "web-service",
+  "homepage": "https://services.ecourts.gov.in/",
+  "summary": "Search case status, cause lists, and court orders across Indian district and taluka courts via web and mobile.",
+  "builder_ids": [
+    "ecommittee-sci",
+    "nic-india"
+  ],
+  "category": "public-services",
+  "tags": [
+    "judiciary",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Owned by the eCommittee, Supreme Court of India, and designed, hosted, and maintained by NIC.",
+    "source_ids": [
+      "ecourts-home",
+      "pib-ecourts"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "mr",
+    "gu",
+    "kn",
+    "ta"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ecourts-home",
+      "url": "https://services.ecourts.gov.in/",
+      "publisher": "eCommittee, Supreme Court of India / NIC",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official portal footer confirms design, hosting, and maintenance by NIC for the eCommittee."
+    },
+    {
+      "id": "pib-ecourts",
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2332743&reg=21&lang=1",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "origin"
+      ],
+      "note": "Nov 2026 PIB release referencing active eCourts Services Mobile App and NIC/eCommittee collaboration."
+    }
+  ]
+}

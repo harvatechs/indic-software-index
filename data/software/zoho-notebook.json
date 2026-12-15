@@ -1,0 +1,65 @@
+{
+  "id": "zoho-notebook",
+  "name": "Zoho Notebook",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.zoho.com/notebook/",
+  "summary": "Cross-platform note-taking application with card-based notebooks supporting text, audio, photo, and checklist notes.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "productivity",
+  "tags": [
+    "note-taking",
+    "organization"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Zoho Corporation in India.",
+    "source_ids": [
+      "indiatoday"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.zoho.com/notebook/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Zoho Notebook page describing card-based note-taking and cross-platform sync."
+    },
+    {
+      "id": "indiatoday",
+      "url": "https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30",
+      "publisher": "India Today",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms all Zoho products are developed in India with global HQ in Chennai."
+    }
+  ]
+}

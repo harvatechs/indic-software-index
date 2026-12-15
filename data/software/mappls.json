@@ -1,0 +1,80 @@
+{
+  "id": "mappls",
+  "name": "Mappls",
+  "aliases": [
+    "MapmyIndia",
+    "Mappls App"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.mapmyindia.com/",
+  "summary": "Indigenous digital mapping, turn-by-turn navigation, 6-character eLoc addressing, and geospatial API/SDK platform.",
+  "builder_ids": [
+    "mapmyindia"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "maps",
+    "navigation",
+    "geospatial"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Engineered in New Delhi, India by C.E. Info Systems Ltd. (MapmyIndia), building India's digital maps since 1995.",
+    "source_ids": [
+      "mapmyindia-home",
+      "wiki-mapmyindia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "bn",
+    "gu",
+    "kn",
+    "ml",
+    "mr",
+    "or",
+    "pa",
+    "ta",
+    "te"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "mapmyindia-home",
+      "url": "https://www.mapmyindia.com/",
+      "publisher": "C.E. Info Systems Ltd. (MapmyIndia)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official website detailing Mappls navigation, RealView, eLoc, and developer SDKs."
+    },
+    {
+      "id": "wiki-mapmyindia",
+      "url": "https://en.wikipedia.org/wiki/MapmyIndia",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents founding in New Delhi in 1995 and indigenous development of Indian digital mapping."
+    }
+  ]
+}

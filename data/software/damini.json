@@ -1,0 +1,67 @@
+{
+  "id": "damini",
+  "name": "Damini",
+  "aliases": [
+    "Damini : Lightning Alert"
+  ],
+  "kind": "app",
+  "homepage": "https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project",
+  "summary": "Real-time lightning monitoring and GPS-based alert mobile app for India warning users of strikes within 20–40 km.",
+  "builder_ids": [
+    "iitm-pune"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "weather",
+    "lightning-alerts",
+    "safety"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Pune, India by the Indian Institute of Tropical Meteorology (IITM) under the Ministry of Earth Sciences.",
+    "source_ids": [
+      "iitm-damini",
+      "pib-damini"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "iitm-damini",
+      "url": "https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project",
+      "publisher": "Indian Institute of Tropical Meteorology",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official IITM Pune project page linking Damini Android and iOS apps."
+    },
+    {
+      "id": "pib-damini",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1813993",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "PIB release confirming Damini Lightning app was developed by IITM-Pune."
+    }
+  ]
+}

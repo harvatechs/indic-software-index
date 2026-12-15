@@ -1,0 +1,68 @@
+{
+  "id": "railone",
+  "name": "RailOne",
+  "aliases": [
+    "RailOne App"
+  ],
+  "kind": "app",
+  "homepage": "https://superappsurvey.indianrailways.gov.in/",
+  "summary": "All-in-one Indian Railways passenger app consolidating unreserved UTS tickets, reserved ticketing, live train tracking, and Rail Madad.",
+  "builder_ids": [
+    "cris"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "railways",
+    "ticketing",
+    "transit"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in India by the Centre for Railway Information Systems (CRIS) for Indian Railways.",
+    "source_ids": [
+      "pib-railone",
+      "confirmyatra-railone"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "pib-railone",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2141228",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official Ministry of Railways PIB release crediting CRIS for the RailOne app."
+    },
+    {
+      "id": "confirmyatra-railone",
+      "url": "https://confirmyatra.co.in/blog/railone-app-indian-railways-2026-download-book-tickets-guide",
+      "publisher": "ConfirmYatra",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "June 2026 guide confirming active RailOne operations and March 1, 2026 UTS migration."
+    }
+  ]
+}

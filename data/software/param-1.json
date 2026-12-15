@@ -1,0 +1,94 @@
+{
+  "id": "param-1",
+  "name": "Param-1",
+  "aliases": [
+    "Param-1-2.9B-Instruct"
+  ],
+  "kind": "model",
+  "homepage": "https://bharatgen.com/blogs/param-revolutionizing-ai-for-india/",
+  "summary": "2.9-billion-parameter bilingual Hindi-English causal language model trained from scratch under the BharatGen programme.",
+  "builder_ids": [
+    "bharatgen"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "llm",
+    "bilingual",
+    "hindi"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by the IIT Bombay-led BharatGen consortium funded by the Department of Science and Technology, Government of India.",
+    "source_ids": [
+      "blog",
+      "pib",
+      "arxiv"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "blog",
+      "url": "https://bharatgen.com/blogs/param-revolutionizing-ai-for-india/",
+      "publisher": "BharatGen",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official BharatGen technical blog describing Param-1 2.9B pretraining."
+    },
+    {
+      "id": "hf",
+      "url": "https://huggingface.co/bharatgenai/Param-1-2.9B-Instruct",
+      "publisher": "Hugging Face",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "weights",
+        "status"
+      ],
+      "note": "Model card showing Apache-2.0 license for Param-1-2.9B-Instruct (note: larger Param-1-5B/7B variants use BharatGen non-commercial terms)."
+    },
+    {
+      "id": "pib",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194204",
+      "publisher": "Press Information Bureau",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms IIT Bombay leadership and Government of India DST support for BharatGen."
+    },
+    {
+      "id": "arxiv",
+      "url": "https://arxiv.org/abs/2507.13390",
+      "publisher": "arXiv",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function"
+      ],
+      "note": "Technical paper documenting PARAM-1 BharatGen 2.9B Model."
+    }
+  ]
+}

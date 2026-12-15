@@ -1,0 +1,72 @@
+{
+  "id": "olabs",
+  "name": "OLabs",
+  "aliases": [
+    "Online Labs"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.amrita.edu/project/online-labs/",
+  "summary": "Interactive school science, mathematics, and English virtual lab simulations aligned with NCERT/SCERT curricula for classes 9 to 12.",
+  "builder_ids": [
+    "amrita-create"
+  ],
+  "category": "education",
+  "tags": [
+    "virtual-labs",
+    "school-education",
+    "stem"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed jointly by Amrita CREATE (Amrita Vishwa Vidyapeetham) and C-DAC Mumbai, funded by MeitY.",
+    "source_ids": [
+      "amrita",
+      "olabs"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "kn",
+    "ml",
+    "mr",
+    "ta"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "amrita",
+      "url": "https://www.amrita.edu/project/online-labs/",
+      "publisher": "Amrita Vishwa Vidyapeetham",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official project page describing 170+ simulations in 5 Indian languages plus English."
+    },
+    {
+      "id": "olabs",
+      "url": "https://www.olabs.edu.in/OlabsNextG_cdac/Simple%20pendulum/olab/html5/index7233.html",
+      "publisher": "OLabs (Amrita & C-DAC Mumbai)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Live HTML5 simulation crediting Amrita University, C-DAC Mumbai, and MeitY."
+    }
+  ]
+}

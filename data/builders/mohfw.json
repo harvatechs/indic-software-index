@@ -1,0 +1,24 @@
+{
+  "id": "mohfw",
+  "name": "Ministry of Health and Family Welfare (MoHFW)",
+  "kind": "public",
+  "aliases": [
+    "MoHFW"
+  ],
+  "homepage": "https://uwin.mohfw.gov.in/faq",
+  "summary": "Union ministry overseeing national public health digital platforms including CoWIN and U-WIN.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "uwin-faq",
+      "url": "https://uwin.mohfw.gov.in/faq",
+      "publisher": "Ministry of Health and Family Welfare",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official MoHFW U-WIN portal FAQ."
+    }
+  ]
+}

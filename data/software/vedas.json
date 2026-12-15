@@ -1,0 +1,69 @@
+{
+  "id": "vedas",
+  "name": "VEDAS",
+  "aliases": [
+    "Visualisation of Earth Observation Data and Analytics System"
+  ],
+  "kind": "web-service",
+  "homepage": "https://vedas.sac.gov.in/",
+  "summary": "Web-based Earth observation analytics portal and geospatial tool suite for agriculture, hydrology, air quality, and energy mapping.",
+  "builder_ids": [
+    "isro-sac"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "earth-observation",
+    "geospatial",
+    "analytics"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed and developed by the VEDAS Research Division at Space Applications Centre (SAC), ISRO, Ahmedabad.",
+    "source_ids": [
+      "portal",
+      "isro"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://vedas.sac.gov.in/",
+      "publisher": "SAC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official VEDAS portal stating VRD at SAC-ISRO designs and develops its geospatial solutions."
+    },
+    {
+      "id": "isro",
+      "url": "https://www.isro.gov.in/VedasServices.html",
+      "publisher": "ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "ISRO services page documenting free public access to VEDAS thematic applications."
+    }
+  ]
+}

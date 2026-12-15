@@ -1,0 +1,72 @@
+{
+  "id": "airavata",
+  "name": "Airavata",
+  "aliases": [
+    "IndicInstruct Airavata"
+  ],
+  "kind": "model",
+  "homepage": "https://github.com/AI4Bharat/IndicInstruct",
+  "summary": "7B Hindi instruction-tuned chat language model built by fine-tuning OpenHathi on the IndicInstruct dataset.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "llm",
+    "hindi",
+    "instruction-tuned"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Instruction-tuned at AI4Bharat (IIT Madras) on top of Sarvam AI's OpenHathi (itself derived from Meta Llama 2 7B).",
+    "source_ids": [
+      "github",
+      "arxiv"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/AI4Bharat/IndicInstruct",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official repository licensed under Apache-2.0 for code; notes model checkpoint is licensed under the original Llama license."
+    },
+    {
+      "id": "arxiv",
+      "url": "https://arxiv.org/html/2401.15006v2",
+      "publisher": "arXiv",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin",
+        "function"
+      ],
+      "note": "Paper by AI4Bharat / IIT Madras authors detailing Airavata."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "abha-app",
+  "name": "ABHA",
+  "aliases": [
+    "Ayushman Bharat Health Account App"
+  ],
+  "kind": "app",
+  "homepage": "https://play.google.com/store/apps/details?id=in.ndhm.phr&hl=en_IN",
+  "summary": "Personal health record mobile app by NHA for managing ABHA health IDs and records; discontinued from 31 October 2026 in favor of Aarogya Setu 2.0.",
+  "builder_ids": [
+    "nha"
+  ],
+  "category": "health",
+  "tags": [
+    "phr",
+    "abdm",
+    "historical"
+  ],
+  "status": "discontinued",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in India by the National Health Authority (NHA) under the Ayushman Bharat Digital Mission.",
+    "source_ids": [
+      "play-abha",
+      "medabha-notice"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "play-abha",
+      "url": "https://play.google.com/store/apps/details?id=in.ndhm.phr&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official NHA Play Store listing for the ABHA PHR app."
+    },
+    {
+      "id": "medabha-notice",
+      "url": "https://medabha.com/blog/abha-app-discontinued-aarogya-setu-2-0",
+      "publisher": "Medabha",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status"
+      ],
+      "note": "Nov 2026 compliance note documenting ABDM's 31 October 2026 discontinuation of the standalone ABHA app in favor of Aarogya Setu 2.0."
+    }
+  ],
+  "status_note": "Personal health record mobile app by NHA for managing ABHA health IDs and records; discontinued from 31 October 2026 in favor of Aarogya Setu 2.0."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "jandk-operations",
+  "name": "JandK Operations Private Limited",
+  "kind": "company",
+  "aliases": [
+    "JandKops"
+  ],
+  "homepage": "https://jandkops.in/",
+  "summary": "IIT Madras-incubated company that developed the BharOS mobile operating system.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "iitm",
+      "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-incubated-firm-develops-indigenous-atmanirbhar",
+      "publisher": "IIT Madras",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "IIT Madras press release identifying JandK Operations Private Limited as incubated by IIT Madras Pravartak Technologies Foundation."
+    }
+  ]
+}

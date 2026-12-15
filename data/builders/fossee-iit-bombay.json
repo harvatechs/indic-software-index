@@ -1,0 +1,27 @@
+{
+  "id": "fossee-iit-bombay",
+  "name": "FOSSEE, IIT Bombay",
+  "kind": "lab",
+  "aliases": [
+    "FOSSEE"
+  ],
+  "homepage": "https://fossee.in/",
+  "summary": "Free/Libre and Open Source Software for Education project at IIT Bombay building scientific and EDA tools.",
+  "location": "Mumbai, Maharashtra",
+  "repository": "https://github.com/FOSSEE",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://fossee.in/",
+      "publisher": "FOSSEE, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official FOSSEE portal hosted by IIT Bombay."
+    }
+  ]
+}

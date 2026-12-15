@@ -1,0 +1,25 @@
+{
+  "id": "dic",
+  "name": "Digital India Corporation (DIC)",
+  "kind": "public",
+  "aliases": [
+    "DIC",
+    "Digital India Corporation"
+  ],
+  "homepage": "https://dic.gov.in/umang/",
+  "summary": "Not-for-profit company under MeitY implementing digital platforms including IIDS / Kisan Sarathi.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "dic-kisansarathi",
+      "url": "https://kisansarathi.in/",
+      "publisher": "ICAR and Digital India Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Kisan Sarathi portal crediting DIC, MeitY and ICAR."
+    }
+  ]
+}

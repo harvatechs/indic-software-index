@@ -1,0 +1,13 @@
+# Agriculture
+
+Farmer advisory apps, weather tools, and agricultural registries.
+
+- **[Cropin Cloud](https://www.cropin.com/)** — Enterprise agritech SaaS and AI intelligence platform combining field records, satellite imagery, and crop models. · [Cropin Technology Solutions](../../directory/builders/README.md#cropin-technology-solutions) · [Origin](https://www.cropin.com/) · [Details](../../directory/details/cropin.md)
+- **[Damini](https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project)** — Real-time lightning monitoring and GPS-based alert mobile app for India warning users of strikes within 20–40 km. · [Indian Institute of Tropical Meteorology (IITM)](../../directory/builders/README.md#indian-institute-of-tropical-meteorology-iitm) · [Origin](https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project) · [Details](../../directory/details/damini.md)
+- **[Kisan Sarathi](https://kisansarathi.in/)** — Multilingual agricultural advisory platform connecting farmers with Krishi Vigyan Kendra and ICAR scientists via web, app, and IVRS. · [Indian Council of Agricultural Research (ICAR)](../../directory/builders/README.md#indian-council-of-agricultural-research-icar), [Digital India Corporation (DIC)](../../directory/builders/README.md#digital-india-corporation-dic) · [Origin](https://kisansarathi.in/) · [Details](../../directory/details/kisan-sarathi.md)
+- **[Kisan Suvidha](https://kisansuvidha.gov.in/)** — Unified farmer information portal and app covering PM-KISAN status, market prices, soil health cards, dealers, and agro-advisories. · [National Informatics Centre](../../directory/builders/README.md#national-informatics-centre) · [Origin](https://kisansuvidha.gov.in/) · [Details](../../directory/details/kisan-suvidha.md)
+- **[Krishi Mapper](https://krishimapper.dac.gov.in/)** — Geospatial web and mobile application for geo-fencing agricultural land, geo-tagging assets, and monitoring farm schemes. · [Department of Agriculture & Farmers Welfare (MoA&FW)](../../directory/builders/README.md#department-of-agriculture--farmers-welfare-moafw) · [Origin](https://krishimapper.dac.gov.in/) · [Details](../../directory/details/krishi-mapper.md)
+- **[Meghdoot](https://www.icrisat.org/)** — Deliver weather forecasts and district-level crop and livestock advisories to farmers in local languages. · [ICRISAT](../../directory/builders/README.md#icrisat), [India Meteorological Department](../../directory/builders/README.md#india-meteorological-department) · `proprietary` · [Origin](https://www.icrisat.org/) · [Details](../../directory/details/meghdoot.md)
+
+---
+[Back to Directory](../README.md)

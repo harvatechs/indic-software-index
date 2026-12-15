@@ -1,0 +1,75 @@
+{
+  "id": "swarachakra",
+  "name": "Swarachakra",
+  "aliases": [
+    "स्वरचक्र"
+  ],
+  "kind": "app",
+  "homepage": "https://github.com/IDC-IITBombay/swarachakra-android",
+  "summary": "Type Indian scripts on Android touchscreens using a phonetic consonant-and-matra wheel.",
+  "builder_ids": [
+    "idc-iit-bombay"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "foss",
+    "keyboard",
+    "indic-languages",
+    "accessibility"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Designed and built by the IDID group at IDC, IIT Bombay.",
+    "source_ids": [
+      "idc",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "android"
+  ],
+  "languages": [
+    "as", "bn", "gu", "hi", "kn", "kok", "ml", "mr", "or", "pa", "ta", "te"
+  ],
+  "repository": "https://github.com/IDC-IITBombay/swarachakra-android",
+  "release_year": 2013,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "idc",
+      "url": "https://www.idc.iitb.ac.in/",
+      "publisher": "IDC, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official IDC School of Design portal at IIT Bombay."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/IDC-IITBombay/swarachakra-android",
+      "publisher": "GitHub (IDC-IITBombay)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status",
+        "license",
+        "origin"
+      ],
+      "note": "GitHub repository documenting Swarachakra keyboards, Apache-2.0 license, and IIT Bombay authorship."
+    }
+  ]
+}

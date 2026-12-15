@@ -1,0 +1,69 @@
+{
+  "id": "umang",
+  "name": "UMANG",
+  "aliases": [
+    "Unified Mobile Application for New-age Governance"
+  ],
+  "kind": "platform",
+  "homepage": "https://web.umang.gov.in/",
+  "summary": "Unified portal and mobile app providing single-point access to central and state government services across India.",
+  "builder_ids": [
+    "negd"
+  ],
+  "category": "public-services",
+  "tags": [
+    "governance",
+    "citizen-services"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Owned, designed, and developed in India by the National e-Governance Division (NeGD), MeitY.",
+    "source_ids": [
+      "umang-home",
+      "pib-umang"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "umang-home",
+      "url": "https://web.umang.gov.in/",
+      "publisher": "National e-Governance Division (NeGD)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official portal stating it is owned, designed, and developed by NeGD, MeitY."
+    },
+    {
+      "id": "pib-umang",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1648784",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "PIB release confirming UMANG was developed by NeGD, MeitY."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "indus-battle-royale",
+  "name": "Indus Battle Royale",
+  "aliases": [
+    "Indus"
+  ],
+  "kind": "game",
+  "homepage": "https://www.indusgame.com/",
+  "summary": "Indo-futuristic battle royale game set on the floating island of Virlok on planet Indus.",
+  "builder_ids": [
+    "supergaming"
+  ],
+  "category": "games",
+  "tags": [
+    "battle-royale",
+    "multiplayer",
+    "sci-fi"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by SuperGaming's Pune studio (SuperGaming Indus Studio) in India.",
+    "source_ids": [
+      "supergaming"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.indusgame.com/",
+      "publisher": "SuperGaming",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function"
+      ],
+      "note": "Official Indus Battle Royale lore and game site."
+    },
+    {
+      "id": "supergaming",
+      "url": "https://www.supergaming.com/",
+      "publisher": "SuperGaming",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Lists Indus Battle Royale as Live in India and made in India by its Pune studio."
+    }
+  ]
+}

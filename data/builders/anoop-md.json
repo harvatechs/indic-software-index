@@ -1,0 +1,26 @@
+{
+  "id": "anoop-md",
+  "name": "Anoop M D",
+  "kind": "independent",
+  "aliases": [
+    "usebruno"
+  ],
+  "homepage": "https://www.usebruno.com/",
+  "summary": "Bengaluru-based software engineer and creator of the open-source Git-native API client Bruno.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/usebruno/bruno",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "repo",
+      "url": "https://github.com/usebruno/bruno",
+      "publisher": "GitHub (usebruno)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Bruno repository identifying the creator and maintainers."
+    }
+  ]
+}

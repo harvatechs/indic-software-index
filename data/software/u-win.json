@@ -1,0 +1,66 @@
+{
+  "id": "u-win",
+  "name": "U-WIN",
+  "aliases": [
+    "U-WIN Portal"
+  ],
+  "kind": "web-service",
+  "homepage": "https://uwin.mohfw.gov.in/faq",
+  "summary": "National electronic immunization registry and vaccination scheduling portal for pregnant women and children under India's Universal Immunization Programme.",
+  "builder_ids": [
+    "mohfw"
+  ],
+  "category": "health",
+  "tags": [
+    "vaccination",
+    "public-health"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in India by MoHFW on the CoWIN experience and integrated with ABDM, POSHAN Tracker, and SAFEVAC.",
+    "source_ids": [
+      "uwin-faq",
+      "pib-uwin"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "uwin-faq",
+      "url": "https://uwin.mohfw.gov.in/faq",
+      "publisher": "Ministry of Health and Family Welfare",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official U-WIN FAQ detailing registration, slot booking, and routine immunization tracking."
+    },
+    {
+      "id": "pib-uwin",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244518&reg=3&lang=1",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "March 2026 PIB release reporting 11.87 crore children and 3.96 crore pregnant women registered on U-WIN."
+    }
+  ]
+}

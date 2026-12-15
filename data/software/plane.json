@@ -1,0 +1,91 @@
+{
+  "id": "plane",
+  "name": "Plane",
+  "aliases": [
+    "makeplane"
+  ],
+  "kind": "web-service",
+  "homepage": "https://plane.so/",
+  "summary": "Track issues, manage sprints, and coordinate software projects with a self-hostable open-source project management suite.",
+  "builder_ids": [
+    "plane-software"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "project-management",
+    "issue-tracker",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2022 in Hyderabad, India by Vamsi Kurama and Vihar Kurama (Planeprog Technology Labs Private Limited).",
+    "source_ids": [
+      "tracxn",
+      "wellfound"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "AGPL-3.0"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license"
+      ],
+      "note": "Repository LICENSE.txt specifies GNU Affero General Public License v3."
+    },
+    {
+      "id": "discussion",
+      "url": "https://github.com/orgs/makeplane/discussions/8252",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Maintainer confirms open-core model with AGPL-3.0 core repository."
+    },
+    {
+      "id": "tracxn",
+      "url": "https://tracxn.com/d/companies/plane/__OjXBhlsZqjglanUr7xsV_SOfaNnAto1vJIWKkZCDHus",
+      "publisher": "Tracxn",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Documents Hyderabad headquarters, Planeprog Technology Labs Private Limited, and founders Vamsi and Vihar Kurama."
+    },
+    {
+      "id": "wellfound",
+      "url": "https://wellfound.com/company/planepowers/people",
+      "publisher": "Wellfound",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists founder Vihar Kurama in Hyderabad and team members in Bengaluru."
+    }
+  ]
+}

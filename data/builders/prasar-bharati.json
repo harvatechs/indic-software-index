@@ -1,0 +1,22 @@
+{
+  "id": "prasar-bharati",
+  "name": "Prasar Bharati",
+  "kind": "public",
+  "aliases": [],
+  "homepage": "https://prasarbharati.gov.in/en/waves/",
+  "summary": "India's public service broadcaster operating Doordarshan, Akashvani, and the WAVES OTT platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://prasarbharati.gov.in/en/waves/",
+      "publisher": "Prasar Bharati",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Prasar Bharati WAVES portal."
+    }
+  ]
+}

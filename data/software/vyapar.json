@@ -1,0 +1,84 @@
+{
+  "id": "vyapar",
+  "name": "Vyapar",
+  "aliases": [
+    "Vyapar App"
+  ],
+  "kind": "app",
+  "homepage": "https://vyaparapp.in/",
+  "summary": "GST billing, invoicing, inventory, and accounting application for Indian small and medium businesses.",
+  "builder_ids": [
+    "simply-vyapar-apps"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "billing",
+    "gst",
+    "accounting",
+    "msme"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Bengaluru by Simply Vyapar Apps Pvt. Ltd. for Indian MSMEs.",
+    "source_ids": [
+      "vyapar-contact",
+      "inc42-vyapar"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "vyapar-home",
+      "url": "https://vyaparapp.in/",
+      "publisher": "Simply Vyapar Apps",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product site describing GST billing, inventory, and mobile/desktop apps."
+    },
+    {
+      "id": "vyapar-contact",
+      "url": "https://vyaparapp.in/contact-us",
+      "publisher": "Simply Vyapar Apps",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists Bengaluru headquarters and Indian language support."
+    },
+    {
+      "id": "inc42-vyapar",
+      "url": "https://inc42.com/company/vyapar-app/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Simply Vyapar Apps Private Limited is headquartered in Bengaluru, Karnataka."
+    }
+  ]
+}

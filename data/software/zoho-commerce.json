@@ -1,0 +1,76 @@
+{
+  "id": "zoho-commerce",
+  "name": "Zoho Commerce",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/commerce/",
+  "summary": "No-code e-commerce store builder with catalog management, inventory, shipping, payment gateway, and marketing integrations.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "commerce",
+  "tags": [
+    "commerce",
+    "store-builder",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "source_ids": [
+      "wiki-zoho",
+      "zoho-aboutus"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "zoho-commerce-home",
+      "url": "https://www.zoho.com/commerce/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Zoho Commerce product page."
+    },
+    {
+      "id": "zoho-aboutus",
+      "url": "https://www.zoho.com/aboutus.html",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Documents Zoho Commerce 2.0 as part of Zoho's product suite."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Zoho Corporation's headquarters and engineering base in Chennai."
+    }
+  ]
+}

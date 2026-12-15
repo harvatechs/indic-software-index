@@ -1,0 +1,24 @@
+{
+  "id": "ecommittee-sci",
+  "name": "e-Committee, Supreme Court of India",
+  "kind": "public",
+  "aliases": [
+    "eCommittee Supreme Court of India"
+  ],
+  "homepage": "https://ecommitteesci.gov.in/service/ecourts-services-portal/",
+  "summary": "Judicial technology body overseeing the eCourts Mission Mode Project for Indian courts.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ecommittee-page",
+      "url": "https://ecommitteesci.gov.in/service/ecourts-services-portal/",
+      "publisher": "e-Committee, Supreme Court of India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official e-Committee page documenting ownership of the eCourts Services portal."
+    }
+  ]
+}

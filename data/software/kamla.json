@@ -1,0 +1,75 @@
+{
+  "id": "kamla",
+  "name": "KAMLA",
+  "aliases": [],
+  "kind": "game",
+  "homepage": "https://store.steampowered.com/app/2585270/KAMLA/",
+  "summary": "First-person survival horror game set in 1980s India where a Tantrik priest performs an exorcism ritual.",
+  "builder_ids": [
+    "mad-mantra-games"
+  ],
+  "category": "games",
+  "tags": [
+    "horror",
+    "survival-horror",
+    "indie-game"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and published by Pune-based Indian indie studio Mad-Mantra Games.",
+    "source_ids": [
+      "steam",
+      "india-gg"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://www.madmantragames.com/",
+      "publisher": "Mad-Mantra Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Mad-Mantra Games website."
+    },
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/2585270/KAMLA/",
+      "publisher": "Valve / Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status",
+        "identity"
+      ],
+      "note": "Steam listing confirming May 7, 2024 release and gameplay details."
+    },
+    {
+      "id": "india-gg",
+      "url": "https://india.gg/made-in-india/raji-kaliyuga/",
+      "publisher": "India.gg",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists KAMLA by Mad-Mantra Games under Pune-made Indian games."
+    }
+  ]
+}

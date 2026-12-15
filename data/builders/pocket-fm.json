@@ -1,0 +1,25 @@
+{
+  "id": "pocket-fm",
+  "name": "Pocket FM",
+  "kind": "company",
+  "aliases": [
+    "Pocket Entertainment Ventures Private Limited",
+    "Pocket Entertainment"
+  ],
+  "homepage": "https://pocketfm.com/about-us",
+  "summary": "Audio series and digital storytelling company founded in 2018 in Bengaluru, India.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "contact",
+      "url": "https://pocketfm.com/contact-us",
+      "publisher": "Pocket FM",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Contact Us page listing registered office addresses in Bengaluru and Mumbai, India."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "moafw",
+  "name": "Department of Agriculture & Farmers Welfare (MoA&FW)",
+  "kind": "public",
+  "aliases": [
+    "MoA&FW",
+    "DAD/IT Ministry of Agriculture"
+  ],
+  "homepage": "https://krishimapper.dac.gov.in/",
+  "summary": "Union agriculture department developing geospatial and farmer-scheme monitoring software such as Krishi Mapper.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "krishimapper-footer",
+      "url": "https://krishimapper.dac.gov.in/",
+      "publisher": "Department of Agriculture & Farmers Welfare",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Credits DAD/IT, Ministry of Agriculture, New Delhi as designer and developer."
+    }
+  ]
+}

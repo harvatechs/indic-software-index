@@ -1,0 +1,80 @@
+{
+  "id": "zoho-books",
+  "name": "Zoho Books",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/in/books/",
+  "summary": "Cloud accounting software for invoicing, expense tracking, banking, inventory, and GST compliance.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "accounting",
+    "gst",
+    "invoicing",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "source_ids": [
+      "wiki-zoho",
+      "zoho-aboutus"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "zoho-books-home",
+      "url": "https://www.zoho.com/in/books/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product page detailing GST accounting, e-invoicing, and subscription pricing."
+    },
+    {
+      "id": "zoho-aboutus",
+      "url": "https://www.zoho.com/aboutus.html",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Credits Zoho Corporation for developing Zoho Books."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents Zoho Corporation's headquarters and primary engineering base in Chennai, Tamil Nadu."
+    }
+  ]
+}

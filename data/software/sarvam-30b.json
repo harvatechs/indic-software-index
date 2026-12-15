@@ -1,0 +1,85 @@
+{
+  "id": "sarvam-30b",
+  "name": "Sarvam 30B",
+  "aliases": [],
+  "kind": "model",
+  "homepage": "https://huggingface.co/sarvamai/sarvam-30b",
+  "summary": "30-billion-parameter Mixture-of-Experts reasoning language model supporting English and Indian languages.",
+  "builder_ids": [
+    "sarvam-ai"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "llm",
+    "moe",
+    "reasoning",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Trained from scratch by Bengaluru-based Sarvam AI with IndiaAI Mission compute support.",
+    "source_ids": [
+      "release",
+      "news"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "release",
+      "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+      "publisher": "Sarvam AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official release post confirming Apache 2.0 open-source release of Sarvam 30B."
+    },
+    {
+      "id": "hf",
+      "url": "https://huggingface.co/sarvamai/sarvam-30b",
+      "publisher": "Hugging Face",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "status",
+        "license",
+        "weights"
+      ],
+      "note": "Official model weight repository."
+    },
+    {
+      "id": "news",
+      "url": "https://gadgetsnow.indiatimes.com/tech-news/sarvams-token-factory-gives-users-access-to-chinese-ai-models-critics-question-its-commitment-to-indias-ai-sovereignty/articleshow/135992069.cms",
+      "publisher": "Gadgets Now",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license",
+        "weights"
+      ],
+      "note": "Confirms Sarvam-30B was open-sourced under Apache 2.0 in early 2026 with IndiaAI Mission support."
+    }
+  ]
+}

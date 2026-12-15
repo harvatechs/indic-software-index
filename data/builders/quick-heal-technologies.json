@@ -1,0 +1,25 @@
+{
+  "id": "quick-heal-technologies",
+  "name": "Quick Heal Technologies Limited",
+  "kind": "company",
+  "aliases": [
+    "Quick Heal",
+    "Seqrite"
+  ],
+  "homepage": "https://www.quickheal.co.in/",
+  "summary": "Publicly listed Indian cybersecurity software company headquartered in Pune, Maharashtra.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "seqrite-contact",
+      "url": "https://www.seqrite.com/contact-us/",
+      "publisher": "Seqrite",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Lists Quick Heal Technologies Limited corporate registration and registered office in Pune, Maharashtra, India."
+    }
+  ]
+}

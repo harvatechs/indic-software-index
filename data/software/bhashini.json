@@ -1,0 +1,81 @@
+{
+  "id": "bhashini",
+  "name": "BHASHINI",
+  "aliases": [
+    "National Language Translation Mission"
+  ],
+  "kind": "platform",
+  "homepage": "https://bhashini.gov.in/",
+  "summary": "National public digital platform providing APIs and applications for Indian-language translation, speech recognition, and text-to-speech.",
+  "builder_ids": [
+    "digital-india-bhashini-division"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "translation",
+    "speech",
+    "dpi",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built and operated in India by the Digital India BHASHINI Division under MeitY, with its open-source ULCA data/model platform.",
+    "source_ids": [
+      "site",
+      "pib",
+      "ulca"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://bhashini.gov.in/",
+      "publisher": "BHASHINI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official portal offering ASR, TTS, Anuvaad, and Lekhaanuvaad services."
+    },
+    {
+      "id": "pib",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341811",
+      "publisher": "Press Information Bureau",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Describes DIBD under Digital India Corporation, MeitY as India's national multilingual AI initiative."
+    },
+    {
+      "id": "ulca",
+      "url": "https://github.com/bhashini-dibd/ulca",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function"
+      ],
+      "note": "Open-source MIT-licensed ULCA component of Bhashini; overall hosted platform APIs require registration."
+    }
+  ]
+}

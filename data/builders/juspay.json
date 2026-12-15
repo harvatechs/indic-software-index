@@ -1,0 +1,24 @@
+{
+  "id": "juspay",
+  "name": "Juspay",
+  "kind": "company",
+  "aliases": [
+    "Juspay Technologies Private Limited"
+  ],
+  "homepage": "https://juspay.io/in",
+  "summary": "Bengaluru-headquartered payments infrastructure and orchestration software company.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "juspay-home",
+      "url": "https://juspay.io/in",
+      "publisher": "Juspay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official site listing Juspay Technologies Private Limited registered in Koramangala, Bengaluru."
+    }
+  ]
+}

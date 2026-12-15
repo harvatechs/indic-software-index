@@ -1,0 +1,22 @@
+{
+  "id": "flock",
+  "name": "Flock",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.flock.com/",
+  "summary": "Enterprise team messaging and collaboration software company founded in India by Bhavin Turakhia.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://www.flock.com/",
+      "publisher": "Flock",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Flock website describing its team messenger and collaboration platform."
+    }
+  ]
+}

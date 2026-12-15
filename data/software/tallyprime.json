@@ -1,0 +1,81 @@
+{
+  "id": "tallyprime",
+  "name": "TallyPrime",
+  "aliases": [
+    "Tally.ERP 9"
+  ],
+  "kind": "app",
+  "homepage": "https://tallysolutions.com/",
+  "summary": "Business management and accounting software for GST billing, inventory, banking, and statutory compliance.",
+  "builder_ids": [
+    "tally-solutions"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "accounting",
+    "gst",
+    "invoicing",
+    "inventory"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Bengaluru by Tally Solutions since its origins in 1986.",
+    "source_ids": [
+      "wiki-tally",
+      "et-tally"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "windows",
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "tally-home",
+      "url": "https://tallysolutions.com/",
+      "publisher": "Tally Solutions",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product site describing TallyPrime subscription plans, billing, inventory, and GST features."
+    },
+    {
+      "id": "wiki-tally",
+      "url": "https://en.wikipedia.org/wiki/Tally_Solutions",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Tally Solutions as headquartered in Bangalore and launching TallyPrime in 2020."
+    },
+    {
+      "id": "et-tally",
+      "url": "https://economictimes.indiatimes.com/topic/tally-solutions",
+      "publisher": "The Economic Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Identifies Tally Solutions as Bengaluru-based provider of TallyPrime."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "darwinbox",
+  "name": "Darwinbox",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://darwinbox.com/",
+  "summary": "Enterprise human capital management suite covering core HR, payroll, recruitment, attendance, and HR service delivery.",
+  "builder_ids": [
+    "darwinbox"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "hcm",
+    "hrms",
+    "payroll",
+    "enterprise"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by Hyderabad-based Darwinbox for enterprise workforce management.",
+    "source_ids": [
+      "techcrunch-darwinbox",
+      "forbes-rohit"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "darwinbox-home",
+      "url": "https://darwinbox.com/",
+      "publisher": "Darwinbox",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product site describing the HCM suite."
+    },
+    {
+      "id": "techcrunch-darwinbox",
+      "url": "https://techcrunch.com/2019/09/25/india-darwinbox-raises-15m-to-bring-hr-tech-platform-to-more-asian-markets/",
+      "publisher": "TechCrunch",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Identifies Darwinbox as a Hyderabad-based cloud HR tech company."
+    },
+    {
+      "id": "forbes-rohit",
+      "url": "https://councils.forbes.com/profile/Rohit-Chennamaneni-Co-founder-Darwinbox/cd1f4051-f6a4-4752-b062-09f3e2a4a061",
+      "publisher": "Forbes",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Profile of Darwinbox co-founder Rohit Chennamaneni in Hyderabad, Telangana."
+    }
+  ]
+}

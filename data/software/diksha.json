@@ -1,0 +1,71 @@
+{
+  "id": "diksha",
+  "name": "DIKSHA",
+  "aliases": [
+    "Digital Infrastructure for Knowledge Sharing"
+  ],
+  "kind": "platform",
+  "homepage": "https://diksha.gov.in/",
+  "summary": "India's national digital education platform for school teachers and students, providing QR-coded textbooks, courses, and assessments.",
+  "builder_ids": [
+    "ncert",
+    "ekstep-foundation"
+  ],
+  "category": "education",
+  "tags": [
+    "edtech",
+    "school-education",
+    "dpi"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Initiative of NCERT under the Ministry of Education, Government of India, built on the open-source Sunbird platform.",
+    "source_ids": [
+      "ncert",
+      "negd"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ncert",
+      "url": "https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf",
+      "publisher": "CIET-NCERT",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "NCERT SoP confirming DIKSHA portal and mobile app are an initiative of NCERT, Ministry of Education."
+    },
+    {
+      "id": "negd",
+      "url": "https://amritmahotsav.negd.in/presentation/NDEAR%20and%20DIKSHA-%20Enabling%20Good%20Governance-Santosh%20Sarangi,%20AS,%20DoSEL.pdf",
+      "publisher": "NeGD / Ministry of Education",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Official presentation confirming DIKSHA is built on the Made-in-India open-source Sunbird platform."
+    }
+  ]
+}

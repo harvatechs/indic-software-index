@@ -1,0 +1,68 @@
+{
+  "id": "mparivahan",
+  "name": "NextGen mParivahan",
+  "aliases": [
+    "mParivahan",
+    "Parivahan Sewa"
+  ],
+  "kind": "app",
+  "homepage": "https://parivahan.gov.in/",
+  "summary": "Access virtual driving licences, vehicle registration certificates, e-challans, and RTO transport services across India.",
+  "builder_ids": [
+    "nic-india"
+  ],
+  "category": "public-services",
+  "tags": [
+    "transport",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in India by the National Informatics Centre (NIC) for the Ministry of Road Transport and Highways.",
+    "source_ids": [
+      "parivahan-home",
+      "pib-mparivahan"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "parivahan-home",
+      "url": "https://parivahan.gov.in/",
+      "publisher": "Ministry of Road Transport & Highways / NIC",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function"
+      ],
+      "note": "Official Parivahan Sewa portal documenting Vahan, Sarathi, eChallan, and mParivahan."
+    },
+    {
+      "id": "pib-mparivahan",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091508",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "PIB review confirming NextGen mParivahan as the mobile extension of Vahan and Sarathi on Android and iOS."
+    }
+  ]
+}

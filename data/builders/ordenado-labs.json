@@ -1,0 +1,24 @@
+{
+  "id": "ordenado-labs",
+  "name": "Ordenado Labs",
+  "kind": "company",
+  "aliases": [
+    "Kaagaz"
+  ],
+  "homepage": "https://kaagaz.app/",
+  "summary": "Indian software company developing the Kaagaz document scanner and mobile utility app.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://kaagaz.app/",
+      "publisher": "Kaagaz (Ordenado Labs)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Kaagaz website identifying Ordenado Labs Pvt. Ltd."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "ondc-reference-implementations",
+  "name": "ONDC Reference Implementations",
+  "aliases": [
+    "ONDC Reference Apps"
+  ],
+  "kind": "platform",
+  "homepage": "https://github.com/ONDC-Official/reference-implementations",
+  "summary": "Open-source buyer/seller protocol layer, server-side clients, and frontend UI reference apps for the ONDC network.",
+  "builder_ids": [
+    "ondc"
+  ],
+  "category": "commerce",
+  "tags": [
+    "ondc",
+    "beckn",
+    "commerce",
+    "foss"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Published by India's Open Network for Digital Commerce (ONDC) built on the Beckn protocol.",
+    "source_ids": [
+      "ondc-about",
+      "ondc-handbook"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github-ondc-ref",
+      "url": "https://github.com/ONDC-Official/reference-implementations",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official repository for ONDC reference apps under the MIT license."
+    },
+    {
+      "id": "ondc-about",
+      "url": "https://www.ondc.org/pages/about-us.html",
+      "publisher": "ONDC",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents ONDC's incorporation in India and network rollout starting in Bengaluru."
+    },
+    {
+      "id": "ondc-handbook",
+      "url": "https://ondc-static-website-media.s3.ap-south-1.amazonaws.com/res/daea2fs3n/image/upload/ondc-website/files/aapti_x_ondc_handbook_digital_27.05.pdf",
+      "publisher": "Aapti Institute & ONDC",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Documents the ONDC technology stack and ONDC-Official GitHub implementations."
+    }
+  ]
+}

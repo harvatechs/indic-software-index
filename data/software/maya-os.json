@@ -1,0 +1,80 @@
+{
+  "id": "maya-os",
+  "name": "Maya OS",
+  "aliases": [
+    "Maya"
+  ],
+  "kind": "os",
+  "homepage": "https://www.dodmod.gov.in/static/uploads/2026/09/a7246d934eda1e2d031293822d4a323f.pdf",
+  "summary": "Operate a hardened Ubuntu-based Linux distribution with Chakravyuh endpoint protection for Indian Ministry of Defence systems.",
+  "builder_ids": [
+    "drdo",
+    "cdac",
+    "nic-india"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "linux",
+    "ubuntu-based",
+    "defence"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Indian government agencies including DRDO, C-DAC, and NIC for the Ministry of Defence.",
+    "source_ids": [
+      "dod-report",
+      "indian-express"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "dod-report",
+      "url": "https://www.dodmod.gov.in/static/uploads/2026/09/a7246d934eda1e2d031293822d4a323f.pdf",
+      "publisher": "Department of Defence, Government of India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Department of Defence Annual Report 2025-26 documents implementation of MAYA OS (hardened Linux) with Chakravyuh SOC logging."
+    },
+    {
+      "id": "indian-express",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/maya-os-windows-replacement-defence-ministry-computers-8885509/",
+      "publisher": "The Indian Express",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Details Ubuntu base, Chakravyuh endpoint protection, and development by Indian government agencies."
+    },
+    {
+      "id": "the-hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/why-is-indias-defence-ministry-ditching-microsoft-windows-for-ubuntu-based-maya/article67187333.ece",
+      "publisher": "The Hindu",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms indigenous development by Indian government agencies."
+    }
+  ]
+}

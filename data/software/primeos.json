@@ -1,0 +1,67 @@
+{
+  "id": "primeos",
+  "name": "PrimeOS",
+  "aliases": [],
+  "kind": "os",
+  "homepage": "https://www.primebook.in/primeos",
+  "summary": "Run Android and select Linux applications in a multi-window desktop environment with agentic AI on Primebook laptops.",
+  "builder_ids": [
+    "floydwiz-technologies"
+  ],
+  "category": "operating-systems",
+  "tags": [
+    "desktop-os",
+    "android-based",
+    "laptop-os"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Delhi, India by Floydwiz Technologies Pvt Ltd for PCs and Primebook laptops.",
+    "source_ids": [
+      "primebook-blog",
+      "sourceforge"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "primebook-blog",
+      "url": "https://www.primebook.in/blog/chromeos-vs-primeos-whats-the-difference",
+      "publisher": "Primebook",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Details PrimeOS's multi-window desktop interface, PrimeLinux, PrimeOffice, and PrimeAGNT."
+    },
+    {
+      "id": "sourceforge",
+      "url": "https://sourceforge.net/projects/primeos/",
+      "publisher": "SourceForge",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license",
+        "status"
+      ],
+      "note": "Notes legacy free builds ended in July 2022 as active development moved exclusively to Primebook laptops."
+    }
+  ]
+}

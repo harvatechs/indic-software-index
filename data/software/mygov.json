@@ -1,0 +1,80 @@
+{
+  "id": "mygov",
+  "name": "MyGov",
+  "aliases": [
+    "MyGov.in"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.mygov.in/",
+  "summary": "Participatory governance platform enabling citizens to join discussions, tasks, polls, and consultations on Indian public policy.",
+  "builder_ids": [
+    "mygov-india",
+    "nic-india"
+  ],
+  "category": "public-services",
+  "tags": [
+    "civic-tech",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built and maintained in India by MyGov and NIC under MeitY.",
+    "source_ids": [
+      "mygov-portal",
+      "pib-mygov"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "as",
+    "bn",
+    "gu",
+    "kn",
+    "ml",
+    "mr",
+    "or",
+    "pa",
+    "ta",
+    "te"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "mygov-portal",
+      "url": "https://www.mygov.in/",
+      "publisher": "MyGov India",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official portal active in Dec 2026 with NIC attribution and Android/iOS mobile apps."
+    },
+    {
+      "id": "pib-mygov",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240506&lang=2&reg=48",
+      "publisher": "Press Information Bureau (PIB)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Feb 2026 PIB release citing MeitY collaboration with NIC, NeGD, and MyGov."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "appknox",
+  "name": "Appknox",
+  "kind": "company",
+  "aliases": [
+    "Xysec Labs"
+  ],
+  "homepage": "https://www.appknox.com/",
+  "summary": "Mobile application security company founded in Bengaluru by Harshit Agarwal, Subho Halder, and Prateek Panda.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://www.appknox.com/about-us",
+      "publisher": "Appknox",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "About page details Appknox's founding in Bangalore, India and credits Xysec Labs."
+    }
+  ]
+}

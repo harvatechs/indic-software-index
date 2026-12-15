@@ -1,0 +1,25 @@
+{
+  "id": "simply-vyapar-apps",
+  "name": "Simply Vyapar Apps",
+  "kind": "company",
+  "aliases": [
+    "Vyapar",
+    "Simply Vyapar Apps Pvt. Ltd."
+  ],
+  "homepage": "https://vyaparapp.in/",
+  "summary": "Bengaluru-based software company building GST billing, accounting, and inventory tools for MSMEs.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "vyapar-contact",
+      "url": "https://vyaparapp.in/contact-us",
+      "publisher": "Simply Vyapar Apps",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Lists the Bengaluru office address and official support channels for Vyapar."
+    }
+  ]
+}

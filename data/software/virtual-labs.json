@@ -1,0 +1,68 @@
+{
+  "id": "virtual-labs",
+  "name": "Virtual Labs",
+  "aliases": [
+    "vlab.co.in"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.vlab.co.in/",
+  "summary": "Remote-access and simulation-based science and engineering laboratory platform under the Ministry of Education's NMEICT.",
+  "builder_ids": [
+    "ministry-of-education-india"
+  ],
+  "category": "education",
+  "tags": [
+    "virtual-labs",
+    "stem",
+    "simulation"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by participating Indian institutes including IITs, NITs, and IIITs under the Ministry of Education's NMEICT.",
+    "source_ids": [
+      "site",
+      "faq"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://www.vlab.co.in/",
+      "publisher": "Virtual Labs (Ministry of Education)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official Virtual Labs portal."
+    },
+    {
+      "id": "faq",
+      "url": "https://www.vlab.co.in/faq",
+      "publisher": "Virtual Labs (Ministry of Education)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status"
+      ],
+      "note": "Confirms free 24x7 web access to simulation-based engineering and science labs."
+    }
+  ]
+}

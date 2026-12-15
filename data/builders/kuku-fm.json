@@ -1,0 +1,23 @@
+{
+  "id": "kuku-fm",
+  "name": "Kuku FM",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://kukufm.com/",
+  "summary": "Indian audio and storytelling platform founded by Lal Chand Bisu, Vinod Kumar Meena, and Vikas Goyal.",
+  "location": "Mumbai, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://kukufm.com/",
+      "publisher": "Kuku FM",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Kuku FM website."
+    }
+  ]
+}

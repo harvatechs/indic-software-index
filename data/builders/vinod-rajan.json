@@ -1,0 +1,26 @@
+{
+  "id": "vinod-rajan",
+  "name": "Vinod Rajan",
+  "kind": "independent",
+  "aliases": [
+    "Dr. Vinod Rajan",
+    "virtualvinodh",
+    "Vinodh Rajan"
+  ],
+  "homepage": "https://github.com/virtualvinodh/aksharamukha",
+  "summary": "Independent researcher and developer of Aksharamukha script conversion software.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/virtualvinodh/aksharamukha",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official GitHub repository maintained by virtualvinodh."
+    }
+  ]
+}

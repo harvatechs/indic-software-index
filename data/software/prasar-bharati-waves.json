@@ -1,0 +1,82 @@
+{
+  "id": "prasar-bharati-waves",
+  "name": "WAVES",
+  "aliases": [
+    "Prasar Bharati Waves",
+    "WAVES OTT"
+  ],
+  "kind": "platform",
+  "homepage": "https://prasarbharati.gov.in/en/waves/",
+  "summary": "Public-service OTT platform by Prasar Bharati offering live TV, Akashvani radio, video-on-demand, e-books, e-magazines, and creator content.",
+  "builder_ids": [
+    "prasar-bharati"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "ott",
+    "streaming",
+    "public-broadcasting",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Launched in November 2024 by India's public broadcaster Prasar Bharati, supporting 10+ interface languages and content in 26+ Indian languages.",
+    "source_ids": [
+      "official",
+      "pib"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "hi",
+    "en",
+    "bn",
+    "mr",
+    "kn",
+    "ml",
+    "te",
+    "ta",
+    "gu",
+    "pa"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "official",
+      "url": "https://prasarbharati.gov.in/en/waves/",
+      "publisher": "Prasar Bharati",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official Prasar Bharati WAVES page detailing supported platforms, languages, and services."
+    },
+    {
+      "id": "pib",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160104&NoteId=160104&ModuleId=3&reg=1&lang=1",
+      "publisher": "Press Information Bureau",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status",
+        "function"
+      ],
+      "note": "Government of India press note documenting WAVES OTT's November 2024 launch and 2026 MyWAVES creator expansion."
+    }
+  ]
+}

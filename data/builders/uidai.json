@@ -1,0 +1,24 @@
+{
+  "id": "uidai",
+  "name": "Unique Identification Authority of India (UIDAI)",
+  "kind": "public",
+  "aliases": [
+    "UIDAI"
+  ],
+  "homepage": "https://uidai.gov.in/",
+  "summary": "Statutory authority of India developing and operating Aadhaar digital identity applications.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "uidai-videos",
+      "url": "https://uidai.gov.in/ml/how-to-videos?page=7&limit=8",
+      "publisher": "UIDAI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official UIDAI portal documenting its Aadhaar mobile applications."
+    }
+  ]
+}

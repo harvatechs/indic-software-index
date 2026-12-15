@@ -1,0 +1,67 @@
+{
+  "id": "spoken-tutorial",
+  "name": "Spoken Tutorial",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://spoken-tutorial.org/",
+  "summary": "IIT Bombay open-source online learning and testing platform offering FOSS audio-video tutorials across 22 Indian languages.",
+  "builder_ids": [
+    "spoken-tutorial-iit-bombay"
+  ],
+  "category": "education",
+  "tags": [
+    "foss-education",
+    "e-learning",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by the Spoken Tutorial team at IIT Bombay under NMEICT, Ministry of Education.",
+    "source_ids": [
+      "github",
+      "process"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "GPL-3.0"
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/Spoken-tutorial/spoken-website",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license",
+        "status"
+      ],
+      "note": "Django web platform repository licensed under GPL-3.0."
+    },
+    {
+      "id": "process",
+      "url": "https://process.spoken-tutorial.org/index.php/Software-Training",
+      "publisher": "Spoken Tutorial, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function",
+        "status"
+      ],
+      "note": "Official IIT Bombay Spoken Tutorial training portal documenting 75+ courses and 5.8M+ learners."
+    }
+  ]
+}

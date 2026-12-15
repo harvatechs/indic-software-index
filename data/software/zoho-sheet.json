@@ -1,0 +1,66 @@
+{
+  "id": "zoho-sheet",
+  "name": "Zoho Sheet",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.zoho.com/sheet/",
+  "summary": "Cloud and cross-platform spreadsheet application with real-time collaboration, data cleaning, and Zia AI analysis.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "productivity",
+  "tags": [
+    "spreadsheets",
+    "collaboration",
+    "data-analysis"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Zoho Corporation in India.",
+    "source_ids": [
+      "indiatoday"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "android",
+    "ios",
+    "cli"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.zoho.com/sheet/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Zoho Sheet page detailing collaboration, pivot tables, and Windows/macOS/Android/iOS/CLI support."
+    },
+    {
+      "id": "indiatoday",
+      "url": "https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30",
+      "publisher": "India Today",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms all Zoho products are developed in India with global HQ in Chennai."
+    }
+  ]
+}

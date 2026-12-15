@@ -1,0 +1,78 @@
+{
+  "id": "esim",
+  "name": "eSim",
+  "aliases": [],
+  "previous_names": [
+    "Oscad",
+    "FreeEDA"
+  ],
+  "kind": "app",
+  "homepage": "https://esim.fossee.in/",
+  "summary": "Design schematics, run SPICE/HDL circuit simulations, and lay out PCBs with an open-source EDA suite.",
+  "builder_ids": [
+    "fossee-iit-bombay"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "foss",
+    "scientific-computing",
+    "desktop"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Developed by the FOSSEE team at IIT Bombay.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "GPL-3.0",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/FOSSEE/eSim",
+  "release_year": 2013,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://esim.fossee.in/",
+      "publisher": "FOSSEE, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "history"
+      ],
+      "note": "Official eSim portal documenting Oscad/FreeEDA history and IIT Bombay development."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/FOSSEE/eSim",
+      "publisher": "GitHub (FOSSEE)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "origin"
+      ],
+      "note": "GitHub repository documenting GPL-3.0 license."
+    }
+  ]
+}

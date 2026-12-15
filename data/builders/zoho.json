@@ -1,0 +1,25 @@
+{
+  "id": "zoho",
+  "name": "Zoho",
+  "kind": "company",
+  "aliases": [
+    "Zoho Corporation"
+  ],
+  "homepage": "https://www.zoho.com/",
+  "summary": "Software company headquartered in Chennai developing cloud, office, and communication products.",
+  "location": "Chennai, Tamil Nadu",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "credits",
+      "url": "https://www.arattai.in/",
+      "publisher": "Arattai",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "The Arattai FAQ credits Zoho as the developer."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "icrisat",
+  "name": "ICRISAT",
+  "kind": "lab",
+  "aliases": [
+    "International Crops Research Institute for the Semi-Arid Tropics"
+  ],
+  "homepage": "https://www.icrisat.org/",
+  "summary": "Agricultural research institute headquartered in Patancheru, Telangana, collaborating on farmer advisory software.",
+  "location": "Patancheru, Telangana",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.icrisat.org/",
+      "publisher": "ICRISAT",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official ICRISAT website."
+    }
+  ]
+}

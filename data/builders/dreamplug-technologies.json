@@ -1,0 +1,25 @@
+{
+  "id": "dreamplug-technologies",
+  "name": "Dreamplug Technologies",
+  "kind": "company",
+  "aliases": [
+    "CRED",
+    "Dreamplug Technologies Private Limited"
+  ],
+  "homepage": "https://cred.club/",
+  "summary": "Bengaluru-based fintech company operating the CRED credit card and financial services platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cred-terms",
+      "url": "https://cred.club/terms",
+      "publisher": "CRED",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official terms identifying Dreamplug Technologies and its Indiranagar, Bengaluru office."
+    }
+  ]
+}

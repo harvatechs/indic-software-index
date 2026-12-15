@@ -1,0 +1,22 @@
+{
+  "id": "tooljet",
+  "name": "ToolJet",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://tooljet.com/",
+  "summary": "Developer tools company founded in Bengaluru building the ToolJet low-code application platform.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/tooljet",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official GitHub organization for ToolJet."
+    }
+  ]
+}

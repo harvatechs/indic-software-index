@@ -1,0 +1,68 @@
+{
+  "id": "practo",
+  "name": "Practo",
+  "aliases": [
+    "Practo Ray"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.practo.com/company/leadership",
+  "summary": "Healthcare appointment booking, clinic management (Practo Ray), and teleconsultation platform.",
+  "builder_ids": [
+    "practo"
+  ],
+  "category": "health",
+  "tags": [
+    "telemedicine",
+    "clinic-management"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and built in Bengaluru, Karnataka in 2008 by NITK Surathkal graduates Shashank ND, Abhinav Lal, and Siddhartha Nihalani.",
+    "source_ids": [
+      "practo-leadership",
+      "practo-story"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "practo-leadership",
+      "url": "https://www.practo.com/company/leadership",
+      "publisher": "Practo",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official leadership page detailing Practo's founding in 2008 and products (Practo Consult, Practo Prime)."
+    },
+    {
+      "id": "practo-story",
+      "url": "https://foundersfeed.in/shashank-nd-practo-founder-story/",
+      "publisher": "FoundersFeed",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Nov 2026 profile documenting Practo's Bengaluru origin and ongoing active operations."
+    }
+  ]
+}

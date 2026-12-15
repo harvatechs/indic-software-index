@@ -1,0 +1,76 @@
+{
+  "id": "meghdoot",
+  "name": "Meghdoot",
+  "aliases": [
+    "मेघदूत"
+  ],
+  "kind": "app",
+  "homepage": "https://www.icrisat.org/",
+  "summary": "Deliver weather forecasts and district-level crop and livestock advisories to farmers in local languages.",
+  "builder_ids": [
+    "icrisat",
+    "imd-india"
+  ],
+  "category": "agriculture",
+  "tags": [
+    "indic-languages",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Patancheru, Telangana",
+    "note": "Developed jointly by ICRISAT's Digital Agriculture group in Telangana with IMD, IITM, and ICAR.",
+    "source_ids": [
+      "icrisat",
+      "pib"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "icrisat"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2019,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "icrisat",
+      "url": "https://www.icrisat.org/",
+      "publisher": "ICRISAT",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official ICRISAT portal."
+    },
+    {
+      "id": "pib",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1581709",
+      "publisher": "Press Information Bureau (Government of India)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Government of India launch release for Meghdoot."
+    }
+  ]
+}

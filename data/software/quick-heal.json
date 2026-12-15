@@ -1,0 +1,74 @@
+{
+  "id": "quick-heal",
+  "name": "Quick Heal",
+  "aliases": [
+    "Quick Heal Total Security"
+  ],
+  "kind": "app",
+  "homepage": "https://www.quickheal.com/",
+  "summary": "Protect Windows, macOS, and Android devices against malware, ransomware, and phishing.",
+  "builder_ids": [
+    "quick-heal"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "desktop"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Pune, Maharashtra",
+    "note": "Developed in Pune by Quick Heal Technologies (founded by Kailash Katkar).",
+    "source_ids": [
+      "home",
+      "wiki"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "home"
+    ]
+  },
+  "platforms": [
+    "windows",
+    "macos",
+    "android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 1995,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.quickheal.com/",
+      "publisher": "Quick Heal Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Quick Heal product website."
+    },
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Quick_Heal",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents founding and engineering base in Pune, India."
+    }
+  ]
+}

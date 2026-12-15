@@ -1,0 +1,76 @@
+{
+  "id": "erpnext",
+  "name": "ERPNext",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://erpnext.com/",
+  "summary": "Manage accounting, inventory, manufacturing, HR, and CRM in an open-source ERP suite.",
+  "builder_ids": [
+    "frappe"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "foss",
+    "erp",
+    "accounting",
+    "enterprise",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Created by Rushabh Mehta and Frappe Technologies in Mumbai, India.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "GPL-3.0",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "web",
+    "linux",
+    "api"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "repository": "https://github.com/frappe/erpnext",
+  "release_year": 2008,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://erpnext.com/",
+      "publisher": "Frappe Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official ERPNext product site."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/frappe/erpnext",
+      "publisher": "GitHub (frappe)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "GitHub repository documenting GPL-3.0 license and Frappe Technologies stewardship."
+    }
+  ]
+}

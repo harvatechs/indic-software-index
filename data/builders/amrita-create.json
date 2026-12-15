@@ -1,0 +1,24 @@
+{
+  "id": "amrita-create",
+  "name": "Amrita CREATE & C-DAC Mumbai",
+  "kind": "lab",
+  "aliases": [
+    "Amrita Vishwa Vidyapeetham"
+  ],
+  "homepage": "https://www.amrita.edu/project/online-labs/",
+  "summary": "Joint research and engineering team at Amrita Vishwa Vidyapeetham and C-DAC Mumbai building interactive school science simulations.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "amrita",
+      "url": "https://www.amrita.edu/project/online-labs/",
+      "publisher": "Amrita Vishwa Vidyapeetham",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official project page for Online Labs (OLabs) funded by MeitY."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "aadhaar-app",
+  "name": "Aadhaar",
+  "aliases": [
+    "New Aadhaar App"
+  ],
+  "kind": "app",
+  "homepage": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en_IN",
+  "summary": "Official UIDAI mobile app with face authentication, selective credential sharing, biometric locking, and Aadhaar updates.",
+  "builder_ids": [
+    "uidai"
+  ],
+  "category": "public-services",
+  "tags": [
+    "aadhaar",
+    "digital-identity"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by UIDAI's technology development team in Bengaluru, India.",
+    "source_ids": [
+      "uidai-guide",
+      "play-aadhaar"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "uidai-guide",
+      "url": "https://uidai.gov.in/ml/how-to-videos?page=7&limit=8",
+      "publisher": "UIDAI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official UIDAI documentation linking to the Android and iOS Aadhaar app and describing its services."
+    },
+    {
+      "id": "play-aadhaar",
+      "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "status"
+      ],
+      "note": "Play Store listing updated Nov 29, 2026, showing UIDAI Bengaluru developer details."
+    }
+  ]
+}

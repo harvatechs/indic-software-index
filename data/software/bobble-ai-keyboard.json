@@ -1,0 +1,83 @@
+{
+  "id": "bobble-ai-keyboard",
+  "name": "Bobble AI Keyboard",
+  "aliases": [
+    "Bobble Keyboard",
+    "Bobble AI Keyboard Indic"
+  ],
+  "kind": "app",
+  "homepage": "https://www.bobble.ai/",
+  "summary": "Multilingual AI keyboard supporting 22 official Indian languages with transliteration, swipe typing, voice input, and stickers.",
+  "builder_ids": [
+    "bobble-ai"
+  ],
+  "category": "utilities",
+  "tags": [
+    "keyboard",
+    "indic-languages",
+    "transliteration",
+    "ai"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Delhi-NCR (New Delhi / Haryana) by Talent Unlimited Online Services / Bobble AI.",
+    "source_ids": [
+      "indiaai-bobble",
+      "play-bobble"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "bobble-home",
+      "url": "https://www.bobble.ai/",
+      "publisher": "Bobble AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site describing Bobble AI Keyboard, research papers, and Indic language models."
+    },
+    {
+      "id": "play-bobble",
+      "url": "https://play.google.com/store/apps/details?id=com.touchtalent.bobbleapp&listing=quick_reply&hl=en_IN",
+      "publisher": "Google Play",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Developer listing for Talent Unlimited Online Services Pvt Ltd in New Delhi, India."
+    },
+    {
+      "id": "indiaai-bobble",
+      "url": "https://indiaai.gov.in/startup/bobble-ai",
+      "publisher": "IndiaAI",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Government portal profile confirming Haryana/India base and 22 official Indian languages support."
+    }
+  ]
+}

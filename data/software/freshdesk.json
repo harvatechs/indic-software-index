@@ -1,0 +1,78 @@
+{
+  "id": "freshdesk",
+  "name": "Freshdesk",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.freshworks.com/freshdesk/",
+  "summary": "Cloud customer support and helpdesk ticketing software with omnichannel workflows and AI automation.",
+  "builder_ids": [
+    "freshworks"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "helpdesk",
+    "customer-support",
+    "ticketing",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created in Chennai in 2010 by Girish Mathrubootham, Shan Krishnasamy, and their initial engineering team.",
+    "source_ids": [
+      "freshdesk-story",
+      "wiki-freshworks"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "freshdesk-home",
+      "url": "https://www.freshworks.com/freshdesk/",
+      "publisher": "Freshworks",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Freshdesk product page."
+    },
+    {
+      "id": "freshdesk-story",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/",
+      "publisher": "Freshworks",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "First-party account of building Freshdesk in Chennai."
+    },
+    {
+      "id": "wiki-freshworks",
+      "url": "https://en.wikipedia.org/wiki/Freshworks",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Freshworks was founded in 2010 in Chennai, India as Freshdesk."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "maadhaar",
+  "name": "mAadhaar",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://apps.apple.com/in/app/maadhaar/id1435469474",
+  "summary": "Legacy UIDAI mobile wallet app for viewing Aadhaar, locking biometrics, and paperless eKYC; discontinued on 30 June 2026.",
+  "builder_ids": [
+    "uidai"
+  ],
+  "category": "public-services",
+  "tags": [
+    "aadhaar",
+    "digital-identity",
+    "historical"
+  ],
+  "status": "discontinued",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in India by the Unique Identification Authority of India (UIDAI).",
+    "source_ids": [
+      "vikaspedia-maadhaar",
+      "ujjivan-discontinued"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "appstore-maadhaar",
+      "url": "https://apps.apple.com/in/app/maadhaar/id1435469474",
+      "publisher": "Apple App Store / UIDAI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official UIDAI App Store listing for mAadhaar."
+    },
+    {
+      "id": "vikaspedia-maadhaar",
+      "url": "https://egovernance.vikaspedia.in/viewcontent/e-governance/mobile-governance/maadhaar?lgn=en",
+      "publisher": "Vikaspedia / C-DAC",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Documents mAadhaar as the official mobile application developed by UIDAI."
+    },
+    {
+      "id": "ujjivan-discontinued",
+      "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/how-to-check-aadhaar-update-status",
+      "publisher": "Ujjivan Small Finance Bank",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status"
+      ],
+      "note": "Dec 2026 notice stating UIDAI discontinued the mAadhaar app on 30 June 2026, replacing it with the new Aadhaar app."
+    }
+  ],
+  "status_note": "Legacy UIDAI mobile wallet app for viewing Aadhaar, locking biometrics, and paperless eKYC; discontinued on 30 June 2026."
+}

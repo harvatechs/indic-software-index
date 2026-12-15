@@ -1,0 +1,24 @@
+{
+  "id": "e-yantra",
+  "name": "e-Yantra, IIT Bombay",
+  "kind": "lab",
+  "aliases": [
+    "E-yantra"
+  ],
+  "homepage": "https://github.com/E-yantra/iot-platform",
+  "summary": "IIT Bombay robotics and embedded systems outreach initiative funded by the Ministry of Education.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/E-yantra/iot-platform",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Repository maintained by the E-yantra team at IIT Bombay."
+    }
+  ]
+}

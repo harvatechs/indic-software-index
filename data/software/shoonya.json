@@ -1,0 +1,65 @@
+{
+  "id": "shoonya",
+  "name": "Shoonya",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://github.com/AI4Bharat/Shoonya",
+  "summary": "Open-source data annotation and labeling platform built to curate multilingual Indic datasets at scale.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "annotation",
+    "datasets",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by AI4Bharat at IIT Madras to support Bhashini/ULCA data curation.",
+    "source_ids": [
+      "github",
+      "hf"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/AI4Bharat/Shoonya",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official repository confirming MIT license and AI4Bharat authorship."
+    },
+    {
+      "id": "hf",
+      "url": "https://huggingface.co/ai4bharat",
+      "publisher": "Hugging Face",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms AI4Bharat's IIT Madras affiliation."
+    }
+  ]
+}

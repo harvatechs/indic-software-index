@@ -1,0 +1,24 @@
+{
+  "id": "razorpay",
+  "name": "Razorpay",
+  "kind": "company",
+  "aliases": [
+    "Razorpay Software Limited"
+  ],
+  "homepage": "https://razorpay.com/",
+  "summary": "Bengaluru-headquartered payments and business banking software company.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "razorpay-about",
+      "url": "https://razorpay.com/about/",
+      "publisher": "Razorpay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official about page listing Bengaluru headquarters and product suite."
+    }
+  ]
+}

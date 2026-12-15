@@ -1,0 +1,24 @@
+{
+  "id": "bombinate-technologies",
+  "name": "Bombinate Technologies",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://en.wikipedia.org/wiki/Koo_(social_network)",
+  "summary": "Bengaluru-based company founded by Aprameya Radhakrishna and Mayank Bidawatka that built the Koo platform.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ref",
+      "url": "https://en.wikipedia.org/wiki/Koo_(social_network)",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "history"
+      ],
+      "note": "Historical reference for Bombinate Technologies following Koo's shutdown in 2024."
+    }
+  ]
+}

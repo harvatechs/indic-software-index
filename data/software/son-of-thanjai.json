@@ -1,0 +1,84 @@
+{
+  "id": "son-of-thanjai",
+  "name": "Son of Thanjai",
+  "aliases": [],
+  "previous_names": [
+    "Unsung Empires: The Cholas"
+  ],
+  "kind": "game",
+  "homepage": "https://sonofthanjai.game/",
+  "summary": "Play a cinematic action-adventure game set in 11th-century Chola-era South India featuring Surul Vaal combat.",
+  "builder_ids": [
+    "ayelet-studio"
+  ],
+  "category": "games",
+  "tags": [
+    "game"
+  ],
+  "status": "beta",
+  "status_note": "Steam listing marked 'Coming soon' as of 2026-12-15.",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Chennai, Tamil Nadu",
+    "note": "Developed by Ayelet Studio in Chennai, Tamil Nadu.",
+    "source_ids": [
+      "studio",
+      "steam"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "steam"
+    ]
+  },
+  "platforms": [
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://sonofthanjai.game/",
+      "publisher": "Ayelet Studio",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "history"
+      ],
+      "note": "Official game website describing the Chola-era setting and gameplay."
+    },
+    {
+      "id": "studio",
+      "url": "https://ayelet.studio/",
+      "publisher": "Ayelet Studio",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "history"
+      ],
+      "note": "Official Ayelet Studio website documenting Chennai location and prior working title."
+    },
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/2879790/Son_of_Thanjai/",
+      "publisher": "Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "license",
+        "origin"
+      ],
+      "note": "Steam store listing showing 'Coming soon' status and Ayelet Studio as developer."
+    }
+  ]
+}

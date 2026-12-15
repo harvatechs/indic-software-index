@@ -1,0 +1,24 @@
+{
+  "id": "ondc",
+  "name": "Open Network for Digital Commerce",
+  "kind": "public",
+  "aliases": [
+    "ONDC"
+  ],
+  "homepage": "https://ondc.org/",
+  "summary": "Non-profit Section 8 company in India developing open commerce protocols and reference implementations.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "ondc-about",
+      "url": "https://www.ondc.org/pages/about-us.html",
+      "publisher": "ONDC",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Documents incorporation as a Section 8 company in India in December 2021."
+    }
+  ]
+}

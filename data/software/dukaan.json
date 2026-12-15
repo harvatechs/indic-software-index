@@ -1,0 +1,70 @@
+{
+  "id": "dukaan",
+  "name": "Dukaan",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://mydukaan.io/about",
+  "summary": "Online store builder and e-commerce platform with themes, UPI/COD checkout, delivery integrations, and inventory tools.",
+  "builder_ids": [
+    "dukaan"
+  ],
+  "category": "commerce",
+  "tags": [
+    "commerce",
+    "store-builder",
+    "d2c",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in India by a Bengaluru-based engineering team led by Suumit Shah and Subhash Choudhary.",
+    "source_ids": [
+      "dukaan-about",
+      "stack18-dukaan"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "dukaan-about",
+      "url": "https://mydukaan.io/about",
+      "publisher": "Dukaan",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official site stating Dukaan is built in India by a Bengaluru team with a free tier and API."
+    },
+    {
+      "id": "stack18-dukaan",
+      "url": "https://www.stack18.com/marketplace/software/dukaan",
+      "publisher": "Stack18",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function",
+        "license"
+      ],
+      "note": "Independent listing confirming Dukaan is an Indian-origin online store builder on Web, Android, and iOS."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "khatabook",
+  "name": "Khatabook",
+  "kind": "company",
+  "aliases": [
+    "Khata Book"
+  ],
+  "homepage": "https://khatabook.com/",
+  "summary": "Bengaluru-based software company building digital ledger and merchant bookkeeping tools for MSMEs.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://khatabook.com/",
+      "publisher": "Khatabook",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Khatabook website listing Bengaluru headquarters."
+    }
+  ]
+}

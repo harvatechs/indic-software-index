@@ -1,0 +1,22 @@
+{
+  "id": "dukaan",
+  "name": "Dukaan",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://mydukaan.io/about",
+  "summary": "Bengaluru-based e-commerce software company building online storefront and merchant tools.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "dukaan-about",
+      "url": "https://mydukaan.io/about",
+      "publisher": "Dukaan",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official company page stating Dukaan is built in India by a Bengaluru-based team."
+    }
+  ]
+}

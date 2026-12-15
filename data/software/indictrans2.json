@@ -1,0 +1,80 @@
+{
+  "id": "indictrans2",
+  "name": "IndicTrans2",
+  "aliases": [],
+  "kind": "model",
+  "homepage": "https://ai4bharat.iitm.ac.in/areas/model/NMT/IndicTrans2",
+  "summary": "Translate text across all 22 scheduled Indian languages and English.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "foss",
+    "machine-translation",
+    "nlp",
+    "open-weights",
+    "indic-languages",
+    "research"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Chennai, Tamil Nadu",
+    "note": "Developed by AI4Bharat at IIT Madras in Chennai.",
+    "source_ids": [
+      "iitm",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "open",
+    "license": "MIT",
+    "weight_license": "MIT",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "api",
+    "linux",
+    "cross-platform"
+  ],
+  "languages": [
+    "as", "bn", "bo", "brx", "doi", "en", "gu", "hi", "kn", "kok", "ks",
+    "mai", "ml", "mni", "mr", "ne", "or", "pa", "sa", "sat", "sd", "ta", "te", "ur"
+  ],
+  "repository": "https://github.com/AI4Bharat/IndicTrans2",
+  "release_year": 2023,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "iitm",
+      "url": "https://ai4bharat.iitm.ac.in/areas/model/NMT/IndicTrans2",
+      "publisher": "AI4Bharat (IIT Madras)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official AI4Bharat project page at IIT Madras describing 22-language neural machine translation."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/AI4Bharat/IndicTrans2",
+      "publisher": "GitHub (AI4Bharat)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "weights",
+        "origin"
+      ],
+      "note": "GitHub repository documenting MIT license for code and model checkpoints."
+    }
+  ]
+}

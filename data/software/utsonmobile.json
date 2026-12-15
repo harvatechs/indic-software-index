@@ -1,0 +1,70 @@
+{
+  "id": "utsonmobile",
+  "name": "UTSonMobile",
+  "aliases": [
+    "UTS",
+    "Unreserved Ticketing System"
+  ],
+  "kind": "app",
+  "homepage": "https://cris.org.in/loadpage?page=proUTS",
+  "summary": "Indian Railways unreserved, suburban, and platform ticketing mobile app; discontinued on 1 March 2026 and migrated to RailOne.",
+  "builder_ids": [
+    "cris"
+  ],
+  "category": "maps-mobility",
+  "tags": [
+    "railways",
+    "ticketing",
+    "historical"
+  ],
+  "status": "discontinued",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed and hosted in India by the Centre for Railway Information Systems (CRIS).",
+    "source_ids": [
+      "cris-uts",
+      "et-uts-discontinued"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cris-uts",
+      "url": "https://cris.org.in/loadpage?page=proUTS",
+      "publisher": "Centre for Railway Information Systems (CRIS)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official CRIS project page for the UTS mobile app."
+    },
+    {
+      "id": "et-uts-discontinued",
+      "url": "https://m.economictimes.com/wealth/save/indian-railways-ticket-booking-app-uts-will-be-discontinued-from-march-1-2026-and-moved-to-new-irctc-authorised-app-railone-heres-what-happens-to-r-wallet/articleshow/128877661.cms",
+      "publisher": "The Economic Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status"
+      ],
+      "note": "Feb 2026 report quoting CRIS notice that UTS app is discontinued w.e.f. 01.03.2026 with services moved to RailOne."
+    }
+  ],
+  "status_note": "Indian Railways unreserved, suburban, and platform ticketing mobile app; discontinued on 1 March 2026 and migrated to RailOne."
+}

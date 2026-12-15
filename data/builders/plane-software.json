@@ -1,0 +1,26 @@
+{
+  "id": "plane-software",
+  "name": "Plane",
+  "kind": "company",
+  "aliases": [
+    "Plane Software, Inc.",
+    "Planeprog Technology Labs Private Limited",
+    "makeplane"
+  ],
+  "homepage": "https://plane.so/",
+  "summary": "Software company founded in Hyderabad, India building open-source project management tools.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "copyright",
+      "url": "https://github.com/makeplane/plane/blob/preview/COPYRIGHT.txt",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Copyright notice identifies Plane Software, Inc. and contributors."
+    }
+  ]
+}

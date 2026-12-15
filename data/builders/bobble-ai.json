@@ -1,0 +1,24 @@
+{
+  "id": "bobble-ai",
+  "name": "Bobble AI",
+  "kind": "company",
+  "aliases": [
+    "Talent Unlimited Online Services Pvt Ltd"
+  ],
+  "homepage": "https://www.bobble.ai/",
+  "summary": "Delhi-NCR-based AI and keyboard technology company building Indic language input apps.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "bobble-home",
+      "url": "https://www.bobble.ai/",
+      "publisher": "Bobble AI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Bobble AI website listing keyboard platform, patents, and Indic language research."
+    }
+  ]
+}

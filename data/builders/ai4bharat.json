@@ -1,0 +1,25 @@
+{
+  "id": "ai4bharat",
+  "name": "AI4Bharat",
+  "kind": "lab",
+  "aliases": [],
+  "homepage": "https://ai4bharat.iitm.ac.in/",
+  "summary": "Open-source research lab at IIT Madras building datasets, models, and tools for Indian languages.",
+  "location": "Chennai, Tamil Nadu",
+  "repository": "https://github.com/AI4Bharat",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://ai4bharat.iitm.ac.in/",
+      "publisher": "AI4Bharat (IIT Madras)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official IIT Madras lab page describing AI4Bharat's mission and team."
+    }
+  ]
+}

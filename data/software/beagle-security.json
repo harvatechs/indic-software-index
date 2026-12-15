@@ -1,0 +1,75 @@
+{
+  "id": "beagle-security",
+  "name": "Beagle Security",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://beaglesecurity.com/",
+  "summary": "Run automated, AI-assisted penetration tests on web applications, REST APIs, and GraphQL endpoints.",
+  "builder_ids": [
+    "beagle-security"
+  ],
+  "category": "security",
+  "tags": [
+    "pentesting",
+    "appsec",
+    "api-security"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and led in Kerala, India by Rejah Rehim and Prathap.",
+    "source_ids": [
+      "about",
+      "expertedge"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://beaglesecurity.com/",
+      "publisher": "Beagle Security",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Homepage describes agentic AI penetration testing for web apps, APIs, and GraphQL."
+    },
+    {
+      "id": "about",
+      "url": "https://beaglesecurity.com/about",
+      "publisher": "Beagle Security",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Leadership page profiles co-founders Rejah Rehim and Prathap and Kerala Police/OWASP ties."
+    },
+    {
+      "id": "expertedge",
+      "url": "https://www.expertedge.org/experts/rejah-rehim",
+      "publisher": "ExpertEdge",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Profiles Rejah Rehim as CEO and co-founder of Beagle Security, active in OWASP Kerala Chapter and Kerala Police Cyberdome."
+    }
+  ]
+}

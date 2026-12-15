@@ -1,0 +1,78 @@
+{
+  "id": "appsmith",
+  "name": "Appsmith",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.appsmith.com/",
+  "summary": "Build internal tools, admin panels, and workflows on top of databases and APIs using drag-and-drop widgets and JavaScript.",
+  "builder_ids": [
+    "appsmith"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "low-code",
+    "internal-tools",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and built in Bengaluru, India starting in 2019.",
+    "source_ids": [
+      "origin-review",
+      "origin-guide"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "web",
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "license",
+      "url": "https://github.com/appsmithorg/appsmith/blob/release/LICENSE",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "license"
+      ],
+      "note": "Official repository LICENSE file confirms Apache License 2.0."
+    },
+    {
+      "id": "origin-review",
+      "url": "https://mith.tech/blog/open-source-retool-alternative",
+      "publisher": "Mith",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Notes Appsmith Inc. was founded in Bengaluru in 2019 and describes its self-hosted Community Edition."
+    },
+    {
+      "id": "origin-guide",
+      "url": "https://productgrowth.in/tools/no-code/appsmith/",
+      "publisher": "productgrowth.in",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "function",
+        "origin"
+      ],
+      "note": "Describes Appsmith as a Bengaluru-built open-source low-code platform."
+    }
+  ]
+}

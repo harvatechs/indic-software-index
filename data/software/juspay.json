@@ -1,0 +1,72 @@
+{
+  "id": "juspay",
+  "name": "Juspay",
+  "aliases": [
+    "HyperUPI",
+    "HyperPG"
+  ],
+  "kind": "platform",
+  "homepage": "https://juspay.io/in",
+  "summary": "Payments orchestration, 1-click UPI checkout SDK, and reconciliation platform for enterprises and banks.",
+  "builder_ids": [
+    "juspay"
+  ],
+  "category": "finance",
+  "tags": [
+    "payments-orchestration",
+    "upi",
+    "sdk",
+    "checkout"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and developed in Bengaluru by Vimal Kumar and Sheetal Lalwani.",
+    "source_ids": [
+      "juspay-home",
+      "rupeia-juspay"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "juspay-home",
+      "url": "https://juspay.io/in",
+      "publisher": "Juspay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official site describing HyperUPI, HyperPG, and Koramangala, Bengaluru registered office."
+    },
+    {
+      "id": "rupeia-juspay",
+      "url": "https://www.rupeia.com/aif/independent-report/rupeia-deep-report-105-juspay",
+      "publisher": "Rupeia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "Independent report detailing Juspay's payment orchestration software and founding in 2012."
+    }
+  ]
+}

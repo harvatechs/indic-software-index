@@ -1,0 +1,78 @@
+{
+  "id": "phonepe",
+  "name": "PhonePe",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.phonepe.com/",
+  "summary": "UPI digital payments, bill payment, merchant POS, insurance, and investment mobile platform.",
+  "builder_ids": [
+    "phonepe"
+  ],
+  "category": "finance",
+  "tags": [
+    "upi",
+    "payments",
+    "finance",
+    "merchant-payments"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and engineered in Bengaluru by Sameer Nigam, Rahul Chari, and Burzin Engineer.",
+    "source_ids": [
+      "wiki-phonepe",
+      "inc42-phonepe"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "phonepe-home",
+      "url": "https://www.phonepe.com/",
+      "publisher": "PhonePe",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site detailing UPI payments, bill recharges, lending, and merchant solutions."
+    },
+    {
+      "id": "wiki-phonepe",
+      "url": "https://en.wikipedia.org/wiki/PhonePe",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents PhonePe's founding in 2015 and headquarters in Bengaluru."
+    },
+    {
+      "id": "inc42-phonepe",
+      "url": "https://inc42.com/company/phonepe/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms PhonePe Limited is headquartered in Bengaluru, India."
+    }
+  ]
+}

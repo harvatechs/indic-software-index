@@ -1,0 +1,24 @@
+{
+  "id": "spoken-tutorial-iit-bombay",
+  "name": "Spoken Tutorial Project, IIT Bombay",
+  "kind": "lab",
+  "aliases": [
+    "Spoken Tutorial"
+  ],
+  "homepage": "https://spoken-tutorial.org/",
+  "summary": "IIT Bombay educational initiative funded by NMEICT building multilingual FOSS audio-video learning platforms.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/Spoken-tutorial/spoken-website",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Django platform repository for spoken-tutorial.org."
+    }
+  ]
+}

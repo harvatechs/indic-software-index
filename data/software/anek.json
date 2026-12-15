@@ -1,0 +1,72 @@
+{
+  "id": "anek",
+  "name": "Anek",
+  "aliases": [
+    "Anek Devanagari"
+  ],
+  "kind": "other",
+  "homepage": "https://fonts.google.com/specimen/Anek+Devanagari",
+  "summary": "Open-source variable multi-script type family supporting nine Indian scripts and Latin across weight and width axes.",
+  "builder_ids": [
+    "ek-type"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "fonts",
+    "typography",
+    "variable-fonts",
+    "foss",
+    "indian-scripts"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created by Ek Type's 12-designer team from its Mumbai studio.",
+    "source_ids": [
+      "google-fonts",
+      "github"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "OFL-1.1"
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "web"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/EkType",
+      "publisher": "GitHub / Ek Type",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license"
+      ],
+      "note": "Ek Type GitHub organization listing Anek as a variable type-family supporting nine Indian scripts plus Latin under OFL-1.1."
+    },
+    {
+      "id": "google-fonts",
+      "url": "https://fonts.google.com/specimen/Anek+Devanagari",
+      "publisher": "Google Fonts",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function",
+        "status"
+      ],
+      "note": "Documents the Ek Type Mumbai studio team collaboration behind Anek."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "quick-heal",
+  "name": "Quick Heal Technologies",
+  "kind": "company",
+  "aliases": [
+    "Quick Heal"
+  ],
+  "homepage": "https://www.quickheal.com/",
+  "summary": "Cybersecurity software company founded in Pune by Kailash Katkar.",
+  "location": "Pune, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.quickheal.com/",
+      "publisher": "Quick Heal Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Quick Heal corporate website."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "raji-an-ancient-epic",
+  "name": "Raji: An Ancient Epic",
+  "aliases": [
+    "Raji"
+  ],
+  "kind": "game",
+  "homepage": "https://www.noddingheadsgames.com/",
+  "summary": "Play an action-adventure game set in ancient India with Pahari miniature art and mythology.",
+  "builder_ids": [
+    "nodding-heads-games"
+  ],
+  "category": "games",
+  "tags": [
+    "game"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Pune, Maharashtra",
+    "note": "Developed by Nodding Heads Games in Pune, India.",
+    "source_ids": [
+      "studio",
+      "wiki"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "studio"
+    ]
+  },
+  "platforms": [
+    "windows",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "studio",
+      "url": "https://www.noddingheadsgames.com/",
+      "publisher": "Nodding Heads Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Nodding Heads Games site describing Raji: An Ancient Epic."
+    },
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Raji:_An_Ancient_Epic",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Pune development team and multi-platform release."
+    }
+  ]
+}

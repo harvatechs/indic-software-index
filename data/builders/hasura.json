@@ -1,0 +1,22 @@
+{
+  "id": "hasura",
+  "name": "Hasura",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://hasura.io/",
+  "summary": "Data API software company founded in India by Tanmai Gopal and Rajoshi Ghosh with engineering roots in Bengaluru.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "forbes-india",
+      "url": "https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1",
+      "publisher": "Forbes India",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Profiles co-founders Tanmai Gopal and Rajoshi Ghosh and Hasura's origins in Chennai and Bengaluru."
+    }
+  ]
+}

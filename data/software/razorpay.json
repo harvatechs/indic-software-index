@@ -1,0 +1,79 @@
+{
+  "id": "razorpay",
+  "name": "Razorpay",
+  "aliases": [
+    "RazorpayX"
+  ],
+  "kind": "platform",
+  "homepage": "https://razorpay.com/",
+  "summary": "Online payment gateway, payouts, business banking, and payroll software platform for Indian businesses.",
+  "builder_ids": [
+    "razorpay"
+  ],
+  "category": "finance",
+  "tags": [
+    "payment-gateway",
+    "payouts",
+    "payroll",
+    "api-client"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and built in Bengaluru by Harshil Mathur and Shashank Kumar.",
+    "source_ids": [
+      "razorpay-about",
+      "inc42-razorpay"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "razorpay-home",
+      "url": "https://razorpay.com/",
+      "publisher": "Razorpay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site describing payment gateway, payment links, RazorpayX, and payroll."
+    },
+    {
+      "id": "razorpay-about",
+      "url": "https://razorpay.com/about/",
+      "publisher": "Razorpay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Lists Bangalore headquarters in Adugodi, Bengaluru."
+    },
+    {
+      "id": "inc42-razorpay",
+      "url": "https://inc42.com/company/razorpay/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Razorpay Software Limited was founded in 2014 and is headquartered in Bengaluru."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zoho-cliq",
+  "name": "Zoho Cliq",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/cliq/",
+  "summary": "Team chat, channels, voice/video calling, and workflow automation platform for businesses.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "communication",
+  "tags": [
+    "team-chat",
+    "collaboration",
+    "video-conferencing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by Zoho Corporation, headquartered in Chennai, India, where Zoho develops its software products.",
+    "source_ids": [
+      "indiatoday",
+      "precisiontech"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.zoho.com/cliq/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Zoho Cliq product page detailing team communication, automation, and AI features."
+    },
+    {
+      "id": "indiatoday",
+      "url": "https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30",
+      "publisher": "India Today",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Attributes development of all Zoho products to India with global HQ in Chennai."
+    },
+    {
+      "id": "precisiontech",
+      "url": "https://precisiontech.in/software/zoho/zoho-cliq/zoho-cliq-in-chennai/",
+      "publisher": "PrecisionTech",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "function"
+      ],
+      "note": "States Zoho Cliq is a team chat and collaboration platform built by Zoho Corporation (Chennai, India)."
+    }
+  ]
+}

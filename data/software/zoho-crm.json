@@ -1,0 +1,79 @@
+{
+  "id": "zoho-crm",
+  "name": "Zoho CRM",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/en-in/crm/",
+  "summary": "Cloud customer relationship management platform for sales pipeline, lead management, and workflow automation.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "crm",
+    "sales",
+    "automation",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "source_ids": [
+      "wiki-zoho",
+      "zoho-crm-pricing"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "zoho-crm-home",
+      "url": "https://www.zoho.com/en-in/crm/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Zoho CRM product page."
+    },
+    {
+      "id": "zoho-crm-pricing",
+      "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "function"
+      ],
+      "note": "Documents proprietary SaaS plans and free tier."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+    }
+  ]
+}

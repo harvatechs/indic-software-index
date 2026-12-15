@@ -1,0 +1,24 @@
+{
+  "id": "cloudsek",
+  "name": "CloudSEK",
+  "kind": "company",
+  "aliases": [
+    "CloudSEK Information Security Pvt Ltd"
+  ],
+  "homepage": "https://www.cloudsek.com/",
+  "summary": "Cybersecurity and predictive threat intelligence company founded in Bengaluru by Rahul Sasi.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "contact",
+      "url": "https://www.cloudsek.com/contact",
+      "publisher": "CloudSEK",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Lists CloudSEK Information Security Pvt Ltd in Bengaluru, Karnataka, India."
+    }
+  ]
+}

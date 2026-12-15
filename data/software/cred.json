@@ -1,0 +1,78 @@
+{
+  "id": "cred",
+  "name": "CRED",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://cred.club/",
+  "summary": "Members-only financial app for credit card bill payments, UPI, credit score tracking, and wealth management.",
+  "builder_ids": [
+    "dreamplug-technologies"
+  ],
+  "category": "finance",
+  "tags": [
+    "credit-cards",
+    "upi",
+    "bill-payments",
+    "finance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and built in Bengaluru by Kunal Shah and Dreamplug Technologies.",
+    "source_ids": [
+      "wiki-cred",
+      "inc42-cred"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "cred-home",
+      "url": "https://cred.club/",
+      "publisher": "CRED",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site detailing credit card bill payments, UPI, and CIBIL score tracking."
+    },
+    {
+      "id": "wiki-cred",
+      "url": "https://en.wikipedia.org/wiki/Cred_(company)",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Dreamplug Technologies Private Limited as headquartered in Bengaluru, Karnataka."
+    },
+    {
+      "id": "inc42-cred",
+      "url": "https://inc42.com/company/cred/",
+      "publisher": "Inc42",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms CRED's founding in 2018 and Bengaluru headquarters."
+    }
+  ]
+}

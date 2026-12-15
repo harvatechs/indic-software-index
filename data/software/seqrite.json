@@ -1,0 +1,83 @@
+{
+  "id": "seqrite",
+  "name": "Seqrite",
+  "aliases": [
+    "Seqrite Endpoint Security"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.seqrite.com/",
+  "summary": "Manage enterprise endpoint protection, EDR, XDR, zero-trust network access, mobile device management, and data privacy.",
+  "builder_ids": [
+    "quick-heal-technologies"
+  ],
+  "category": "security",
+  "tags": [
+    "edr",
+    "xdr",
+    "endpoint-security"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Enterprise cybersecurity platform developed by Quick Heal Technologies Limited in Pune, India.",
+    "source_ids": [
+      "about",
+      "wikipedia"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.seqrite.com/",
+      "publisher": "Seqrite",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official site details XDR, ZTNA, EPP, EDR, MDM, DLP, and SIA AI security analyst."
+    },
+    {
+      "id": "about",
+      "url": "https://www.seqrite.com/about/",
+      "publisher": "Seqrite",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Identifies Seqrite as the enterprise arm of Quick Heal Technologies Limited."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quick_Heal",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Pune headquarters of parent company Quick Heal Technologies Limited."
+    }
+  ]
+}

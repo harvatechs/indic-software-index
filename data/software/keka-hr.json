@@ -1,0 +1,82 @@
+{
+  "id": "keka-hr",
+  "name": "Keka HR",
+  "aliases": [
+    "Keka"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.keka.com/",
+  "summary": "Cloud HR and payroll platform covering attendance, leave, onboarding, performance management, and Indian statutory compliance.",
+  "builder_ids": [
+    "keka"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "hrms",
+    "payroll",
+    "attendance",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and developed in Hyderabad by Vijay Yalamanchili and the Keka engineering team.",
+    "source_ids": [
+      "wiki-keka",
+      "upekkha-keka"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "keka-home",
+      "url": "https://www.keka.com/",
+      "publisher": "Keka HR",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product site describing payroll, hiring, attendance, and performance modules."
+    },
+    {
+      "id": "wiki-keka",
+      "url": "https://en.wikipedia.org/wiki/Keka_HR",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Documents Keka HR's headquarters in Gachibowli, Hyderabad."
+    },
+    {
+      "id": "upekkha-keka",
+      "url": "https://www.upekkha.io/blog/how-keka-bootstrapped-to-6mn-arr-hr-tech-platforms-founder-shares-insights",
+      "publisher": "Upekkha",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Founder interview detailing initial product development in Hyderabad."
+    }
+  ]
+}

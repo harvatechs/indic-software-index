@@ -1,0 +1,24 @@
+{
+  "id": "practo",
+  "name": "Practo Technologies",
+  "kind": "company",
+  "aliases": [
+    "Practo"
+  ],
+  "homepage": "https://www.practo.com/company/leadership",
+  "summary": "Bengaluru-based digital healthcare company founded in 2008 by NITK Surathkal graduates.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "practo-leadership",
+      "url": "https://www.practo.com/company/leadership",
+      "publisher": "Practo",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Practo leadership page naming co-founders Shashank ND, Abhinav Lal, and Siddhartha Nihalani."
+    }
+  ]
+}

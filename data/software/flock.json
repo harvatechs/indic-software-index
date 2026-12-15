@@ -1,0 +1,66 @@
+{
+  "id": "flock",
+  "name": "Flock",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.flock.com/",
+  "summary": "Enterprise team messenger and collaboration platform with channels, video conferencing, file sharing, and shared to-dos.",
+  "builder_ids": [
+    "flock"
+  ],
+  "category": "communication",
+  "tags": [
+    "team-chat",
+    "collaboration",
+    "video-conferencing"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "India-based enterprise messaging app founded and backed by Bhavin Turakhia.",
+    "source_ids": [
+      "et"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "windows",
+    "macos"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.flock.com/",
+      "publisher": "Flock",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Flock homepage describing team channels, video conferencing, file sharing, and productivity tools."
+    },
+    {
+      "id": "et",
+      "url": "https://m.economictimes.com/small-biz/money/bhavin-turakhia-invests-25-mn-in-enterprise-messenger-flock-for-expansion/articleshow/57654006.cms",
+      "publisher": "The Economic Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Reports Bhavin Turakhia's investment in Flock for product development and multilingual support."
+    }
+  ]
+}

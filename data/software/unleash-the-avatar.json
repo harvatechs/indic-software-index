@@ -1,0 +1,69 @@
+{
+  "id": "unleash-the-avatar",
+  "name": "Unleash the Avatar",
+  "aliases": [],
+  "kind": "game",
+  "homepage": "https://unleashtheavatargame.com/",
+  "summary": "Play a myth-inspired soulslike action RPG set in an alternate-history ancient India.",
+  "builder_ids": [
+    "aeos-games"
+  ],
+  "category": "games",
+  "tags": [
+    "game"
+  ],
+  "status": "beta",
+  "status_note": "Steam listing marked 'To be announced' as of 2026-12-15.",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Developed by Aeos Games in Bengaluru, Karnataka.",
+    "source_ids": [
+      "home",
+      "steam"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "steam"
+    ]
+  },
+  "platforms": [
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://unleashtheavatargame.com/",
+      "publisher": "Aeos Games",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin"
+      ],
+      "note": "Official Unleash the Avatar website."
+    },
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/4054220/Unleash_The_Avatar/",
+      "publisher": "Steam",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "license",
+        "origin"
+      ],
+      "note": "Steam store listing showing 'To be announced' status and Aeos Games as developer."
+    }
+  ]
+}

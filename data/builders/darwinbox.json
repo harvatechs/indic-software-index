@@ -1,0 +1,22 @@
+{
+  "id": "darwinbox",
+  "name": "Darwinbox",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://darwinbox.com/",
+  "summary": "Hyderabad-based enterprise HR technology company developing cloud human capital management software.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "darwinbox-story",
+      "url": "https://darwinbox.com/about-us/our-story",
+      "publisher": "Darwinbox",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official story naming co-founders and company mission."
+    }
+  ]
+}

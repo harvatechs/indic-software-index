@@ -1,0 +1,76 @@
+{
+  "id": "sunbird",
+  "name": "Sunbird",
+  "aliases": [
+    "Project Sunbird"
+  ],
+  "kind": "framework",
+  "homepage": "https://www.sunbird.org/",
+  "summary": "Build and deploy population-scale digital learning, credentialing, and textbook platforms.",
+  "builder_ids": [
+    "ekstep-foundation"
+  ],
+  "category": "education",
+  "tags": [
+    "foss",
+    "education",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Developed by EkStep Foundation in Bengaluru as digital public infrastructure powering platforms like DIKSHA.",
+    "source_ids": [
+      "home",
+      "repo"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "repo"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/project-sunbird",
+  "release_year": 2017,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.sunbird.org/",
+      "publisher": "Sunbird (EkStep Foundation)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status"
+      ],
+      "note": "Official Sunbird documentation detailing modular building blocks and EkStep stewardship."
+    },
+    {
+      "id": "repo",
+      "url": "https://github.com/project-sunbird",
+      "publisher": "GitHub (project-sunbird)",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license",
+        "origin"
+      ],
+      "note": "GitHub organization hosting MIT-licensed Sunbird repositories."
+    }
+  ]
+}

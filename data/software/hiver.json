@@ -1,0 +1,79 @@
+{
+  "id": "hiver",
+  "name": "Hiver",
+  "aliases": [
+    "Hiver in Gmail",
+    "Hiver Omni"
+  ],
+  "kind": "web-service",
+  "homepage": "https://hiverhq.com/",
+  "summary": "Shared-inbox and AI-powered customer service platform integrated with Gmail.",
+  "builder_ids": [
+    "hiver"
+  ],
+  "category": "productivity",
+  "tags": [
+    "email",
+    "helpdesk",
+    "shared-inbox"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "co-developed-in-india",
+    "note": "Founded by Niraj Ranjan Rout and Nitesh Nandy with core software engineering based in Bengaluru, India, while maintaining US corporate headquarters in San Jose, California.",
+    "source_ids": [
+      "wikipedia",
+      "bengaluru-eng"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://hiverhq.com/",
+      "publisher": "Hiver",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Hiver homepage describing Hiver in Gmail and shared inbox management."
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hiver_(company)",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function"
+      ],
+      "note": "Documents founding as GrexIt in 2011 and Hiver Omni launch in 2026."
+    },
+    {
+      "id": "bengaluru-eng",
+      "url": "https://www.nexthireconsulting.com/jobs/view/principal-engineer-at-hiver-bengaluru-yf3xf3kjfo/",
+      "publisher": "NextHire",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Principal Engineer role in Bengaluru, India setting architecture direction across Hiver's product portfolio."
+    }
+  ]
+}

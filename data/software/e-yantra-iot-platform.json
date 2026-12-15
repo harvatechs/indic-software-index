@@ -1,0 +1,68 @@
+{
+  "id": "e-yantra-iot-platform",
+  "name": "e-Yantra IoT Platform",
+  "aliases": [
+    "iot-platform"
+  ],
+  "kind": "platform",
+  "homepage": "https://github.com/E-yantra/iot-platform",
+  "summary": "Open-source Java-based IoT device management and telemetry platform developed by e-Yantra for engineering institutes.",
+  "builder_ids": [
+    "e-yantra"
+  ],
+  "category": "education",
+  "tags": [
+    "iot",
+    "robotics",
+    "engineering-education"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by the e-Yantra team at IIT Bombay.",
+    "source_ids": [
+      "github"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT"
+  },
+  "platforms": [
+    "linux"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/E-yantra/iot-platform",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official MIT-licensed repository naming the e-Yantra developers and IIT Bombay usage."
+    },
+    {
+      "id": "eyantra-site",
+      "url": "https://e-yantra.org/",
+      "publisher": "e-Yantra, IIT Bombay",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Official e-Yantra portal hosted at IIT Bombay and funded by the Ministry of Education."
+    }
+  ]
+}

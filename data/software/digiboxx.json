@@ -1,0 +1,81 @@
+{
+  "id": "digiboxx",
+  "name": "DigiBoxx",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://digiboxx.com/",
+  "summary": "Indian cloud file storage, sharing, and document management platform with Indian data residency and AES-256 encryption.",
+  "builder_ids": [
+    "digiboxx"
+  ],
+  "category": "utilities",
+  "tags": [
+    "cloud-storage",
+    "file-sharing",
+    "document-management"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in Mumbai by Digiboxx Technologies as an indigenous cloud storage platform.",
+    "source_ids": [
+      "saasnews-digiboxx",
+      "swadeshiapps-digiboxx"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "windows"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "digiboxx-home",
+      "url": "https://digiboxx.com/",
+      "publisher": "Digiboxx Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official site detailing file storage, sharing links, DigiSign, and Indian data residency."
+    },
+    {
+      "id": "saasnews-digiboxx",
+      "url": "https://www.thesaasnews.com/news/digiboxx-raises-an-undisclosed-amount-in-pre-series-a/",
+      "publisher": "The SaaS News",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Mumbai-based Digiboxx Technologies and Digital India Pvt. Ltd. engineering."
+    },
+    {
+      "id": "swadeshiapps-digiboxx",
+      "url": "https://swadeshiapps.com/productivity/digiboxx",
+      "publisher": "Swadeshi Apps",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "license"
+      ],
+      "note": "Documents Mumbai incorporation, Indian founders, and freemium pricing."
+    }
+  ]
+}

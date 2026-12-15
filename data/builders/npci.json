@@ -1,0 +1,26 @@
+{
+  "id": "npci",
+  "name": "National Payments Corporation of India",
+  "kind": "public",
+  "aliases": [
+    "NPCI"
+  ],
+  "homepage": "https://www.npci.org.in/",
+  "summary": "Umbrella organization operating retail payment and settlement systems in India, including UPI and BHIM.",
+  "location": "Mumbai, Maharashtra",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.npci.org.in/",
+      "publisher": "NPCI",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official NPCI website."
+    }
+  ]
+}

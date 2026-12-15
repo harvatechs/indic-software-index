@@ -1,0 +1,24 @@
+{
+  "id": "groww",
+  "name": "Groww",
+  "kind": "company",
+  "aliases": [
+    "Billionbrains Garage Ventures Ltd"
+  ],
+  "homepage": "https://groww.in/",
+  "summary": "Bengaluru-headquartered investment technology company building retail stock and mutual fund platforms.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "groww-blog",
+      "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+      "publisher": "Groww",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Groww blog detailing founders and product origins."
+    }
+  ]
+}

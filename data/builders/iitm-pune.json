@@ -1,0 +1,24 @@
+{
+  "id": "iitm-pune",
+  "name": "Indian Institute of Tropical Meteorology (IITM)",
+  "kind": "lab",
+  "aliases": [
+    "IITM Pune"
+  ],
+  "homepage": "https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project",
+  "summary": "Autonomous atmospheric research institute in Pune under the Ministry of Earth Sciences.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "iitm-project",
+      "url": "https://www.tropmet.res.in/28-Thunderstorm%20Dynamics-project",
+      "publisher": "Indian Institute of Tropical Meteorology",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official IITM Pune project page listing Damini."
+    }
+  ]
+}

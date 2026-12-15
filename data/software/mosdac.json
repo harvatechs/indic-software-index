@@ -1,0 +1,79 @@
+{
+  "id": "mosdac",
+  "name": "MOSDAC",
+  "aliases": [
+    "Meteorological and Oceanographic Satellite Data Archival Centre"
+  ],
+  "kind": "web-service",
+  "homepage": "https://mosdac.gov.in/",
+  "summary": "Satellite meteorological and oceanographic data archival, weather forecasting, and nowcasting portal developed by SAC/ISRO.",
+  "builder_ids": [
+    "isro-sac"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "meteorology",
+    "oceanography",
+    "satellite-data"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Designed and developed by ISRO's Space Applications Centre (SAC) in Ahmedabad.",
+    "source_ids": [
+      "portal",
+      "brochure",
+      "isro"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://mosdac.gov.in/",
+      "publisher": "SAC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Live MOSDAC portal displaying forecasts, radar, and satellite imagery."
+    },
+    {
+      "id": "brochure",
+      "url": "https://www.mosdac.gov.in/sites/default/files/docs/Brochure_SMART.pdf",
+      "publisher": "SAC / ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "States MOSDAC is designed and developed by Space Applications Centre (SAC), Ahmedabad."
+    },
+    {
+      "id": "isro",
+      "url": "https://www.isro.gov.in/MOSDAC.html",
+      "publisher": "ISRO",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function"
+      ],
+      "note": "ISRO overview of MOSDAC satellite data products and forecasts."
+    }
+  ]
+}

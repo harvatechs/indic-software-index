@@ -1,0 +1,25 @@
+{
+  "id": "chalo-mobility",
+  "name": "Chalo Mobility Private Limited",
+  "kind": "company",
+  "aliases": [
+    "Chalo",
+    "Chalo Mobility"
+  ],
+  "homepage": "https://chalo.com/",
+  "summary": "Navi Mumbai bus transport technology company founded in 2014 providing live bus tracking and digital ticketing.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "chalo-wef",
+      "url": "https://www.weforum.org/organizations/chalo-mobility-private-limited",
+      "publisher": "World Economic Forum",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "WEF organization profile confirming Chalo Mobility Private Limited in Navi Mumbai, India."
+    }
+  ]
+}

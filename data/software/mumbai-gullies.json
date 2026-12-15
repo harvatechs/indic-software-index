@@ -1,0 +1,70 @@
+{
+  "id": "mumbai-gullies",
+  "name": "Mumbai Gullies",
+  "aliases": [],
+  "kind": "game",
+  "homepage": "https://store.steampowered.com/app/1569890/Mumbai_Gullies/",
+  "summary": "Explore an open-world action-adventure game inspired by Mumbai neighborhoods (development halted in 2026).",
+  "builder_ids": [
+    "gameeon-studios"
+  ],
+  "category": "games",
+  "tags": [
+    "game"
+  ],
+  "status": "discontinued",
+  "status_note": "Steam listing marked 'Coming soon' as of 2026-12-15; GameEon Studios announced development was stopped in April 2026.",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Developed by Mumbai-based GameEon Studios.",
+    "source_ids": [
+      "steam",
+      "ign"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "steam"
+    ]
+  },
+  "platforms": [
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/app/1569890/Mumbai_Gullies/",
+      "publisher": "Steam",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "license",
+        "origin"
+      ],
+      "note": "Steam store listing showing 'Coming soon' status and GameEon Studios as developer."
+    },
+    {
+      "id": "ign",
+      "url": "https://in.ign.com/mumbai-gullies",
+      "publisher": "IGN India",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "origin",
+        "history"
+      ],
+      "note": "IGN India coverage documenting Mumbai development and April 2026 halt of Mumbai Gullies."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "keploy",
+  "name": "Keploy",
+  "aliases": [],
+  "kind": "cli",
+  "homepage": "https://keploy.io/",
+  "summary": "Record real API calls, database queries, and streaming traffic via eBPF and replay them as automated integration tests and mocks.",
+  "builder_ids": [
+    "keploy"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "testing",
+    "api-testing",
+    "ebpf"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2021 by Neha Gupta and Shubham Jain with its engineering team in Bengaluru, India.",
+    "source_ids": [
+      "deep-dive",
+      "flipkart"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0"
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/keploy/keploy",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official repository describes eBPF-based test recording/replay and Apache-2.0 license."
+    },
+    {
+      "id": "citation",
+      "url": "https://github.com/keploy/keploy/blob/main/CITATION.cff",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "license"
+      ],
+      "note": "CITATION.cff specifies Apache License 2.0."
+    },
+    {
+      "id": "deep-dive",
+      "url": "https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/",
+      "publisher": "Indian Startup Times",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Documents 2021 founding by Neha Gupta and Shubham Jain, Indian entity Hybridk8s Private Limited, and Bengaluru engineering team."
+    },
+    {
+      "id": "flipkart",
+      "url": "https://stories.flipkart.com/announcement/flipkart-ventures-backs-alive-and-keploy-supporting-ai-led-innovation-in-india",
+      "publisher": "Flipkart Stories",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Bengaluru announcement highlighting Keploy as an Indian AI-led innovation startup."
+    }
+  ]
+}

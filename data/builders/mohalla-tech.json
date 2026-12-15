@@ -1,0 +1,24 @@
+{
+  "id": "mohalla-tech",
+  "name": "Mohalla Tech",
+  "kind": "company",
+  "aliases": [
+    "Mohalla Tech Pvt Ltd"
+  ],
+  "homepage": "https://sharechat.com/about",
+  "summary": "Bengaluru-based social media company incorporated in January 2015 that develops ShareChat and Moj.",
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://sharechat.com/about",
+      "publisher": "ShareChat",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official About Us page identifying Mohalla Tech Pvt Ltd, headquartered in Bengaluru."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sandes",
+  "name": "Sandes",
+  "aliases": [
+    "GIMS",
+    "संदेश"
+  ],
+  "kind": "app",
+  "homepage": "https://www.sandes.gov.in/",
+  "summary": "Send encrypted instant messages, files, and voice or video calls on government-hosted infrastructure.",
+  "builder_ids": [
+    "nic-india"
+  ],
+  "category": "communication",
+  "tags": [
+    "messaging",
+    "governance"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "New Delhi",
+    "note": "Developed by the National Informatics Centre (NIC) under MeitY, Government of India.",
+    "source_ids": [
+      "portal",
+      "wiki"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null,
+    "source_ids": [
+      "portal"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "release_year": 2021,
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "portal",
+      "url": "https://www.sandes.gov.in/",
+      "publisher": "National Informatics Centre (NIC)",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Sandes portal crediting NIC and MeitY for development and hosting."
+    },
+    {
+      "id": "wiki",
+      "url": "https://en.wikipedia.org/wiki/Sandes_(software)",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Secondary reference documenting NIC development and GIMS rollout."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "zoho-mail",
+  "name": "Zoho Mail",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/mail/",
+  "summary": "Ad-free business email hosting and webmail service with calendar, tasks, and admin controls.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "productivity",
+  "tags": [
+    "email",
+    "groupware"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Zoho Corporation in India.",
+    "source_ids": [
+      "indiatoday"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [],
+  "reviewed_on": "2026-12-15",
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.zoho.com/mail/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Zoho Mail page describing business email hosting."
+    },
+    {
+      "id": "whatsnew",
+      "url": "https://www.zoho.com/workplace/whats-new.html",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "status",
+        "function"
+      ],
+      "note": "Zoho Workplace release notes documenting active Zoho Mail updates."
+    },
+    {
+      "id": "indiatoday",
+      "url": "https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30",
+      "publisher": "India Today",
+      "type": "secondary",
+      "checked_on": "2026-12-15",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms all Zoho products are developed in India with global HQ in Chennai."
+    }
+  ]
+}
