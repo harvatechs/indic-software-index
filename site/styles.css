@@ -498,6 +498,10 @@ a:hover {
   border: 1px solid var(--border-subtle);
 }
 
+.badge[hidden] {
+  display: none;
+}
+
 .badge-foss {
   background: var(--accent-green-soft);
   color: var(--accent-green);
