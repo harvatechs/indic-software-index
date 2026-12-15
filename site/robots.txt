@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harvatechs.github.io/indic-software-index/sitemap.xml

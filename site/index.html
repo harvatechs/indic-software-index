@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indic Software Index — Discover software built in India</title>
+  <meta name="description" content="A curated, evidence-backed directory of software, apps, AI models, and developer tools built in India.">
+  <link rel="canonical" href="https://harvatechs.github.io/indic-software-index/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Indic Software Index — Discover software built in India">
+  <meta property="og:description" content="A curated, evidence-backed directory of software, apps, AI models, and developer tools built in India.">
+  <meta property="og:url" content="https://harvatechs.github.io/indic-software-index/">
+  <meta property="og:image" content="https://harvatechs.github.io/indic-software-index/assets/isi-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Indic Software Index">
+  <meta name="twitter:description" content="Discover software built in India. Every listing links to primary or independent origin evidence.">
+  <meta name="twitter:image" content="https://harvatechs.github.io/indic-software-index/assets/isi-banner.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Indic Software Index",
+    "description": "A curated database of indigenous software, apps, AI models, and developer tools built in India.",
+    "url": "https://harvatechs.github.io/indic-software-index/",
+    "license": "https://opensource.org/licenses/MIT",
+    "creator": {
+      "@type": "Organization",
+      "name": "harvatechs",
+      "url": "https://github.com/harvatechs/indic-software-index"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+          <path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3L5.3 18.7" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+        <span>Indic Software Index</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#directory">Directory</a>
+        <a href="#builders">Builders</a>
+        <a href="#about">About &amp; Gaps</a>
+        <a href="#exports">Open Data</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <span id="theme-label">Dark</span>
+        </button>
+        <a class="btn btn-primary" href="https://github.com/harvatechs/indic-software-index/issues/new?template=suggest.yml" target="_blank" rel="noopener noreferrer">Suggest Entry</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-banner-wrap">
+          <img id="hero-banner" class="hero-banner" src="assets/isi-banner.png" alt="Indic Software Index — Discover software built in India." width="1600" height="533">
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1>Indic Software Index</h1>
+            <p class="hero-lead">
+              A community-curated directory tracing software, AI models, developer tools, and public platforms back to the teams who built them in India. Every listing links to verifiable origin evidence.
+            </p>
+          </div>
+          <div>
+            <a class="btn" href="https://github.com/harvatechs/indic-software-index" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          </div>
+        </div>
+
+        <div class="stats-strip" aria-label="Index statistics">
+          <div class="stat-item">
+            <span id="stat-active" class="stat-value">--</span>
+            <span class="stat-label">Active Software</span>
+          </div>
+          <div class="stat-item">
+            <span id="stat-historical" class="stat-value">--</span>
+            <span class="stat-label">Archived</span>
+          </div>
+          <div class="stat-item">
+            <span id="stat-builders" class="stat-value">--</span>
+            <span class="stat-label">Builders</span>
+          </div>
+          <div class="stat-item">
+            <span id="stat-categories" class="stat-value">--</span>
+            <span class="stat-label">Categories</span>
+          </div>
+          <div class="stat-item">
+            <span id="stat-reviewed" class="stat-value">--</span>
+            <span class="stat-label">Latest Review</span>
+          </div>
+        </div>
+
+        <div id="collection-pills" class="collection-bar" role="group" aria-label="Quick collections">
+          <button class="pill" type="button" data-collection="all" aria-pressed="true">All Active</button>
+          <button class="pill" type="button" data-collection="open-source" aria-pressed="false">Open Source</button>
+          <button class="pill" type="button" data-collection="open-weights" aria-pressed="false">Open-Weight AI</button>
+          <button class="pill" type="button" data-collection="indian-languages" aria-pressed="false">Indian Languages</button>
+          <button class="pill" type="button" data-collection="self-hostable" aria-pressed="false">Self-Hostable</button>
+          <button class="pill" type="button" data-collection="public-interest" aria-pressed="false">Public Interest</button>
+          <button class="pill" type="button" data-collection="independent" aria-pressed="false">Independent Makers</button>
+          <button class="pill" type="button" data-collection="archive" aria-pressed="false">Historical Archive</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="directory" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Software Directory</h2>
+          <span id="active-filter-note" class="badge" hidden>Filtered by builder</span>
+        </div>
+
+        <div class="directory-layout">
+          <aside class="filter-panel" aria-label="Directory filters">
+            <div class="filter-panel-head">
+              <h3>Filters</h3>
+              <button id="reset-filters" class="btn" type="button">Reset</button>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-category">Category</label>
+              <select id="filter-category" class="control-select">
+                <option value="">All categories</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-access">Code Access</label>
+              <select id="filter-access" class="control-select">
+                <option value="">All access types</option>
+                <option value="open-source">Open Source</option>
+                <option value="source-available">Source Available</option>
+                <option value="proprietary">Proprietary</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-kind">Kind</label>
+              <select id="filter-kind" class="control-select">
+                <option value="">All kinds</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-platform">Platform</label>
+              <select id="filter-platform" class="control-select">
+                <option value="">All platforms</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-language">Language (BCP 47)</label>
+              <select id="filter-language" class="control-select">
+                <option value="">All languages</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-status">Status</label>
+              <select id="filter-status" class="control-select">
+                <option value="active">Active (Available / Beta / Research)</option>
+                <option value="all">All (Including Archived)</option>
+                <option value="available">Available</option>
+                <option value="beta">Beta / Upcoming</option>
+                <option value="research">Research</option>
+                <option value="discontinued">Discontinued (Archive)</option>
+              </select>
+            </div>
+          </aside>
+
+          <div>
+            <div class="toolbar">
+              <div class="search-wrap">
+                <label for="search-input" class="sr-only">Search software, aliases, builders, or tags</label>
+                <input id="search-input" class="search-input" type="search" placeholder="Search software, aliases, builders, tags..." autocomplete="off">
+              </div>
+              <div class="toolbar-controls">
+                <label for="sort-select" class="sr-only">Sort results</label>
+                <select id="sort-select" class="control-select">
+                  <option value="az">Sort: A to Z</option>
+                  <option value="za">Sort: Z to A</option>
+                  <option value="reviewed">Sort: Latest Reviewed</option>
+                  <option value="year">Sort: Newest Release</option>
+                </select>
+                <button id="view-toggle" class="btn" type="button" aria-pressed="false">List View</button>
+              </div>
+            </div>
+
+            <div class="results-meta">
+              <span id="results-count" aria-live="polite">Loading index...</span>
+            </div>
+
+            <div id="results-container" class="cards-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="builders" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Builders Directory</h2>
+          <div class="toolbar-controls">
+            <label for="builder-kind-filter" class="sr-only">Filter builders by kind</label>
+            <select id="builder-kind-filter" class="control-select">
+              <option value="">All builder types</option>
+              <option value="company">Companies</option>
+              <option value="independent">Independent Makers</option>
+              <option value="lab">Research Labs</option>
+              <option value="community">Communities</option>
+              <option value="public">Public Institutions</option>
+            </select>
+          </div>
+        </div>
+        <div id="builders-container" class="builders-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="narrative-grid">
+          <div class="panel-box">
+            <h3>Innovation for Mankind: Why We Track Ecosystem Gaps</h3>
+            <p>
+              Historically, major leaps in technology, from vehicles during the World Wars to modern frontier AI and robotics, were shaped around geopolitics and conflict rather than everyday human well-being.
+            </p>
+            <p>
+              This index maps what India has already built and highlights what is still missing across 20 categories through our public Gap &amp; Backlog issues. By surfacing blind spots openly, builders, researchers, and policymakers can direct effort toward software that serves people first across languages, classrooms, clinics, farms, and small businesses.
+            </p>
+            <p>
+              <a class="btn btn-primary" href="https://github.com/harvatechs/indic-software-index/issues" target="_blank" rel="noopener noreferrer">Browse 20 Ecosystem Gap Issues</a>
+            </p>
+          </div>
+
+          <div id="exports" class="panel-box">
+            <h3>Open Data &amp; Methodology</h3>
+            <p>
+              Every record is validated against JSON Schema 2020-12 and requires primary or independent origin evidence. Download the complete dataset directly:
+            </p>
+            <ul class="export-list">
+              <li><a id="link-index-json" href="dist/index.json" download><span>dist/index.json</span><span>JSON</span></a></li>
+              <li><a id="link-software-csv" href="dist/software.csv" download><span>dist/software.csv</span><span>CSV</span></a></li>
+              <li><a id="link-builders-csv" href="dist/builders.csv" download><span>dist/builders.csv</span><span>CSV</span></a></li>
+              <li><a id="link-sources-csv" href="dist/sources.csv" download><span>dist/sources.csv</span><span>CSV</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Indic Software Index · MIT License (third-party marks and software remain property of their owners)</span>
+      <span>
+        <a href="https://github.com/harvatechs/indic-software-index/blob/main/docs/methodology.md" target="_blank" rel="noopener noreferrer">Methodology</a> ·
+        <a href="https://github.com/harvatechs/indic-software-index/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing</a> ·
+        <a href="https://github.com/harvatechs/indic-software-index/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+      </span>
+    </div>
+  </footer>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden>
+    <aside id="detail-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <h2 id="drawer-title">Software Details</h2>
+          <div id="drawer-subtitle" class="sw-builder"></div>
+        </div>
+        <button id="drawer-close" class="btn" type="button" aria-label="Close details">Close</button>
+      </div>
+      <div id="drawer-body"></div>
+    </aside>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

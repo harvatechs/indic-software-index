@@ -8,6 +8,7 @@ venv/
 dist/*.tmp
 .tmp/
 work/
+_site/
 working-ledger.csv
 ledger.csv
 .DS_Store
