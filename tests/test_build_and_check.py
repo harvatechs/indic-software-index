@@ -50,6 +50,8 @@ class BuildAndCheckTests(unittest.TestCase):
         (self.tmp / "docs/research-skill.md").write_text("# Research Skill\n", encoding="utf-8")
         (self.tmp / "CONTRIBUTING.md").write_text("# Contributing\n", encoding="utf-8")
         (self.tmp / "LICENSE").write_text("MIT License\n", encoding="utf-8")
+        (self.tmp / "assets").mkdir(parents=True, exist_ok=True)
+        (self.tmp / "assets/isi-banner.png").write_bytes(b"PNG")
 
         stage = self.tmp / "stage"
         stage.mkdir()

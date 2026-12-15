@@ -293,6 +293,7 @@ def build_into_dir(
         featured_text = "\n".join(featured_lines)
 
     toc_lines: list[str] = [
+        "- [Why We Track Ecosystem Gaps](#why-we-track-ecosystem-gaps)",
         "- [Highlights Across Sectors](#highlights-across-sectors)",
         "- [Software by Category](#software-by-category)",
     ]
