@@ -1,0 +1,98 @@
+{
+  "id": "hyperswitch",
+  "name": "Hyperswitch",
+  "aliases": [
+    "Juspay Hyperswitch"
+  ],
+  "kind": "platform",
+  "homepage": "https://hyperswitch.io/about",
+  "summary": "Open-source, modular payment orchestration platform written in Rust providing unified routing, vaulting, reconciliation, and processor integrations.",
+  "builder_ids": [
+    "juspay"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "foss",
+    "payments",
+    "payments-orchestration",
+    "rust",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Built and open-sourced in 2022 by Bengaluru-headquartered Juspay Technologies, rewriting its production payment orchestrator in Rust.",
+    "source_ids": [
+      "hyperswitch-about",
+      "juspay-indrastra"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0",
+    "source_ids": [
+      "hyperswitch-about",
+      "hyperswitch-license"
+    ]
+  },
+  "platforms": [
+    "api",
+    "web",
+    "linux",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/juspay/hyperswitch",
+  "release_year": 2022,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "hyperswitch-about",
+      "url": "https://hyperswitch.io/about",
+      "publisher": "Juspay / Hyperswitch",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "history"
+      ],
+      "note": "Official About page confirming Bengaluru founding, 2022 Rust open-sourcing, modular payment orchestration components, and Apache 2.0 license."
+    },
+    {
+      "id": "hyperswitch-license",
+      "url": "https://github.com/juspay/hyperswitch/blob/main/LICENSE",
+      "publisher": "GitHub (juspay)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "license"
+      ],
+      "note": "Repository LICENSE file confirming Apache License Version 2.0."
+    },
+    {
+      "id": "juspay-indrastra",
+      "url": "https://wiki.indrastra.com/index.php/Juspay",
+      "publisher": "Wiki@IndraStra",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "ownership",
+        "status",
+        "license",
+        "history"
+      ],
+      "note": "Independent reference entry confirming Juspay Technologies is headquartered in Bengaluru and open-sourced Hyperswitch in 2022 under Apache 2.0."
+    }
+  ]
+}

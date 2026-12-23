@@ -1,0 +1,28 @@
+{
+  "id": "mosip-project",
+  "name": "MOSIP (IIIT-Bangalore)",
+  "kind": "lab",
+  "aliases": [
+    "Modular Open Source Identity Platform Project"
+  ],
+  "homepage": "https://www.mosip.io/mosip_project",
+  "summary": "Not-for-profit digital identity platform project incubated at the International Institute of Information Technology Bangalore.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/mosip",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://www.mosip.io/mosip_project",
+      "publisher": "MOSIP (IIIT-B)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official MOSIP project page confirming incubation, Electronic City Bengaluru address, and IIIT-B stewardship."
+    }
+  ]
+}

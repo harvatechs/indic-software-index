@@ -1,0 +1,28 @@
+{
+  "id": "kite-kerala",
+  "name": "Kerala Infrastructure and Technology for Education (KITE)",
+  "kind": "public",
+  "aliases": [
+    "KITE",
+    "IT@School Project"
+  ],
+  "homepage": "https://kite.kerala.gov.in/KITE/index.php/welcome/downloads",
+  "summary": "Government of Kerala special-purpose company under the Department of General Education managing ICT-enabled school education and KITE GNU/Linux.",
+  "location": "Thiruvananthapuram, Kerala",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "downloads",
+      "url": "https://kite.kerala.gov.in/KITE/index.php/welcome/downloads",
+      "publisher": "KITE (Government of Kerala)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official KITE portal displaying Poojappura, Thiruvananthapuram address and SPV registration details."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "mosip",
+  "name": "MOSIP",
+  "aliases": [
+    "Modular Open Source Identity Platform"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.mosip.io/mosip_project",
+  "summary": "Open-source modular platform for governments to build and operate foundational national digital identity systems with biometric enrollment, ID issuance, and authentication.",
+  "builder_ids": [
+    "mosip-project"
+  ],
+  "category": "public-services",
+  "tags": [
+    "foss",
+    "digital-identity",
+    "dpi",
+    "digital-public-good",
+    "biometrics"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Incubated in 2018 as a not-for-profit project at the International Institute of Information Technology Bangalore (IIIT-B) in Electronic City, Bengaluru.",
+    "source_ids": [
+      "mosip-about",
+      "mosip-github"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MPL-2.0",
+    "source_ids": [
+      "mosip-about",
+      "mosip-github",
+      "dpga-mosip"
+    ]
+  },
+  "platforms": [
+    "web",
+    "android",
+    "linux",
+    "api",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/mosip",
+  "docs": "https://docs.mosip.io",
+  "release_year": 2018,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "mosip-about",
+      "url": "https://www.mosip.io/mosip_project",
+      "publisher": "MOSIP (IIIT-B)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "ownership",
+        "history"
+      ],
+      "note": "Official project page confirming 2018 founding, IIIT-B Electronic City Bengaluru incubation, and MPL-2.0 license."
+    },
+    {
+      "id": "mosip-github",
+      "url": "https://github.com/mosip",
+      "publisher": "GitHub (mosip)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "ownership"
+      ],
+      "note": "Verified GitHub organization listing core identity modules under MPL-2.0 and IIIT-B stewardship."
+    },
+    {
+      "id": "dpga-mosip",
+      "url": "https://www.digitalpublicgoods.net/dpgs-for-dpi/compliance/modular-open-source-identity-platform",
+      "publisher": "Digital Public Goods Alliance",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Independent DPGA compliance assessment confirming MPL-2.0 licensing, open standards, and national deployments."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "browserstack",
+  "name": "BrowserStack",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.browserstack.com/company",
+  "summary": "Mumbai-headquartered software testing company founded in 2011 by Ritesh Arora and Nakul Aggarwal providing cloud browser and real-device testing infrastructure.",
+  "location": "Mumbai, Maharashtra",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "company",
+      "url": "https://www.browserstack.com/company",
+      "publisher": "BrowserStack",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "ownership",
+        "history"
+      ],
+      "note": "Official BrowserStack company overview page documenting its 2011 founding."
+    }
+  ]
+}

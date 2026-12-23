@@ -1,0 +1,28 @@
+{
+  "id": "kailash-nadh",
+  "name": "Kailash Nadh",
+  "kind": "independent",
+  "aliases": [
+    "knadh"
+  ],
+  "homepage": "https://nadh.in",
+  "summary": "Indian software developer, CTO of Zerodha, and FOSS United co-founder creating open-source tools including listmonk.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/knadh",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "github",
+      "url": "https://github.com/knadh",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official GitHub profile confirming Bengaluru location, CTO role at Zerodha, and authorship of listmonk."
+    }
+  ]
+}

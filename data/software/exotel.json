@@ -1,0 +1,79 @@
+{
+  "id": "exotel",
+  "name": "Exotel",
+  "aliases": [
+    "Exotel Techcom",
+    "Harmony Platform"
+  ],
+  "kind": "platform",
+  "homepage": "https://exotel.com/about-us/",
+  "summary": "Routes business voice calls, IVR workflows, messaging, virtual contact centers, and AI voice/chat agents over cloud telephony APIs.",
+  "builder_ids": [
+    "exotel"
+  ],
+  "category": "communication",
+  "tags": [
+    "cpaas",
+    "cloud-telephony",
+    "messaging",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Founded in Bengaluru in July 2011 by Shivakumar Ganesan, Ishwar Sridharan, and Siddharth Ramesh as Exotel Techcom Pvt. Ltd.",
+    "source_ids": [
+      "exotel-about",
+      "exotel-wiki"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2011,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "exotel-about",
+      "url": "https://exotel.com/about-us/",
+      "publisher": "Exotel Techcom Pvt. Ltd.",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "ownership",
+        "status",
+        "history"
+      ],
+      "note": "Official About page documenting 2011 Bengaluru origin, CPaaS voice and contact center stack, and Domlur Bengaluru headquarters."
+    },
+    {
+      "id": "exotel-wiki",
+      "url": "https://en.wikipedia.org/wiki/Exotel_Techcom",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "ownership",
+        "status",
+        "history"
+      ],
+      "note": "Independent encyclopedia article corroborating July 2011 Bengaluru founding, founders, and cloud telephony operations."
+    }
+  ]
+}

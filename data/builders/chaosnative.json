@@ -1,0 +1,39 @@
+{
+  "id": "chaosnative",
+  "name": "ChaosNative",
+  "kind": "company",
+  "aliases": [
+    "MayaData"
+  ],
+  "homepage": "https://litmuschaos.io/",
+  "summary": "Bengaluru-based cloud-native chaos engineering company spun out of MayaData to build and support LitmusChaos prior to its acquisition by Harness.",
+  "location": "Bengaluru, Karnataka",
+  "repository": "https://github.com/litmuschaos",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://litmuschaos.io/",
+      "publisher": "LitmusChaos",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official LitmusChaos project website."
+    },
+    {
+      "id": "interview",
+      "url": "https://www.parthgoswami.com/contributorblog_9/",
+      "publisher": "Parth Goswami",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "origin",
+        "history",
+        "ownership"
+      ],
+      "note": "Interview with LitmusChaos community leader Prithvi Raj documenting MayaData origin, ChaosNative spinout in Bengaluru, and transition to Harness sponsorship."
+    }
+  ]
+}

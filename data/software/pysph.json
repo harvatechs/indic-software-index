@@ -1,0 +1,100 @@
+{
+  "id": "pysph",
+  "name": "PySPH",
+  "aliases": [
+    "PySPH Framework"
+  ],
+  "kind": "framework",
+  "homepage": "https://pysph.readthedocs.io/en/main/overview.html",
+  "summary": "Python-based open-source framework for Smoothed Particle Hydrodynamics (SPH) simulations that generates Cython and OpenCL code for multi-core CPU, GPU, and MPI execution.",
+  "builder_ids": [
+    "pysph-group-iit-bombay"
+  ],
+  "category": "science-engineering",
+  "tags": [
+    "foss",
+    "scientific-computing",
+    "fluid-dynamics",
+    "python",
+    "hpc"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Developed at the Department of Aerospace Engineering, IIT Bombay starting in 2009 under Prabhu Ramachandran with IIT Bombay students and contributors.",
+    "source_ids": [
+      "pysph-docs",
+      "pysph-arxiv"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "BSD",
+    "source_ids": [
+      "pysph-docs"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "cross-platform",
+    "cli"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/pypr/pysph",
+  "docs": "https://pysph.readthedocs.io/en/main/overview.html",
+  "release_year": 2009,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "pysph-github",
+      "url": "https://github.com/pypr/pysph",
+      "publisher": "GitHub (pypr)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "history"
+      ],
+      "note": "Official repository confirming Python/Cython SPH simulation framework and IIT Bombay aerospace credits."
+    },
+    {
+      "id": "pysph-docs",
+      "url": "https://pysph.readthedocs.io/en/main/overview.html",
+      "publisher": "Read the Docs / PySPH developers",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "history"
+      ],
+      "note": "Official documentation confirming BSD license, IIT Bombay origin, and release history from 2009."
+    },
+    {
+      "id": "pysph-arxiv",
+      "url": "https://arxiv.org/abs/1909.04504",
+      "publisher": "arXiv (Cornell University)",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history"
+      ],
+      "note": "Preprint of the ACM TOMS 2021 paper by Prabhu Ramachandran and co-authors describing PySPH."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "baraha",
+  "name": "Baraha",
+  "kind": "independent",
+  "aliases": [
+    "Sheshadrivasu Chandrasekharan"
+  ],
+  "homepage": "https://www.baraha.com/",
+  "summary": "Independent software developer based in Bengaluru building regional Indian language typing, IME, and document-editing applications for Windows since 1998.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.baraha.com/",
+      "publisher": "Baraha",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "ownership"
+      ],
+      "note": "Official Baraha product and licensing website."
+    }
+  ]
+}

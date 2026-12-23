@@ -1,0 +1,30 @@
+{
+  "id": "open-healthcare-network",
+  "name": "Open Healthcare Network Foundation",
+  "kind": "community",
+  "aliases": [
+    "OHC",
+    "OHC Foundation",
+    "CoronaSafe Network"
+  ],
+  "homepage": "https://ohc.network/",
+  "summary": "Kochi-registered nonprofit foundation stewarding CARE and open-source healthcare Digital Public Goods.",
+  "location": "Kochi, Kerala",
+  "repository": "https://github.com/ohcnetwork",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://ohc.network/",
+      "publisher": "Open Healthcare Network Foundation",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official OHC Foundation website listing Kochi, Kerala registered address and nonprofit CIN."
+    }
+  ]
+}

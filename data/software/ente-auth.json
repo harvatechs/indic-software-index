@@ -1,0 +1,112 @@
+{
+  "id": "ente-auth",
+  "name": "Ente Auth",
+  "aliases": [
+    "Ente Authenticator"
+  ],
+  "kind": "app",
+  "homepage": "https://ente.io/auth/",
+  "summary": "Cross-platform open-source two-factor authentication (2FA) app with audited end-to-end encrypted cloud backups and offline mode.",
+  "builder_ids": [
+    "ente"
+  ],
+  "category": "security",
+  "tags": [
+    "foss",
+    "2fa",
+    "authentication",
+    "e2ee",
+    "privacy",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Kerala, India",
+    "note": "Built by Ente founder Vishnu Mohandas in Kerala alongside founding engineer Neeraj on top of Ente's end-to-end encrypted sync platform.",
+    "source_ids": [
+      "ente-founderspec"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "AGPL-3.0-only",
+    "source_ids": [
+      "ente-auth-home",
+      "ente-license"
+    ]
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web",
+    "linux",
+    "macos",
+    "windows",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/ente/ente",
+  "release_year": 2022,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "ente-auth-home",
+      "url": "https://ente.io/auth/",
+      "publisher": "Ente",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official product page confirming E2EE cloud backups, externally audited cryptography, offline mode, and AGPL-3.0 license."
+    },
+    {
+      "id": "ente-auth-launch",
+      "url": "https://ente.io/blog/auth/",
+      "publisher": "Ente",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "history",
+        "ownership"
+      ],
+      "note": "December 2022 launch post by founder Vishnu Mohandas introducing Ente Auth."
+    },
+    {
+      "id": "ente-license",
+      "url": "https://github.com/ente/ente/blob/main/LICENSE",
+      "publisher": "GitHub (ente)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "license"
+      ],
+      "note": "Monorepo LICENSE file confirming GNU Affero General Public License Version 3."
+    },
+    {
+      "id": "ente-founderspec",
+      "url": "https://founderspec.com/breakdowns/ente",
+      "publisher": "FounderSpec",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "history",
+        "ownership"
+      ],
+      "note": "Independent profile documenting Vishnu Mohandas returning to Kerala in February 2020 to build Ente and its encrypted apps."
+    }
+  ]
+}

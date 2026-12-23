@@ -1,0 +1,121 @@
+{
+  "id": "care",
+  "name": "CARE",
+  "aliases": [
+    "CoronaSafe Care",
+    "CARE HMIS",
+    "Open Healthcare Network CARE"
+  ],
+  "kind": "platform",
+  "homepage": "https://ohc.network/",
+  "summary": "Open-source FHIR-aligned hospital management, electronic medical record, TeleICU, and palliative care platform used by state health systems.",
+  "builder_ids": [
+    "open-healthcare-network"
+  ],
+  "category": "health",
+  "tags": [
+    "foss",
+    "hmis",
+    "emr",
+    "teleicu",
+    "digital-public-good",
+    "fhir"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Kochi, Kerala",
+    "note": "Created in March 2020 in Kochi, Kerala by volunteer developers under CoronaSafe Network (now Open Healthcare Network Foundation) for hospital and ICU operations.",
+    "source_ids": [
+      "ohc-home",
+      "dpga-care",
+      "keralatech-ohc"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "ohc-home",
+      "ohc-github",
+      "dpga-care"
+    ]
+  },
+  "platforms": [
+    "web",
+    "macos",
+    "windows",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/ohcnetwork",
+  "release_year": 2020,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "ohc-home",
+      "url": "https://ohc.network/",
+      "publisher": "Open Healthcare Network Foundation",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "ownership",
+        "history"
+      ],
+      "note": "Official OHC site confirming Kerala March 2020 origin, Kochi nonprofit registration, MIT license, and multi-state hospital deployments."
+    },
+    {
+      "id": "ohc-github",
+      "url": "https://github.com/ohcnetwork",
+      "publisher": "GitHub (ohcnetwork)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Verified GitHub organization hosting CARE backend and frontend repositories under MIT license."
+    },
+    {
+      "id": "dpga-care",
+      "url": "https://www.digitalpublicgoods.net/r/care",
+      "publisher": "Digital Public Goods Alliance",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license",
+        "ownership"
+      ],
+      "note": "DPGA registry listing verifying India origin, MIT license, and Digital Public Good status."
+    },
+    {
+      "id": "keralatech-ohc",
+      "url": "https://keralatechnology.com/blog/kerala-team-crafts-a-robust-digital-model-for-healthcare",
+      "publisher": "Kerala Technology",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "history"
+      ],
+      "note": "Independent report detailing Kochi nonprofit roots, 10-Bed ICU deployments, and Kerala Care grid."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "indic-parler-tts",
+  "name": "Indic Parler-TTS",
+  "aliases": [
+    "IndicParlerTTS",
+    "Indic Parler-TTS Mini"
+  ],
+  "kind": "model",
+  "homepage": "https://ai4bharat.iitm.ac.in/areas/model/TTS/Indic%20Parler%20TTS/",
+  "summary": "Converts text in 20 Indic languages and Indian English into controllable speech using natural-language captions for speaker, pitch, pace, and emotion.",
+  "builder_ids": [
+    "ai4bharat"
+  ],
+  "category": "ai-models",
+  "tags": [
+    "foss",
+    "speech",
+    "tts",
+    "indic-languages",
+    "open-weights"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "co-developed-in-india",
+    "location": "Chennai, Tamil Nadu",
+    "note": "Built by AI4Bharat at IIT Madras in collaboration with Hugging Face's audio team, fine-tuned on Indic speech corpora and published in the Interspeech 2025 RASMALAI paper.",
+    "source_ids": [
+      "ai4bharat-page",
+      "arxiv-rasmalai"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "gated",
+    "license": "Apache-2.0",
+    "weight_license": "Apache-2.0",
+    "source_ids": [
+      "ai4bharat-page",
+      "hf-card"
+    ]
+  },
+  "platforms": [
+    "cross-platform",
+    "api"
+  ],
+  "languages": [
+    "as",
+    "bn",
+    "brx",
+    "doi",
+    "en",
+    "gu",
+    "hi",
+    "kn",
+    "kok",
+    "mai",
+    "ml",
+    "mni",
+    "mr",
+    "ne",
+    "or",
+    "sa",
+    "sat",
+    "sd",
+    "ta",
+    "te",
+    "ur"
+  ],
+  "upstream": {
+    "name": "Parler-TTS Mini",
+    "url": "https://huggingface.co/ai4bharat/indic-parler-tts-pretrained",
+    "note": "Fine-tuned from Indic Parler-TTS Pretrained, a multilingual Indic extension of Hugging Face Parler-TTS Mini.",
+    "source_ids": [
+      "hf-card"
+    ]
+  },
+  "model_card": "https://huggingface.co/ai4bharat/indic-parler-tts",
+  "release_year": 2024,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "ai4bharat-page",
+      "url": "https://ai4bharat.iitm.ac.in/areas/model/TTS/Indic%20Parler%20TTS/",
+      "publisher": "AI4Bharat (IIT Madras)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official AI4Bharat model page confirming Apache 2.0 license and Interspeech publication."
+    },
+    {
+      "id": "hf-card",
+      "url": "https://huggingface.co/ai4bharat/indic-parler-tts",
+      "publisher": "Hugging Face",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license",
+        "weights",
+        "upstream",
+        "status"
+      ],
+      "note": "Model card confirming 21 official languages, gated Hugging Face access terms, Apache 2.0 license, and Parler-TTS Mini lineage."
+    },
+    {
+      "id": "arxiv-rasmalai",
+      "url": "https://arxiv.org/abs/2505.18609",
+      "publisher": "arXiv (Cornell University)",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history"
+      ],
+      "note": "Accepted Interspeech 2025 preprint by IIT Madras authors documenting RASMALAI and IndicParlerTTS."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ A nation reveals something of itself in the technology it creates. You can hear 
 
 We welcome independent makers, labs, public institutions and companies. Every listing links to primary or independent evidence of where the work happened. This is a growing, mixed-access directory — see [Eligibility & Methodology](docs/methodology.md) for inclusion rules.
 
-**Index status:** 128 active software · 7 historical · 103 builders · Latest review: `2026-12-15`
+**Index status:** 143 active software · 7 historical · 115 builders · Latest review: `2026-12-23`
 
 ---
 
@@ -23,26 +23,26 @@ We welcome independent makers, labs, public institutions and companies. Every li
 - [Why We Track Ecosystem Gaps](#why-we-track-ecosystem-gaps)
 - [Highlights Across Sectors](#highlights-across-sectors)
 - [Software by Category](#software-by-category)
-  - [AI Models](#ai-models) (7)
-  - [Language & Accessibility](#language--accessibility) (6)
-  - [Communication](#communication) (5)
-  - [Developer Tools](#developer-tools) (8)
-  - [Cloud & Data](#cloud--data) (6)
-  - [Operating Systems](#operating-systems) (5)
-  - [Security](#security) (6)
+  - [AI Models](#ai-models) (9)
+  - [Language & Accessibility](#language--accessibility) (8)
+  - [Communication](#communication) (6)
+  - [Developer Tools](#developer-tools) (10)
+  - [Cloud & Data](#cloud--data) (7)
+  - [Operating Systems](#operating-systems) (6)
+  - [Security](#security) (7)
   - [Productivity](#productivity) (6)
   - [Enterprise](#enterprise) (9)
   - [Finance](#finance) (8)
-  - [Public Services](#public-services) (6)
-  - [Education](#education) (7)
-  - [Health](#health) (5)
+  - [Public Services](#public-services) (7)
+  - [Education](#education) (8)
+  - [Health](#health) (6)
   - [Agriculture](#agriculture) (6)
   - [Maps & Mobility](#maps--mobility) (6)
   - [Commerce](#commerce) (6)
   - [Media & Creative](#media--creative) (6)
   - [Games](#games) (8)
-  - [Science & Engineering](#science--engineering) (8)
-  - [Utilities](#utilities) (4)
+  - [Science & Engineering](#science--engineering) (9)
+  - [Utilities](#utilities) (5)
 - [Curated Collections](#curated-collections)
 - [Historical Archive](#historical-archive)
 - [Open Data & Exports](#open-data--exports)
@@ -96,12 +96,14 @@ By making these technological blind spots visible in the open, we invite builder
 _Foundation models, speech models, translation models, and domain-specific AI checkpoints._ · [Category page](directory/categories/ai-models.md)
 
 - **[Airavata](https://github.com/AI4Bharat/IndicInstruct)** — 7B Hindi instruction-tuned chat language model built by fine-tuning OpenHathi on the IndicInstruct dataset. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://github.com/AI4Bharat/IndicInstruct) · [Details](directory/details/airavata.md)
+- **[Indic Parler-TTS](https://ai4bharat.iitm.ac.in/areas/model/TTS/Indic%20Parler%20TTS/)** — Converts text in 20 Indic languages and Indian English into controllable speech using natural-language captions for speaker, pitch, pace, and emotion. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://ai4bharat.iitm.ac.in/areas/model/TTS/Indic%20Parler%20TTS/) · [Details](directory/details/indic-parler-tts.md)
 - **[IndicConformer](https://github.com/AI4Bharat/IndicConformerASR)** — Hybrid CTC-RNNT Conformer automatic speech recognition model suite for all 22 official Indian languages. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://github.com/AI4Bharat/IndicConformerASR) · [Details](directory/details/indicconformer.md)
 - **[IndicTrans2](https://ai4bharat.iitm.ac.in/areas/model/NMT/IndicTrans2)** — Translate text across all 22 scheduled Indian languages and English. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://ai4bharat.iitm.ac.in/areas/model/NMT/IndicTrans2) · [Details](directory/details/indictrans2.md)
 - **[Krutrim-2](https://github.com/ola-krutrim/Krutrim-2-12B)** — 12-billion-parameter multilingual language model based on Mistral-NeMo architecture for English and Indian languages. · [Krutrim AI Labs](directory/builders/README.md#krutrim-ai-labs) · `source-available` · [Origin](https://github.com/ola-krutrim/Krutrim-2-12B) · [Details](directory/details/krutrim-2.md)
 - **[Param-1](https://bharatgen.com/blogs/param-revolutionizing-ai-for-india/)** — 2.9-billion-parameter bilingual Hindi-English causal language model trained from scratch under the BharatGen programme. · [BharatGen](directory/builders/README.md#bharatgen) · `open-source` · [Origin](https://bharatgen.com/blogs/param-revolutionizing-ai-for-india/) · [Details](directory/details/param-1.md)
 - **[Sarvam 105B](https://www.sarvam.ai/blogs/sarvam-30b-105b)** — A reasoning model for language tasks, including work in Indian languages. · [Sarvam AI](directory/builders/README.md#sarvam-ai) · [Origin](https://www.sarvam.ai/blogs/sarvam-30b-105b) · [Details](directory/details/sarvam-105b.md)
 - **[Sarvam 30B](https://huggingface.co/sarvamai/sarvam-30b)** — 30-billion-parameter Mixture-of-Experts reasoning language model supporting English and Indian languages. · [Sarvam AI](directory/builders/README.md#sarvam-ai) · `open-source` · [Origin](https://www.sarvam.ai/blogs/sarvam-30b-105b) · [Details](directory/details/sarvam-30b.md)
+- **[Sarvam-1](https://www.sarvam.ai/blogs/sarvam-1)** — Generates text completions in 10 Indian languages and English using a 2B-parameter base model with a custom Indic tokenizer for efficient inference and fine-tuning. · [Sarvam AI](directory/builders/README.md#sarvam-ai) · `source-available` · [Origin](https://www.sarvam.ai/blogs/sarvam-1) · [Details](directory/details/sarvam-1.md)
 
 [↑ Back to contents](#contents)
 
@@ -110,8 +112,10 @@ _Foundation models, speech models, translation models, and domain-specific AI ch
 _Indian language keyboards, transliteration, screen readers, and assistive software._ · [Category page](directory/categories/language-accessibility.md)
 
 - **[Aksharamukha](https://www.aksharamukha.com/)** — Script converter and transliteration tool supporting 120 Indic and related scripts and 21 romanization schemes. · [Vinod Rajan](directory/builders/README.md#vinod-rajan) · `open-source` · [Origin](https://github.com/virtualvinodh/aksharamukha) · [Details](directory/details/aksharamukha.md)
+- **[Baraha](https://www.baraha.com/)** — Provides phonetic, Brhkbd, and Inscript typing, word processing, and system-wide IME support for Indian language scripts on Windows. · [Baraha](directory/builders/README.md#baraha) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Baraha) · [Details](directory/details/baraha.md)
 - **[BHASHINI](https://bhashini.gov.in/)** — National public digital platform providing APIs and applications for Indian-language translation, speech recognition, and text-to-speech. · [Digital India BHASHINI Division](directory/builders/README.md#digital-india-bhashini-division) · [Origin](https://bhashini.gov.in/) · [Details](directory/details/bhashini.md)
 - **[Chitralekha](https://github.com/AI4Bharat/Chitralekha)** — Open-source video transcreation platform for Indic languages supporting transcription, translation, subtitling, and voice-over. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://github.com/AI4Bharat/Chitralekha) · [Details](directory/details/chitralekha.md)
+- **[GoVarnam](https://varnamproject.com/)** — Transliterates phonetic Latin input offline into Indian language scripts with adaptive word learning across desktop input methods and APIs. · [Varnamproject](directory/builders/README.md#varnamproject) · `open-source` · [Origin](https://www.fossradar.dev/projects/govarnam) · [Details](directory/details/govarnam.md)
 - **[IndicXlit](https://github.com/AI4Bharat/IndicXlit)** — 11M-parameter transformer transliteration model supporting Roman-to-native and native-to-Roman conversion across 21 Indic languages. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://github.com/AI4Bharat/IndicXlit) · [Details](directory/details/indicxlit.md)
 - **[Shoonya](https://github.com/AI4Bharat/Shoonya)** — Open-source data annotation and labeling platform built to curate multilingual Indic datasets at scale. · [AI4Bharat](directory/builders/README.md#ai4bharat) · `open-source` · [Origin](https://github.com/AI4Bharat/Shoonya) · [Details](directory/details/shoonya.md)
 - **[Swarachakra](https://github.com/IDC-IITBombay/swarachakra-android)** — Type Indian scripts on Android touchscreens using a phonetic consonant-and-matra wheel. · [IDC School of Design, IIT Bombay](directory/builders/README.md#idc-school-of-design-iit-bombay) · `open-source` · [Origin](https://www.idc.iitb.ac.in/) · [Details](directory/details/swarachakra.md)
@@ -123,6 +127,7 @@ _Indian language keyboards, transliteration, screen readers, and assistive softw
 _Messaging, voice and video calling, team chat, and email clients._ · [Category page](directory/categories/communication.md)
 
 - **[Arattai](https://www.arattai.in/)** — Send messages, share files and make voice or video calls. · [Zoho](directory/builders/README.md#zoho) · [Origin](https://upstox.com/news/business-news/latest-updates/zoho-founder-sridhar-vembu-sets-record-straight-on-arattai-data-hosting-and-development/article-182222/) · [Details](directory/details/arattai.md)
+- **[Exotel](https://exotel.com/about-us/)** — Routes business voice calls, IVR workflows, messaging, virtual contact centers, and AI voice/chat agents over cloud telephony APIs. · [Exotel Techcom Pvt. Ltd.](directory/builders/README.md#exotel-techcom-pvt-ltd) · [Origin](https://exotel.com/about-us/) · [Details](directory/details/exotel.md)
 - **[Flock](https://www.flock.com/)** — Enterprise team messenger and collaboration platform with channels, video conferencing, file sharing, and shared to-dos. · [Flock](directory/builders/README.md#flock) · [Origin](https://m.economictimes.com/small-biz/money/bhavin-turakhia-invests-25-mn-in-enterprise-messenger-flock-for-expansion/articleshow/57654006.cms) · [Details](directory/details/flock.md)
 - **[JioChat](https://www.jio.com/apps/jiochat/)** — Multilingual messaging and video calling application supporting 10 Indian languages. · [Jio Platforms](directory/builders/README.md#jio-platforms) · [Origin](https://en.wikipedia.org/wiki/Jio_Platforms) · [Details](directory/details/jiochat.md)
 - **[Sandes](https://www.sandes.gov.in/)** — Send encrypted instant messages, files, and voice or video calls on government-hosted infrastructure. · [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · `proprietary` · [Origin](https://www.sandes.gov.in/) · [Details](directory/details/sandes.md)
@@ -135,9 +140,11 @@ _Messaging, voice and video calling, team chat, and email clients._ · [Category
 _API clients, low-code builders, CLIs, testing frameworks, and SDKs._ · [Category page](directory/categories/developer-tools.md)
 
 - **[Appsmith](https://www.appsmith.com/)** — Build internal tools, admin panels, and workflows on top of databases and APIs using drag-and-drop widgets and JavaScript. · [Appsmith](directory/builders/README.md#appsmith) · `open-source` · [Origin](https://mith.tech/blog/open-source-retool-alternative) · [Details](directory/details/appsmith.md)
+- **[BrowserStack](https://www.browserstack.com/company)** — Cloud-based software testing platform giving developers access to real browsers and mobile devices for manual, automated, visual, and accessibility testing. · [BrowserStack](directory/builders/README.md#browserstack) · [Origin](https://en.wikipedia.org/wiki/BrowserStack) · [Details](directory/details/browserstack.md)
 - **[Bruno](https://www.usebruno.com/)** — Store and run API collections offline using plain-text .bru files versioned directly in Git. · [Anoop M D](directory/builders/README.md#anoop-m-d) · `open-source` · [Origin](https://www.usebruno.com/) · [Details](directory/details/bruno.md)
 - **[DronaHQ](https://www.dronahq.com/)** — Build enterprise internal tools, web and mobile apps, and governed AI agents with a low-code visual studio. · [DronaHQ](directory/builders/README.md#dronahq) · [Origin](https://www.dronahq.com/about/) · [Details](directory/details/dronahq.md)
 - **[Hoppscotch](https://hoppscotch.io/)** — Build, test, and debug HTTP, GraphQL, and WebSocket APIs in a lightweight open-source workspace. · [Hoppscotch](directory/builders/README.md#hoppscotch) · `open-source` · [Origin](https://hoppscotch.io/) · [Details](directory/details/hoppscotch.md)
+- **[Hyperswitch](https://hyperswitch.io/about)** — Open-source, modular payment orchestration platform written in Rust providing unified routing, vaulting, reconciliation, and processor integrations. · [Juspay](directory/builders/README.md#juspay) · `open-source` · [Origin](https://hyperswitch.io/about) · [Details](directory/details/hyperswitch.md)
 - **[Keploy](https://keploy.io/)** — Record real API calls, database queries, and streaming traffic via eBPF and replay them as automated integration tests and mocks. · [Keploy](directory/builders/README.md#keploy) · `open-source` · [Origin](https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/) · [Details](directory/details/keploy.md)
 - **[Plane](https://plane.so/)** — Track issues, manage sprints, and coordinate software projects with a self-hostable open-source project management suite. · [Plane](directory/builders/README.md#plane) · `open-source` · [Origin](https://tracxn.com/d/companies/plane/__OjXBhlsZqjglanUr7xsV_SOfaNnAto1vJIWKkZCDHus) · [Details](directory/details/plane.md)
 - **[Testsigma](https://testsigma.com/)** — Automate web, mobile, API, and desktop software testing with an open-source and AI-assisted quality engineering platform. · [Testsigma](directory/builders/README.md#testsigma) · `open-source` · [Origin](https://github.com/testsigmahq/testsigma) · [Details](directory/details/testsigma.md)
@@ -153,6 +160,7 @@ _Databases, observability platforms, object storage, and backend infrastructure.
 - **[Devtron](https://devtron.ai/)** — Deploy, monitor, and manage Kubernetes applications and GitOps CI/CD pipelines from a unified dashboard. · [Devtron](directory/builders/README.md#devtron) · `open-source` · [Origin](https://github.com/devtron-labs) · [Details](directory/details/devtron.md)
 - **[Hasura](https://hasura.io/)** — Generate instant, authorized GraphQL and federated data APIs over SQL, NoSQL, and warehouse databases. · [Hasura](directory/builders/README.md#hasura) · `open-source` · [Origin](https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1) · [Details](directory/details/hasura.md)
 - **[Last9](https://last9.io/)** — Correlate high-cardinality metrics, logs, traces, and profiles for cloud-native systems and AI workloads. · [Last9](directory/builders/README.md#last9) · [Origin](https://last9.io/blog/one-year-at-last9/) · [Details](directory/details/last9.md)
+- **[LitmusChaos](https://litmuschaos.io/)** — CNCF-hosted open-source chaos engineering platform for running controlled fault-injection experiments on Kubernetes and cloud-native infrastructure. · [ChaosNative](directory/builders/README.md#chaosnative) · `open-source` · [Origin](https://www.parthgoswami.com/contributorblog_9/) · [Details](directory/details/litmuschaos.md)
 - **[OLake](https://olake.io/)** — Replicate databases, Kafka streams, and object storage into Apache Iceberg tables and maintain lakehouse storage. · [Datazip](directory/builders/README.md#datazip) · `open-source` · [Origin](https://inc42.com/person/rohan-khameshra/) · [Details](directory/details/olake.md)
 - **[SigNoz](https://signoz.io/)** — Monitor logs, metrics, and distributed traces using an OpenTelemetry-native observability platform. · [SigNoz](directory/builders/README.md#signoz) · `open-source` · [Origin](https://signoz.io/) · [Details](directory/details/signoz.md)
 
@@ -165,6 +173,7 @@ _Linux distributions, mobile operating systems, and embedded system software._ �
 - **[BharOS](https://jandkops.in/)** — Operate an Android-based mobile operating system designed for privacy and security in government and enterprise deployments. · [JandK Operations Private Limited](directory/builders/README.md#jandk-operations-private-limited) · `proprietary` · [Origin](https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-incubated-firm-develops-indigenous-atmanirbhar) · [Details](directory/details/bharos.md)
 - **[BOSS GNU/Linux](https://bosslinux.in/)** — Run a Debian-derived Linux operating system localized for Indian languages and public-sector deployments. · [Centre for Development of Advanced Computing](directory/builders/README.md#centre-for-development-of-advanced-computing) · `open-source` · [Origin](https://bosslinux.in/) · [Details](directory/details/boss-linux.md)
 - **[Garuda Linux](https://garudalinux.org/)** — Run a rolling-release, Arch Linux-based desktop operating system featuring Btrfs snapshots and GUI system management tools. · [Garuda Linux Team](directory/builders/README.md#garuda-linux-team) · `open-source` · [Origin](https://en.wikipedia.org/wiki/Garuda_Linux) · [Details](directory/details/garuda-linux.md)
+- **[KITE GNU/Linux](https://kite.kerala.gov.in/KITE/index.php/welcome/downloads)** — Ubuntu-based educational GNU/Linux distribution customized by Kerala's KITE agency with over 125 free software learning, coding, AI, and Malayalam computing tools for public schools. · [Kerala Infrastructure and Technology for Education (KITE)](directory/builders/README.md#kerala-infrastructure-and-technology-for-education-kite) · `open-source` · [Origin](https://kite.kerala.gov.in/KITE/index.php/welcome/downloads) · [Details](directory/details/kite-gnu-linux.md)
 - **[Maya OS](https://www.dodmod.gov.in/static/uploads/2026/09/a7246d934eda1e2d031293822d4a323f.pdf)** — Operate a hardened Ubuntu-based Linux distribution with Chakravyuh endpoint protection for Indian Ministry of Defence systems. · [Defence Research and Development Organisation](directory/builders/README.md#defence-research-and-development-organisation), [Centre for Development of Advanced Computing](directory/builders/README.md#centre-for-development-of-advanced-computing), [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://www.dodmod.gov.in/static/uploads/2026/09/a7246d934eda1e2d031293822d4a323f.pdf) · [Details](directory/details/maya-os.md)
 - **[PrimeOS](https://www.primebook.in/primeos)** — Run Android and select Linux applications in a multi-window desktop environment with agentic AI on Primebook laptops. · [Floydwiz Technologies Pvt Ltd](directory/builders/README.md#floydwiz-technologies-pvt-ltd) · `proprietary` · [Origin](https://www.primebook.in/blog/chromeos-vs-primeos-whats-the-difference) · [Details](directory/details/primeos.md)
 
@@ -177,6 +186,7 @@ _Endpoint protection, authentication, privacy utilities, and defensive security 
 - **[Appknox](https://www.appknox.com/)** — Scan compiled Android and iOS mobile apps for security vulnerabilities using binary SAST, real-device DAST, API testing, and app store monitoring. · [Appknox](directory/builders/README.md#appknox) · [Origin](https://www.appknox.com/about-us) · [Details](directory/details/appknox.md)
 - **[Beagle Security](https://beaglesecurity.com/)** — Run automated, AI-assisted penetration tests on web applications, REST APIs, and GraphQL endpoints. · [Beagle Security](directory/builders/README.md#beagle-security) · [Origin](https://beaglesecurity.com/about) · [Details](directory/details/beagle-security.md)
 - **[CloudSEK](https://www.cloudsek.com/)** — Detect cyber threats, brand impersonation, leaked credentials, and exposed AI and cloud attack surfaces using predictive threat intelligence. · [CloudSEK](directory/builders/README.md#cloudsek) · [Origin](https://www.cloudsek.com/company/about-us) · [Details](directory/details/cloudsek.md)
+- **[Ente Auth](https://ente.io/auth/)** — Cross-platform open-source two-factor authentication (2FA) app with audited end-to-end encrypted cloud backups and offline mode. · [Ente](directory/builders/README.md#ente) · `open-source` · [Origin](https://founderspec.com/breakdowns/ente) · [Details](directory/details/ente-auth.md)
 - **[Kavach](https://kavach.mail.gov.in/)** — Authenticate logins to Indian government @gov.in and @nic.in email and IT systems using push notifications and time-based OTPs. · [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://play.google.com/store/apps/details?id=com.gov.in&hl=en_IN) · [Details](directory/details/kavach.md)
 - **[Quick Heal](https://www.quickheal.com/)** — Protect Windows, macOS, and Android devices against malware, ransomware, and phishing. · [Quick Heal Technologies](directory/builders/README.md#quick-heal-technologies) · `proprietary` · [Origin](https://www.quickheal.com/) · [Details](directory/details/quick-heal.md)
 - **[Seqrite](https://www.seqrite.com/)** — Manage enterprise endpoint protection, EDR, XDR, zero-trust network access, mobile device management, and data privacy. · [Quick Heal Technologies Limited](directory/builders/README.md#quick-heal-technologies-limited) · [Origin](https://www.seqrite.com/about/) · [Details](directory/details/seqrite.md)
@@ -234,6 +244,7 @@ _Digital public infrastructure clients, citizen portals, and e-governance apps._
 - **[Aadhaar](https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en_IN)** — Official UIDAI mobile app with face authentication, selective credential sharing, biometric locking, and Aadhaar updates. · [Unique Identification Authority of India (UIDAI)](directory/builders/README.md#unique-identification-authority-of-india-uidai) · [Origin](https://uidai.gov.in/ml/how-to-videos?page=7&limit=8) · [Details](directory/details/aadhaar-app.md)
 - **[DigiLocker](https://www.digilocker.gov.in/)** — Access, store, and verify official government-issued digital documents and certificates. · [National e-Governance Division](directory/builders/README.md#national-e-governance-division) · `proprietary` · [Origin](https://www.digilocker.gov.in/) · [Details](directory/details/digilocker.md)
 - **[eCourts Services](https://services.ecourts.gov.in/)** — Search case status, cause lists, and court orders across Indian district and taluka courts via web and mobile. · [e-Committee, Supreme Court of India](directory/builders/README.md#e-committee-supreme-court-of-india), [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://services.ecourts.gov.in/) · [Details](directory/details/ecourts-services.md)
+- **[MOSIP](https://www.mosip.io/mosip_project)** — Open-source modular platform for governments to build and operate foundational national digital identity systems with biometric enrollment, ID issuance, and authentication. · [MOSIP (IIIT-Bangalore)](directory/builders/README.md#mosip-iiit-bangalore) · `open-source` · [Origin](https://www.mosip.io/mosip_project) · [Details](directory/details/mosip.md)
 - **[MyGov](https://www.mygov.in/)** — Participatory governance platform enabling citizens to join discussions, tasks, polls, and consultations on Indian public policy. · [MyGov](directory/builders/README.md#mygov), [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://www.mygov.in/) · [Details](directory/details/mygov.md)
 - **[NextGen mParivahan](https://parivahan.gov.in/)** — Access virtual driving licences, vehicle registration certificates, e-challans, and RTO transport services across India. · [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://parivahan.gov.in/) · [Details](directory/details/mparivahan.md)
 - **[UMANG](https://web.umang.gov.in/)** — Unified portal and mobile app providing single-point access to central and state government services across India. · [National e-Governance Division](directory/builders/README.md#national-e-governance-division) · [Origin](https://web.umang.gov.in/) · [Details](directory/details/umang.md)
@@ -246,6 +257,7 @@ _Learning platforms, digital textbooks, and open educational infrastructure._ ·
 
 - **[DIKSHA](https://diksha.gov.in/)** — India's national digital education platform for school teachers and students, providing QR-coded textbooks, courses, and assessments. · [NCERT](directory/builders/README.md#ncert), [EkStep Foundation](directory/builders/README.md#ekstep-foundation) · [Origin](https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf) · [Details](directory/details/diksha.md)
 - **[e-Yantra IoT Platform](https://github.com/E-yantra/iot-platform)** — Open-source Java-based IoT device management and telemetry platform developed by e-Yantra for engineering institutes. · [e-Yantra, IIT Bombay](directory/builders/README.md#e-yantra-iit-bombay) · `open-source` · [Origin](https://github.com/E-yantra/iot-platform) · [Details](directory/details/e-yantra-iot-platform.md)
+- **[National Digital Library of India](https://www.ndl.gov.in/)** — Single-window virtual repository and search portal providing free access to school, higher education, research, cultural, and judicial learning resources in Indian languages. · [Indian Institute of Technology Kharagpur](directory/builders/README.md#indian-institute-of-technology-kharagpur) · [Origin](https://www.ndl.gov.in/) · [Details](directory/details/ndli.md)
 - **[OLabs](https://www.amrita.edu/project/online-labs/)** — Interactive school science, mathematics, and English virtual lab simulations aligned with NCERT/SCERT curricula for classes 9 to 12. · [Amrita CREATE & C-DAC Mumbai](directory/builders/README.md#amrita-create--c-dac-mumbai) · [Origin](https://www.amrita.edu/project/online-labs/) · [Details](directory/details/olabs.md)
 - **[Spoken Tutorial](https://spoken-tutorial.org/)** — IIT Bombay open-source online learning and testing platform offering FOSS audio-video tutorials across 22 Indian languages. · [Spoken Tutorial Project, IIT Bombay](directory/builders/README.md#spoken-tutorial-project-iit-bombay) · `open-source` · [Origin](https://github.com/Spoken-tutorial/spoken-website) · [Details](directory/details/spoken-tutorial.md)
 - **[Sunbird](https://www.sunbird.org/)** — Build and deploy population-scale digital learning, credentialing, and textbook platforms. · [EkStep Foundation](directory/builders/README.md#ekstep-foundation) · `open-source` · [Origin](https://www.sunbird.org/) · [Details](directory/details/sunbird.md)
@@ -260,6 +272,7 @@ _Telemedicine, hospital information systems, and clinical support software._ · 
 
 - **[Aarogya Setu 2.0](https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu&hl=en_IN)** — National personal health record and ABDM gateway app for ABHA creation, hospital QR OPD registration, and consent-based record sharing. · [National Health Authority (NHA)](directory/builders/README.md#national-health-authority-nha), [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278988&reg=3&lang=1) · [Details](directory/details/aarogya-setu.md)
 - **[Bahmni](https://www.bahmni.org/)** — Open-source hospital management system and electronic medical record (EMR) combining OpenMRS, OpenELIS, and ERP modules for low-resource clinics. · [Thoughtworks India](directory/builders/README.md#thoughtworks-india) · `open-source` · [Origin](https://www.bahmni.org/) · [Details](directory/details/bahmni.md)
+- **[CARE](https://ohc.network/)** — Open-source FHIR-aligned hospital management, electronic medical record, TeleICU, and palliative care platform used by state health systems. · [Open Healthcare Network Foundation](directory/builders/README.md#open-healthcare-network-foundation) · `open-source` · [Origin](https://ohc.network/) · [Details](directory/details/care.md)
 - **[eSanjeevani](https://esanjeevani.mohfw.gov.in/)** — Conduct remote doctor-to-patient and doctor-to-doctor telemedicine consultations across India. · [Centre for Development of Advanced Computing](directory/builders/README.md#centre-for-development-of-advanced-computing) · `proprietary` · [Origin](https://esanjeevani.mohfw.gov.in/) · [Details](directory/details/esanjeevani.md)
 - **[Practo](https://www.practo.com/company/leadership)** — Healthcare appointment booking, clinic management (Practo Ray), and teleconsultation platform. · [Practo Technologies](directory/builders/README.md#practo-technologies) · [Origin](https://www.practo.com/company/leadership) · [Details](directory/details/practo.md)
 - **[U-WIN](https://uwin.mohfw.gov.in/faq)** — National electronic immunization registry and vaccination scheduling portal for pregnant women and children under India's Universal Immunization Programme. · [Ministry of Health and Family Welfare (MoHFW)](directory/builders/README.md#ministry-of-health-and-family-welfare-mohfw) · [Origin](https://uwin.mohfw.gov.in/faq) · [Details](directory/details/u-win.md)
@@ -343,6 +356,7 @@ _Scientific computing, CAD, simulation, and academic research software._ · [Cat
 - **[FOSSEE Optimization Toolbox](https://github.com/FOSSEE/FOSSEE-Optimization-toolbox)** — Open-source optimization toolbox for Scilab interfacing CLP, CBC, IPOPT, and BONMIN solvers. · [FOSSEE, IIT Bombay](directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://github.com/FOSSEE/FOSSEE-Optimization-toolbox) · [Details](directory/details/fossee-optimization-toolbox.md)
 - **[MOSDAC](https://mosdac.gov.in/)** — Satellite meteorological and oceanographic data archival, weather forecasting, and nowcasting portal developed by SAC/ISRO. · [Space Applications Centre (ISRO)](directory/builders/README.md#space-applications-centre-isro) · [Origin](https://mosdac.gov.in/) · [Details](directory/details/mosdac.md)
 - **[Osdag](https://osdag.fossee.in/resources/developer-tools)** — Cross-platform desktop software for designing and detailing steel structures according to Indian Standard IS 800:2007. · [FOSSEE, IIT Bombay](directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://osdag.fossee.in/resources/developer-tools) · [Details](directory/details/osdag.md)
+- **[PySPH](https://pysph.readthedocs.io/en/main/overview.html)** — Python-based open-source framework for Smoothed Particle Hydrodynamics (SPH) simulations that generates Cython and OpenCL code for multi-core CPU, GPU, and MPI execution. · [PySPH Developers (IIT Bombay)](directory/builders/README.md#pysph-developers-iit-bombay) · `open-source` · [Origin](https://pysph.readthedocs.io/en/main/overview.html) · [Details](directory/details/pysph.md)
 - **[VEDAS](https://vedas.sac.gov.in/)** — Web-based Earth observation analytics portal and geospatial tool suite for agriculture, hydrology, air quality, and energy mapping. · [Space Applications Centre (ISRO)](directory/builders/README.md#space-applications-centre-isro) · [Origin](https://vedas.sac.gov.in/) · [Details](directory/details/vedas.md)
 - **[Xcos on Cloud](https://github.com/FOSSEE/xcos_on_cloud)** — Browser-based graphical block diagram simulator bringing Scilab's Xcos simulation environment to the web. · [FOSSEE, IIT Bombay](directory/builders/README.md#fossee-iit-bombay) · `open-source` · [Origin](https://github.com/FOSSEE/xcos_on_cloud) · [Details](directory/details/xcos-on-cloud.md)
 
@@ -356,6 +370,7 @@ _Document scanners, file converters, desktop helpers, and general system tools._
 - **[DigiBoxx](https://digiboxx.com/)** — Indian cloud file storage, sharing, and document management platform with Indian data residency and AES-256 encryption. · [Digiboxx Technologies](directory/builders/README.md#digiboxx-technologies) · `proprietary` · [Origin](https://www.thesaasnews.com/news/digiboxx-raises-an-undisclosed-amount-in-pre-series-a/) · [Details](directory/details/digiboxx.md)
 - **[Indic Keyboard](https://github.com/smc/Indic-Keyboard)** — Open-source Android keyboard supporting 23 languages and 60 layouts for typing Indian scripts and transliteration. · [Swathanthra Malayalam Computing](directory/builders/README.md#swathanthra-malayalam-computing) · `open-source` · [Origin](https://gitlab.com/fdroid/fdroiddata/tree/master/metadata/org.smc.inputmethod.indic.yml) · [Details](directory/details/indic-keyboard.md)
 - **[Kaagaz](https://kaagaz.app/)** — Scan documents, convert images to PDF, and organize files offline on mobile devices. · [Ordenado Labs](directory/builders/README.md#ordenado-labs) · `proprietary` · [Origin](https://kaagaz.app/) · [Details](directory/details/kaagaz.md)
+- **[listmonk](https://listmonk.app/)** — Self-hosted single-binary newsletter, mailing list, and transactional email manager backed by PostgreSQL. · [Kailash Nadh](directory/builders/README.md#kailash-nadh) · `open-source` · [Origin](https://github.com/knadh) · [Details](directory/details/listmonk.md)
 
 [↑ Back to contents](#contents)
 
@@ -363,13 +378,13 @@ _Document scanners, file converters, desktop helpers, and general system tools._
 
 ## Curated Collections
 
-- **[Open-Source Software](collections/open-source.md)** (38) — Software with a verified open-source code license.
-- **[Open-Weight AI Models](collections/open-weights.md)** (7) — AI models with publicly downloadable weights.
-- **[Indian-Language Tools](collections/indian-languages.md)** (41) — Software with documented support for one or more Indian languages.
-- **[Self-Hostable Software](collections/self-hostable.md)** (9) — Software documented as deployable on user-controlled infrastructure.
-- **[Public-Interest Technology](collections/public-interest.md)** (38) — Public services, education, health, agriculture, or public-institution software.
-- **[Independent Projects](collections/independent.md)** (2) — Software created by independent makers.
-- **[Historical Milestones](collections/historical-milestones.md)** (14) — Discontinued software or releases documented from 2015 or earlier.
+- **[Open-Source Software](collections/open-source.md)** (48) — Software with a verified open-source code license.
+- **[Open-Weight AI Models](collections/open-weights.md)** (8) — AI models with publicly downloadable weights.
+- **[Indian-Language Tools](collections/indian-languages.md)** (47) — Software with documented support for one or more Indian languages.
+- **[Self-Hostable Software](collections/self-hostable.md)** (12) — Software documented as deployable on user-controlled infrastructure.
+- **[Public-Interest Technology](collections/public-interest.md)** (42) — Public services, education, health, agriculture, or public-institution software.
+- **[Independent Projects](collections/independent.md)** (4) — Software created by independent makers.
+- **[Historical Milestones](collections/historical-milestones.md)** (20) — Discontinued software or releases documented from 2015 or earlier.
 
 ## Historical Archive
 

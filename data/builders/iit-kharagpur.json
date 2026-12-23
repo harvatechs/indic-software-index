@@ -1,0 +1,28 @@
+{
+  "id": "iit-kharagpur",
+  "name": "Indian Institute of Technology Kharagpur",
+  "kind": "public",
+  "aliases": [
+    "IIT Kharagpur",
+    "IIT KGP"
+  ],
+  "homepage": "https://www.ndl.gov.in/",
+  "summary": "Public technical university in West Bengal hosting, developing, and operating the National Digital Library of India.",
+  "location": "Kharagpur, West Bengal",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "ndli",
+      "url": "https://www.ndl.gov.in/",
+      "publisher": "NDLI / IIT Kharagpur",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official NDLI portal identifying IIT Kharagpur Central Library as host and developer."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "browserstack",
+  "name": "BrowserStack",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.browserstack.com/company",
+  "summary": "Cloud-based software testing platform giving developers access to real browsers and mobile devices for manual, automated, visual, and accessibility testing.",
+  "builder_ids": [
+    "browserstack"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "testing",
+    "test-automation",
+    "cross-browser",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Mumbai, Maharashtra",
+    "note": "Co-founded in Mumbai in 2011 by IIT Bombay alumni Ritesh Arora and Nakul Aggarwal to test websites across browsers and devices.",
+    "source_ids": [
+      "browserstack-wiki",
+      "ritesh-arora-wiki"
+    ]
+  },
+  "access": {
+    "code": "unknown",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "api",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2011,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "browserstack-company",
+      "url": "https://www.browserstack.com/company",
+      "publisher": "BrowserStack",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "history",
+        "ownership"
+      ],
+      "note": "Official company page documenting 2011 founding by Ritesh Arora and Nakul Aggarwal and the cloud testing suite."
+    },
+    {
+      "id": "browserstack-wiki",
+      "url": "https://en.wikipedia.org/wiki/BrowserStack",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "history",
+        "ownership"
+      ],
+      "note": "Independent encyclopedia entry confirming Mumbai headquarters and 2011 founding by IIT Bombay alumni."
+    },
+    {
+      "id": "ritesh-arora-wiki",
+      "url": "https://en.wikipedia.org/wiki/Ritesh_Arora",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "origin",
+        "history"
+      ],
+      "note": "Biography corroborating BrowserStack's 2011 Mumbai origin."
+    }
+  ]
+}

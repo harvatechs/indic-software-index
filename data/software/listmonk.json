@@ -1,0 +1,119 @@
+{
+  "id": "listmonk",
+  "name": "listmonk",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://listmonk.app/",
+  "summary": "Self-hosted single-binary newsletter, mailing list, and transactional email manager backed by PostgreSQL.",
+  "builder_ids": [
+    "kailash-nadh"
+  ],
+  "category": "utilities",
+  "tags": [
+    "foss",
+    "newsletter",
+    "email",
+    "self-hostable"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Created by Kailash Nadh (CTO of Zerodha, based in Bengaluru) in Go with a Vue frontend, developed in part to power Zerodha's bulk email operations.",
+    "source_ids": [
+      "kailash-nadh-github",
+      "kailash-nadh-wiki"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "AGPL-3.0-only",
+    "source_ids": [
+      "listmonk-github",
+      "listmonk-license"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "web",
+    "api",
+    "cli"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/knadh/listmonk",
+  "docs": "https://listmonk.app/docs/",
+  "release_year": 2018,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "listmonk-home",
+      "url": "https://listmonk.app/",
+      "publisher": "listmonk",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "history"
+      ],
+      "note": "Official homepage documenting single-binary PostgreSQL newsletter architecture, transactional email API, and release history since 2018."
+    },
+    {
+      "id": "listmonk-github",
+      "url": "https://github.com/knadh/listmonk",
+      "publisher": "GitHub (knadh)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official repository confirming Go/Vue stack, active maintenance, and AGPL v3 licensing."
+    },
+    {
+      "id": "listmonk-license",
+      "url": "https://github.com/knadh/listmonk/blob/master/LICENSE",
+      "publisher": "GitHub (knadh)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "license"
+      ],
+      "note": "Repository LICENSE file containing the GNU Affero General Public License Version 3."
+    },
+    {
+      "id": "kailash-nadh-github",
+      "url": "https://github.com/knadh",
+      "publisher": "GitHub (knadh)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "origin",
+        "ownership"
+      ],
+      "note": "Maintainer profile listing Kailash Nadh in Bengaluru as CTO at Zerodha with listmonk pinned."
+    },
+    {
+      "id": "kailash-nadh-wiki",
+      "url": "https://en.wikipedia.org/wiki/Kailash_Nadh",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history"
+      ],
+      "note": "Independent biography confirming Kailash Nadh created listmonk in Go for Zerodha in India."
+    }
+  ]
+}

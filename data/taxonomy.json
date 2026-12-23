@@ -346,6 +346,23 @@
     "organization": "Software tagged with organization",
     "spreadsheets": "Software tagged with spreadsheets",
     "data-analysis": "Software tagged with data analysis",
-    "file-management": "Software tagged with file management"
+    "file-management": "Software tagged with file management",
+    "newsletter": "Newsletter and mailing list management",
+    "chaos-engineering": "Chaos engineering and resilience testing",
+    "cncf": "Cloud Native Computing Foundation project",
+    "e2ee": "End-to-end encrypted software",
+    "cross-browser": "Cross-browser and device testing",
+    "rust": "Software tagged with rust",
+    "tts": "Text-to-speech synthesis",
+    "input-method": "Input method editor (IME)",
+    "cpaas": "Communications platform as a service",
+    "cloud-telephony": "Cloud telephony and voice routing",
+    "biometrics": "Biometric enrollment and verification",
+    "fhir": "FHIR healthcare interoperability standard",
+    "teleicu": "Remote intensive care unit support",
+    "fluid-dynamics": "Computational fluid dynamics simulation",
+    "hpc": "High-performance computing",
+    "malayalam": "Software tagged with malayalam",
+    "digital-library": "Digital library and open repository"
   }
 }

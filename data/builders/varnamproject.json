@@ -1,0 +1,27 @@
+{
+  "id": "varnamproject",
+  "name": "Varnamproject",
+  "kind": "community",
+  "aliases": [
+    "Varnam Contributors"
+  ],
+  "homepage": "https://varnamproject.com/",
+  "summary": "Community-maintained open-source project developing cross-platform offline transliteration libraries and input methods for Indian languages.",
+  "location": "Kochi, Kerala",
+  "repository": "https://github.com/varnamproject",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://varnamproject.com/",
+      "publisher": "Varnam Contributors",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "ownership"
+      ],
+      "note": "Official Varnamproject portal."
+    }
+  ]
+}

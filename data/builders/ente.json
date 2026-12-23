@@ -1,0 +1,27 @@
+{
+  "id": "ente",
+  "name": "Ente",
+  "kind": "company",
+  "aliases": [
+    "ente.io"
+  ],
+  "homepage": "https://ente.io/auth/",
+  "summary": "Bootstrapped privacy software company founded by Vishnu Mohandas in Kerala building open-source end-to-end encrypted apps including Ente Photos and Ente Auth.",
+  "location": "Kerala, India",
+  "repository": "https://github.com/ente/ente",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://ente.io/auth/",
+      "publisher": "Ente",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "ownership"
+      ],
+      "note": "Official Ente product website listing Photos, Auth, and open-source repositories."
+    }
+  ]
+}

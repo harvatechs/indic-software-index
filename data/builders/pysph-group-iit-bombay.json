@@ -1,0 +1,29 @@
+{
+  "id": "pysph-group-iit-bombay",
+  "name": "PySPH Developers (IIT Bombay)",
+  "kind": "lab",
+  "aliases": [
+    "pypr",
+    "Department of Aerospace Engineering, IIT Bombay"
+  ],
+  "homepage": "https://pysph.readthedocs.io/en/main/overview.html",
+  "summary": "Research group led by Prabhu Ramachandran in the Department of Aerospace Engineering at IIT Bombay developing particle-based simulation software.",
+  "location": "Mumbai, Maharashtra",
+  "repository": "https://github.com/pypr/pysph",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "docs",
+      "url": "https://pysph.readthedocs.io/en/main/overview.html",
+      "publisher": "Read the Docs / PySPH developers",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official PySPH documentation confirming primary development at the Department of Aerospace Engineering, IIT Bombay."
+    }
+  ]
+}

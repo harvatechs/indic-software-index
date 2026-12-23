@@ -1,0 +1,118 @@
+{
+  "id": "govarnam",
+  "name": "GoVarnam",
+  "aliases": [
+    "Varnam"
+  ],
+  "kind": "library",
+  "homepage": "https://varnamproject.com/",
+  "summary": "Transliterates phonetic Latin input offline into Indian language scripts with adaptive word learning across desktop input methods and APIs.",
+  "builder_ids": [
+    "varnamproject"
+  ],
+  "category": "language-accessibility",
+  "tags": [
+    "foss",
+    "transliteration",
+    "input-method",
+    "indic-scripts",
+    "privacy"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Kochi, Kerala",
+    "note": "Originally started as libvarnam in C by Kerala developer Navaneeth K.N. in 2010 and rewritten in Go as GoVarnam by Kerala contributors in Kochi.",
+    "source_ids": [
+      "fossradar",
+      "subins-blog"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "LGPL-3.0",
+    "source_ids": [
+      "varnam-home",
+      "fossradar"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "web",
+    "cross-platform",
+    "cli"
+  ],
+  "languages": [
+    "bn",
+    "gu",
+    "hi",
+    "kn",
+    "ml",
+    "mr",
+    "or",
+    "pa",
+    "sa",
+    "ta",
+    "te"
+  ],
+  "upstream": {
+    "name": "libvarnam",
+    "url": "https://varnamproject.com/",
+    "note": "Go port of the original C-based libvarnam phonetic transliteration library.",
+    "source_ids": [
+      "subins-blog"
+    ]
+  },
+  "repository": "https://github.com/varnamproject/govarnam",
+  "release_year": 2010,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "varnam-home",
+      "url": "https://varnamproject.com/",
+      "publisher": "Varnam Contributors",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "license",
+        "status"
+      ],
+      "note": "Official portal describing offline phonetic transliteration, on-device word learning, and free software status."
+    },
+    {
+      "id": "fossradar",
+      "url": "https://www.fossradar.dev/projects/govarnam",
+      "publisher": "FOSSRadar.dev",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "license",
+        "status"
+      ],
+      "note": "Lists GoVarnam as an open-source Go project from Kochi, Kerala under LGPL-3.0."
+    },
+    {
+      "id": "subins-blog",
+      "url": "https://subinsb.com/varnam-easily-type-malayalam-indian-languages/",
+      "publisher": "Subin Siby",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history",
+        "upstream"
+      ],
+      "note": "Technical post documenting Navaneeth K.N.'s 2010 creation of Varnam and libvarnam architecture."
+    }
+  ]
+}

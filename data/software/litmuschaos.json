@@ -1,0 +1,110 @@
+{
+  "id": "litmuschaos",
+  "name": "LitmusChaos",
+  "aliases": [
+    "Litmus",
+    "Litmus Chaos"
+  ],
+  "kind": "platform",
+  "homepage": "https://litmuschaos.io/",
+  "summary": "CNCF-hosted open-source chaos engineering platform for running controlled fault-injection experiments on Kubernetes and cloud-native infrastructure.",
+  "builder_ids": [
+    "chaosnative"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "foss",
+    "chaos-engineering",
+    "kubernetes",
+    "cncf",
+    "sre"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "location": "Bengaluru, Karnataka",
+    "note": "Created by MayaData's cloud-native engineering team in Bengaluru, spun out into ChaosNative, and later acquired by Harness while operating as a CNCF Incubating project.",
+    "source_ids": [
+      "litmus-interview"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "Apache-2.0",
+    "source_ids": [
+      "litmus-github",
+      "litmus-license"
+    ]
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "web",
+    "api",
+    "cli"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/litmuschaos/litmus",
+  "release_year": 2019,
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "litmus-home",
+      "url": "https://litmuschaos.io/",
+      "publisher": "LitmusChaos",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official homepage confirming CNCF Incubating status, ChaosHub, probes, and litmus-lite CLI."
+    },
+    {
+      "id": "litmus-github",
+      "url": "https://github.com/litmuschaos/litmus",
+      "publisher": "GitHub (litmuschaos)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official repository confirming Go-based Kubernetes chaos platform and Apache 2.0 license."
+    },
+    {
+      "id": "litmus-license",
+      "url": "https://github.com/litmuschaos/litmus/blob/master/LICENSE",
+      "publisher": "GitHub (litmuschaos)",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "license",
+        "history"
+      ],
+      "note": "Repository LICENSE file confirming Apache License Version 2.0 and 2019 copyright."
+    },
+    {
+      "id": "litmus-interview",
+      "url": "https://www.parthgoswami.com/contributorblog_9/",
+      "publisher": "Parth Goswami",
+      "type": "secondary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history",
+        "ownership"
+      ],
+      "note": "Interview with LitmusChaos community leader Prithvi Raj detailing MayaData Bengaluru origins, ChaosNative spinout, and Harness acquisition."
+    }
+  ]
+}

@@ -73,6 +73,15 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Koo](../details/koo.md)
 
+### BrowserStack
+
+- **ID**: `browserstack`
+- **Homepage**: [https://www.browserstack.com/company](https://www.browserstack.com/company)
+- **Summary**: Mumbai-headquartered software testing company founded in 2011 by Ritesh Arora and Nakul Aggarwal providing cloud browser and real-device testing infrastructure.
+- **Location**: Mumbai, Maharashtra
+- **Last reviewed**: `2026-12-23`
+- **Software**: [BrowserStack](../details/browserstack.md)
+
 ### C.E. Info Systems Ltd. (MapmyIndia / Mappls)
 
 - **ID**: `mapmyindia`
@@ -90,6 +99,16 @@
 - **Aliases**: Chalo, Chalo Mobility
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Chalo](../details/chalo.md)
+
+### ChaosNative
+
+- **ID**: `chaosnative`
+- **Homepage**: [https://litmuschaos.io/](https://litmuschaos.io/)
+- **Summary**: Bengaluru-based cloud-native chaos engineering company spun out of MayaData to build and support LitmusChaos prior to its acquisition by Harness.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: MayaData
+- **Last reviewed**: `2026-12-23`
+- **Software**: [LitmusChaos](../details/litmuschaos.md)
 
 ### CloudSEK
 
@@ -169,6 +188,26 @@
 - **Summary**: Bengaluru-based e-commerce software company building online storefront and merchant tools.
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Dukaan](../details/dukaan.md)
+
+### Ente
+
+- **ID**: `ente`
+- **Homepage**: [https://ente.io/auth/](https://ente.io/auth/)
+- **Summary**: Bootstrapped privacy software company founded by Vishnu Mohandas in Kerala building open-source end-to-end encrypted apps including Ente Photos and Ente Auth.
+- **Location**: Kerala, India
+- **Aliases**: ente.io
+- **Last reviewed**: `2026-12-23`
+- **Software**: [Ente Auth](../details/ente-auth.md)
+
+### Exotel Techcom Pvt. Ltd.
+
+- **ID**: `exotel`
+- **Homepage**: [https://exotel.com/about-us/](https://exotel.com/about-us/)
+- **Summary**: Bengaluru-based cloud communications and CPaaS company providing voice APIs, IVR, omnichannel contact centers, and conversational AI tools.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Exotel
+- **Last reviewed**: `2026-12-23`
+- **Software**: [Exotel](../details/exotel.md)
 
 ### Flock
 
@@ -294,7 +333,7 @@
 - **Summary**: Bengaluru-headquartered payments infrastructure and orchestration software company.
 - **Aliases**: Juspay Technologies Private Limited
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Juspay](../details/juspay.md)
+- **Software**: [Hyperswitch](../details/hyperswitch.md), [Juspay](../details/juspay.md)
 
 ### Keka HR
 
@@ -484,7 +523,7 @@
 - **Summary**: AI company developing language and speech models with Indian-language support.
 - **Location**: Bengaluru, Karnataka
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Sarvam 105B](../details/sarvam-105b.md), [Sarvam 30B](../details/sarvam-30b.md)
+- **Software**: [Sarvam 105B](../details/sarvam-105b.md), [Sarvam 30B](../details/sarvam-30b.md), [Sarvam-1](../details/sarvam-1.md)
 
 ### Shiprocket
 
@@ -595,6 +634,26 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Bruno](../details/bruno.md)
 
+### Baraha
+
+- **ID**: `baraha`
+- **Homepage**: [https://www.baraha.com/](https://www.baraha.com/)
+- **Summary**: Independent software developer based in Bengaluru building regional Indian language typing, IME, and document-editing applications for Windows since 1998.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Sheshadrivasu Chandrasekharan
+- **Last reviewed**: `2026-12-23`
+- **Software**: [Baraha](../details/baraha.md)
+
+### Kailash Nadh
+
+- **ID**: `kailash-nadh`
+- **Homepage**: [https://nadh.in](https://nadh.in)
+- **Summary**: Indian software developer, CTO of Zerodha, and FOSS United co-founder creating open-source tools including listmonk.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: knadh
+- **Last reviewed**: `2026-12-23`
+- **Software**: [listmonk](../details/listmonk.md)
+
 ### Vinod Rajan
 
 - **ID**: `vinod-rajan`
@@ -613,7 +672,7 @@
 - **Summary**: Open-source research lab at IIT Madras building datasets, models, and tools for Indian languages.
 - **Location**: Chennai, Tamil Nadu
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Airavata](../details/airavata.md), [Chitralekha](../details/chitralekha.md), [IndicConformer](../details/indicconformer.md), [IndicTrans2](../details/indictrans2.md), [IndicXlit](../details/indicxlit.md), [Shoonya](../details/shoonya.md)
+- **Software**: [Airavata](../details/airavata.md), [Chitralekha](../details/chitralekha.md), [Indic Parler-TTS](../details/indic-parler-tts.md), [IndicConformer](../details/indicconformer.md), [IndicTrans2](../details/indictrans2.md), [IndicXlit](../details/indicxlit.md), [Shoonya](../details/shoonya.md)
 
 ### Amrita CREATE & C-DAC Mumbai
 
@@ -681,6 +740,26 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Damini](../details/damini.md)
 
+### MOSIP (IIIT-Bangalore)
+
+- **ID**: `mosip-project`
+- **Homepage**: [https://www.mosip.io/mosip_project](https://www.mosip.io/mosip_project)
+- **Summary**: Not-for-profit digital identity platform project incubated at the International Institute of Information Technology Bangalore.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Modular Open Source Identity Platform Project
+- **Last reviewed**: `2026-12-23`
+- **Software**: [MOSIP](../details/mosip.md)
+
+### PySPH Developers (IIT Bombay)
+
+- **ID**: `pysph-group-iit-bombay`
+- **Homepage**: [https://pysph.readthedocs.io/en/main/overview.html](https://pysph.readthedocs.io/en/main/overview.html)
+- **Summary**: Research group led by Prabhu Ramachandran in the Department of Aerospace Engineering at IIT Bombay developing particle-based simulation software.
+- **Location**: Mumbai, Maharashtra
+- **Aliases**: pypr, Department of Aerospace Engineering, IIT Bombay
+- **Last reviewed**: `2026-12-23`
+- **Software**: [PySPH](../details/pysph.md)
+
 ### Spoken Tutorial Project, IIT Bombay
 
 - **ID**: `spoken-tutorial-iit-bombay`
@@ -729,6 +808,16 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Namma Yatri](../details/namma-yatri.md)
 
+### Open Healthcare Network Foundation
+
+- **ID**: `open-healthcare-network`
+- **Homepage**: [https://ohc.network/](https://ohc.network/)
+- **Summary**: Kochi-registered nonprofit foundation stewarding CARE and open-source healthcare Digital Public Goods.
+- **Location**: Kochi, Kerala
+- **Aliases**: OHC, OHC Foundation, CoronaSafe Network
+- **Last reviewed**: `2026-12-23`
+- **Software**: [CARE](../details/care.md)
+
 ### Swathanthra Malayalam Computing
 
 - **ID**: `smc`
@@ -737,6 +826,16 @@
 - **Aliases**: SMC, Indic Project
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Indic Keyboard](../details/indic-keyboard.md)
+
+### Varnamproject
+
+- **ID**: `varnamproject`
+- **Homepage**: [https://varnamproject.com/](https://varnamproject.com/)
+- **Summary**: Community-maintained open-source project developing cross-platform offline transliteration libraries and input methods for Indian languages.
+- **Location**: Kochi, Kerala
+- **Aliases**: Varnam Contributors
+- **Last reviewed**: `2026-12-23`
+- **Software**: [GoVarnam](../details/govarnam.md)
 
 ## Public Institutions
 
@@ -822,6 +921,26 @@
 - **Aliases**: ICAR
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Kisan Sarathi](../details/kisan-sarathi.md)
+
+### Indian Institute of Technology Kharagpur
+
+- **ID**: `iit-kharagpur`
+- **Homepage**: [https://www.ndl.gov.in/](https://www.ndl.gov.in/)
+- **Summary**: Public technical university in West Bengal hosting, developing, and operating the National Digital Library of India.
+- **Location**: Kharagpur, West Bengal
+- **Aliases**: IIT Kharagpur, IIT KGP
+- **Last reviewed**: `2026-12-23`
+- **Software**: [National Digital Library of India](../details/ndli.md)
+
+### Kerala Infrastructure and Technology for Education (KITE)
+
+- **ID**: `kite-kerala`
+- **Homepage**: [https://kite.kerala.gov.in/KITE/index.php/welcome/downloads](https://kite.kerala.gov.in/KITE/index.php/welcome/downloads)
+- **Summary**: Government of Kerala special-purpose company under the Department of General Education managing ICT-enabled school education and KITE GNU/Linux.
+- **Location**: Thiruvananthapuram, Kerala
+- **Aliases**: KITE, IT@School Project
+- **Last reviewed**: `2026-12-23`
+- **Software**: [KITE GNU/Linux](../details/kite-gnu-linux.md)
 
 ### Ministry of Education, Government of India
 

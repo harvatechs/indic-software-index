@@ -1,0 +1,27 @@
+{
+  "id": "exotel",
+  "name": "Exotel Techcom Pvt. Ltd.",
+  "kind": "company",
+  "aliases": [
+    "Exotel"
+  ],
+  "homepage": "https://exotel.com/about-us/",
+  "summary": "Bengaluru-based cloud communications and CPaaS company providing voice APIs, IVR, omnichannel contact centers, and conversational AI tools.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-23",
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://exotel.com/about-us/",
+      "publisher": "Exotel Techcom Pvt. Ltd.",
+      "type": "primary",
+      "checked_on": "2026-12-23",
+      "claims": [
+        "identity",
+        "origin",
+        "ownership"
+      ],
+      "note": "Official Exotel company overview page confirming Domlur, Bengaluru headquarters."
+    }
+  ]
+}
