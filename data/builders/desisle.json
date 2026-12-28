@@ -1,0 +1,25 @@
+{
+  "id": "desisle",
+  "name": "Desisle",
+  "kind": "company",
+  "aliases": [
+    "Desisle LLP"
+  ],
+  "homepage": "https://techproductindia.com/",
+  "summary": "Indian product studio behind TechProductIndia, a discovery and launch platform for Indian software and SaaS.",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "tpi-about",
+      "url": "https://techproductindia.com/about",
+      "publisher": "TechProductIndia",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official about page identifying Desisle LLP as the Indian builder of TechProductIndia."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "elyments",
+  "name": "Elyments",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.elyments.com/",
+  "summary": "Privacy-focused messaging, voice and video calling, and social feed super-app with Indian data hosting and regional language support.",
+  "builder_ids": [
+    "sumeru-software-solutions"
+  ],
+  "category": "communication",
+  "tags": [
+    "social-media",
+    "messaging",
+    "privacy",
+    "video-calls",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in Bengaluru by Sumeru Software Solutions and launched in July 2020.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "elyments-home",
+      "sumeru-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "elyments-home",
+      "url": "https://www.elyments.com/",
+      "publisher": "Elyments",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Elyments homepage describing encrypted messaging, calling, and social feeds hosted in India."
+    },
+    {
+      "id": "sumeru-home",
+      "url": "https://sumeru.com/",
+      "publisher": "Sumeru Software Solutions",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Official site of Bengaluru-based developer Sumeru Software Solutions."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ A nation reveals something of itself in the technology it creates. You can hear 
 
 We welcome independent makers, labs, public institutions and companies. Every listing links to primary or independent evidence of where the work happened. This is a growing, mixed-access directory — see [Eligibility & Methodology](docs/methodology.md) for inclusion rules.
 
-**Index status:** 143 active software · 7 historical · 115 builders · Latest review: `2026-12-23`
+**Index status:** 166 active software · 7 historical · 133 builders · Latest review: `2026-12-28`
 
 ---
 
@@ -25,21 +25,21 @@ We welcome independent makers, labs, public institutions and companies. Every li
 - [Software by Category](#software-by-category)
   - [AI Models](#ai-models) (9)
   - [Language & Accessibility](#language--accessibility) (8)
-  - [Communication](#communication) (6)
-  - [Developer Tools](#developer-tools) (10)
-  - [Cloud & Data](#cloud--data) (7)
+  - [Communication](#communication) (9)
+  - [Developer Tools](#developer-tools) (13)
+  - [Cloud & Data](#cloud--data) (9)
   - [Operating Systems](#operating-systems) (6)
-  - [Security](#security) (7)
+  - [Security](#security) (10)
   - [Productivity](#productivity) (6)
-  - [Enterprise](#enterprise) (9)
-  - [Finance](#finance) (8)
+  - [Enterprise](#enterprise) (16)
+  - [Finance](#finance) (11)
   - [Public Services](#public-services) (7)
   - [Education](#education) (8)
   - [Health](#health) (6)
   - [Agriculture](#agriculture) (6)
   - [Maps & Mobility](#maps--mobility) (6)
   - [Commerce](#commerce) (6)
-  - [Media & Creative](#media--creative) (6)
+  - [Media & Creative](#media--creative) (8)
   - [Games](#games) (8)
   - [Science & Engineering](#science--engineering) (9)
   - [Utilities](#utilities) (5)
@@ -127,9 +127,12 @@ _Indian language keyboards, transliteration, screen readers, and assistive softw
 _Messaging, voice and video calling, team chat, and email clients._ · [Category page](directory/categories/communication.md)
 
 - **[Arattai](https://www.arattai.in/)** — Send messages, share files and make voice or video calls. · [Zoho](directory/builders/README.md#zoho) · [Origin](https://upstox.com/news/business-news/latest-updates/zoho-founder-sridhar-vembu-sets-record-straight-on-arattai-data-hosting-and-development/article-182222/) · [Details](directory/details/arattai.md)
+- **[Elyments](https://www.elyments.com/)** — Privacy-focused messaging, voice and video calling, and social feed super-app with Indian data hosting and regional language support. · [Sumeru Software Solutions](directory/builders/README.md#sumeru-software-solutions) · `proprietary` · [Origin](https://www.elyments.com/) · [Details](directory/details/elyments.md)
 - **[Exotel](https://exotel.com/about-us/)** — Routes business voice calls, IVR workflows, messaging, virtual contact centers, and AI voice/chat agents over cloud telephony APIs. · [Exotel Techcom Pvt. Ltd.](directory/builders/README.md#exotel-techcom-pvt-ltd) · [Origin](https://exotel.com/about-us/) · [Details](directory/details/exotel.md)
 - **[Flock](https://www.flock.com/)** — Enterprise team messenger and collaboration platform with channels, video conferencing, file sharing, and shared to-dos. · [Flock](directory/builders/README.md#flock) · [Origin](https://m.economictimes.com/small-biz/money/bhavin-turakhia-invests-25-mn-in-enterprise-messenger-flock-for-expansion/articleshow/57654006.cms) · [Details](directory/details/flock.md)
 - **[JioChat](https://www.jio.com/apps/jiochat/)** — Multilingual messaging and video calling application supporting 10 Indian languages. · [Jio Platforms](directory/builders/README.md#jio-platforms) · [Origin](https://en.wikipedia.org/wiki/Jio_Platforms) · [Details](directory/details/jiochat.md)
+- **[Oh Mynaa](https://ohmynaa.com/)** — Microblogging and community platform organized by place and topic, with posts, Spaces, Communities, Jobs, Reads, Haat, Marketplace, Launches, and Games in 13 languages. · [Oh Mynaa](directory/builders/README.md#oh-mynaa) · `proprietary` · [Origin](https://ohmynaa.com/about) · [Details](directory/details/oh-mynaa.md)
+- **[Pepul](https://www.pepul.com/)** — Interest-based social networking and community platform featuring feeds, stories, short videos, dual-camera Pepul Now, and creator monetization. · [Pepul](directory/builders/README.md#pepul) · `proprietary` · [Origin](https://www.pepul.com/) · [Details](directory/details/pepul.md)
 - **[Sandes](https://www.sandes.gov.in/)** — Send encrypted instant messages, files, and voice or video calls on government-hosted infrastructure. · [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · `proprietary` · [Origin](https://www.sandes.gov.in/) · [Details](directory/details/sandes.md)
 - **[Zoho Cliq](https://www.zoho.com/cliq/)** — Team chat, channels, voice/video calling, and workflow automation platform for businesses. · [Zoho](directory/builders/README.md#zoho) · [Origin](https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30) · [Details](directory/details/zoho-cliq.md)
 
@@ -146,9 +149,12 @@ _API clients, low-code builders, CLIs, testing frameworks, and SDKs._ · [Catego
 - **[Hoppscotch](https://hoppscotch.io/)** — Build, test, and debug HTTP, GraphQL, and WebSocket APIs in a lightweight open-source workspace. · [Hoppscotch](directory/builders/README.md#hoppscotch) · `open-source` · [Origin](https://hoppscotch.io/) · [Details](directory/details/hoppscotch.md)
 - **[Hyperswitch](https://hyperswitch.io/about)** — Open-source, modular payment orchestration platform written in Rust providing unified routing, vaulting, reconciliation, and processor integrations. · [Juspay](directory/builders/README.md#juspay) · `open-source` · [Origin](https://hyperswitch.io/about) · [Details](directory/details/hyperswitch.md)
 - **[Keploy](https://keploy.io/)** — Record real API calls, database queries, and streaming traffic via eBPF and replay them as automated integration tests and mocks. · [Keploy](directory/builders/README.md#keploy) · `open-source` · [Origin](https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/) · [Details](directory/details/keploy.md)
+- **[Peerlist](https://peerlist.io/)** — Professional network, proof-of-work portfolio, and product launchpad built for software developers, designers, and independent builders. · [Peerlist](directory/builders/README.md#peerlist) · `proprietary` · [Origin](https://www.cbinsights.com/company/peerlist) · [Details](directory/details/peerlist.md)
 - **[Plane](https://plane.so/)** — Track issues, manage sprints, and coordinate software projects with a self-hostable open-source project management suite. · [Plane](directory/builders/README.md#plane) · `open-source` · [Origin](https://tracxn.com/d/companies/plane/__OjXBhlsZqjglanUr7xsV_SOfaNnAto1vJIWKkZCDHus) · [Details](directory/details/plane.md)
+- **[TechProductIndia](https://techproductindia.com/)** — Product discovery directory and launchpad built for showcasing Indian-made SaaS, mobile apps, and AI tools. · [Desisle](directory/builders/README.md#desisle) · `proprietary` · [Origin](https://techproductindia.com/about) · [Details](directory/details/techproductindia.md)
 - **[Testsigma](https://testsigma.com/)** — Automate web, mobile, API, and desktop software testing with an open-source and AI-assisted quality engineering platform. · [Testsigma](directory/builders/README.md#testsigma) · `open-source` · [Origin](https://github.com/testsigmahq/testsigma) · [Details](directory/details/testsigma.md)
 - **[ToolJet](https://tooljet.com/)** — Build and deploy internal business applications, dashboards, and AI agent workflows using visual builders and code. · [ToolJet](directory/builders/README.md#tooljet) · `open-source` · [Origin](https://medium.com/january-capital/our-investment-in-tooljet-cf16614ae441) · [Details](directory/details/tooljet.md)
+- **[VWO](https://wingify.com/)** — Digital experimentation, A/B testing, feature flagging, and behavioral analytics platform built by Wingify. · [Wingify](directory/builders/README.md#wingify) · `proprietary` · [Origin](https://wingify.com/company/about-us/) · [Details](directory/details/vwo.md)
 
 [↑ Back to contents](#contents)
 
@@ -159,9 +165,11 @@ _Databases, observability platforms, object storage, and backend infrastructure.
 - **[Acceldata](https://www.acceldata.io/)** — Monitor data quality, pipelines, and compute costs across hybrid cloud data and AI platforms. · [Acceldata](directory/builders/README.md#acceldata) · [Origin](https://www.acceldata.io/newsroom/acceldata-open-sources-data-platform-and-data-observability-libraries) · [Details](directory/details/acceldata.md)
 - **[Devtron](https://devtron.ai/)** — Deploy, monitor, and manage Kubernetes applications and GitOps CI/CD pipelines from a unified dashboard. · [Devtron](directory/builders/README.md#devtron) · `open-source` · [Origin](https://github.com/devtron-labs) · [Details](directory/details/devtron.md)
 - **[Hasura](https://hasura.io/)** — Generate instant, authorized GraphQL and federated data APIs over SQL, NoSQL, and warehouse databases. · [Hasura](directory/builders/README.md#hasura) · `open-source` · [Origin](https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1) · [Details](directory/details/hasura.md)
+- **[Krutrim Cloud](https://www.olakrutrim.com/)** — AI cloud platform offering Indian-hosted GPU and CPU compute, storage, networking, and APIs for Indian-language and frontier AI models. · [Krutrim AI Labs](directory/builders/README.md#krutrim-ai-labs) · `proprietary` · [Origin](https://www.olakrutrim.com/) · [Details](directory/details/krutrim-cloud.md)
 - **[Last9](https://last9.io/)** — Correlate high-cardinality metrics, logs, traces, and profiles for cloud-native systems and AI workloads. · [Last9](directory/builders/README.md#last9) · [Origin](https://last9.io/blog/one-year-at-last9/) · [Details](directory/details/last9.md)
 - **[LitmusChaos](https://litmuschaos.io/)** — CNCF-hosted open-source chaos engineering platform for running controlled fault-injection experiments on Kubernetes and cloud-native infrastructure. · [ChaosNative](directory/builders/README.md#chaosnative) · `open-source` · [Origin](https://www.parthgoswami.com/contributorblog_9/) · [Details](directory/details/litmuschaos.md)
 - **[OLake](https://olake.io/)** — Replicate databases, Kafka streams, and object storage into Apache Iceberg tables and maintain lakehouse storage. · [Datazip](directory/builders/README.md#datazip) · `open-source` · [Origin](https://inc42.com/person/rohan-khameshra/) · [Details](directory/details/olake.md)
+- **[SCIKIQ](https://scikiq.com/)** — No-code, AI-native enterprise data lakehouse, data hub, and governance platform for unifying siloed enterprise data. · [SCIKIQ](directory/builders/README.md#scikiq) · `proprietary` · [Origin](https://scikiq.com/) · [Details](directory/details/scikiq.md)
 - **[SigNoz](https://signoz.io/)** — Monitor logs, metrics, and distributed traces using an OpenTelemetry-native observability platform. · [SigNoz](directory/builders/README.md#signoz) · `open-source` · [Origin](https://signoz.io/) · [Details](directory/details/signoz.md)
 
 [↑ Back to contents](#contents)
@@ -188,8 +196,11 @@ _Endpoint protection, authentication, privacy utilities, and defensive security 
 - **[CloudSEK](https://www.cloudsek.com/)** — Detect cyber threats, brand impersonation, leaked credentials, and exposed AI and cloud attack surfaces using predictive threat intelligence. · [CloudSEK](directory/builders/README.md#cloudsek) · [Origin](https://www.cloudsek.com/company/about-us) · [Details](directory/details/cloudsek.md)
 - **[Ente Auth](https://ente.io/auth/)** — Cross-platform open-source two-factor authentication (2FA) app with audited end-to-end encrypted cloud backups and offline mode. · [Ente](directory/builders/README.md#ente) · `open-source` · [Origin](https://founderspec.com/breakdowns/ente) · [Details](directory/details/ente-auth.md)
 - **[Kavach](https://kavach.mail.gov.in/)** — Authenticate logins to Indian government @gov.in and @nic.in email and IT systems using push notifications and time-based OTPs. · [National Informatics Centre](directory/builders/README.md#national-informatics-centre) · [Origin](https://play.google.com/store/apps/details?id=com.gov.in&hl=en_IN) · [Details](directory/details/kavach.md)
+- **[Keyshade](https://keyshade.io/)** — Open-source secret and configuration management platform with public-key encryption, real-time syncing, RBAC, and versioning. · [Keyshade](directory/builders/README.md#keyshade) · `open-source` · [Origin](https://github.com/keyshade-xyz/keyshade) · [Details](directory/details/keyshade.md)
 - **[Quick Heal](https://www.quickheal.com/)** — Protect Windows, macOS, and Android devices against malware, ransomware, and phishing. · [Quick Heal Technologies](directory/builders/README.md#quick-heal-technologies) · `proprietary` · [Origin](https://www.quickheal.com/) · [Details](directory/details/quick-heal.md)
+- **[Scrut Automation](https://www.scrut.io/)** — AI-powered GRC and compliance automation platform for SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS, and India's DPDP Act. · [Scrut Automation](directory/builders/README.md#scrut-automation) · `proprietary` · [Origin](https://www.scrut.io/company/about-us) · [Details](directory/details/scrut-automation.md)
 - **[Seqrite](https://www.seqrite.com/)** — Manage enterprise endpoint protection, EDR, XDR, zero-trust network access, mobile device management, and data privacy. · [Quick Heal Technologies Limited](directory/builders/README.md#quick-heal-technologies-limited) · [Origin](https://www.seqrite.com/about/) · [Details](directory/details/seqrite.md)
+- **[Sprinto](https://sprinto.com/)** — Security and compliance automation platform supporting continuous monitoring and audit readiness for SOC 2, ISO 27001, GDPR, and HIPAA. · [Sprinto](directory/builders/README.md#sprinto) · `proprietary` · [Origin](https://www.elevationcapital.com/portfolio/sprinto) · [Details](directory/details/sprinto.md)
 
 [↑ Back to contents](#contents)
 
@@ -214,11 +225,18 @@ _ERP systems, accounting suites, CRM, and business operations platforms._ · [Ca
 - **[ERPNext](https://erpnext.com/)** — Manage accounting, inventory, manufacturing, HR, and CRM in an open-source ERP suite. · [Frappe Technologies](directory/builders/README.md#frappe-technologies) · `open-source` · [Origin](https://erpnext.com/) · [Details](directory/details/erpnext.md)
 - **[Frappe Framework](https://github.com/frappe/frappe)** — Full-stack low-code web application framework in Python and JavaScript powering ERPNext and business apps. · [Frappe Technologies](directory/builders/README.md#frappe-technologies) · `open-source` · [Origin](https://launchbase.in/articles/how-to-build-a-business-on-open-source-software-in-india) · [Details](directory/details/frappe-framework.md)
 - **[Freshdesk](https://www.freshworks.com/freshdesk/)** — Cloud customer support and helpdesk ticketing software with omnichannel workflows and AI automation. · [Freshworks](directory/builders/README.md#freshworks) · `proprietary` · [Origin](https://www.freshworks.com/theworks/company-news/the-freshdesk-story/) · [Details](directory/details/freshdesk.md)
+- **[Freshsales](https://www.freshworks.com/crm/sales/)** — Cloud sales CRM for lead management, deal pipelines, workflow automation, and omnichannel customer outreach. · [Freshworks](directory/builders/README.md#freshworks) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Freshworks) · [Details](directory/details/freshsales.md)
+- **[greytHR](https://www.greythr.com/)** — Cloud HRMS and payroll software automating PF, ESI, PT, TDS, Form 16, leave, attendance, and employee self-service for Indian businesses. · [Greytip Software](directory/builders/README.md#greytip-software) · `proprietary` · [Origin](https://www.greythr.com/) · [Details](directory/details/greythr.md)
 - **[Keka HR](https://www.keka.com/)** — Cloud HR and payroll platform covering attendance, leave, onboarding, performance management, and Indian statutory compliance. · [Keka HR](directory/builders/README.md#keka-hr) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Keka_HR) · [Details](directory/details/keka-hr.md)
+- **[Kissflow](https://kissflow.com/)** — Low-code and no-code workflow automation and enterprise application platform for internal operations, approvals, and process governance. · [Kissflow](directory/builders/README.md#kissflow) · `proprietary` · [Origin](https://kissflow.com/) · [Details](directory/details/kissflow.md)
+- **[myBillBook](https://mybillbook.in/)** — GST billing, invoicing, inventory tracking, e-way bill, and business accounting software built for Indian SMBs. · [FloBiz](directory/builders/README.md#flobiz) · `proprietary` · [Origin](https://www.elevationcapital.com/portfolio/flobiz) · [Details](directory/details/mybillbook.md)
 - **[TallyPrime](https://tallysolutions.com/)** — Business management and accounting software for GST billing, inventory, banking, and statutory compliance. · [Tally Solutions](directory/builders/README.md#tally-solutions) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Tally_Solutions) · [Details](directory/details/tallyprime.md)
 - **[Vyapar](https://vyaparapp.in/)** — GST billing, invoicing, inventory, and accounting application for Indian small and medium businesses. · [Simply Vyapar Apps](directory/builders/README.md#simply-vyapar-apps) · `proprietary` · [Origin](https://vyaparapp.in/contact-us) · [Details](directory/details/vyapar.md)
 - **[Zoho Books](https://www.zoho.com/in/books/)** — Cloud accounting software for invoicing, expense tracking, banking, inventory, and GST compliance. · [Zoho](directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](directory/details/zoho-books.md)
+- **[Zoho Campaigns](https://www.zoho.com/campaigns/)** — Email and omnichannel marketing automation platform for newsletters, drip workflows, SMS, and WhatsApp campaigns. · [Zoho](directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](directory/details/zoho-campaigns.md)
 - **[Zoho CRM](https://www.zoho.com/en-in/crm/)** — Cloud customer relationship management platform for sales pipeline, lead management, and workflow automation. · [Zoho](directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](directory/details/zoho-crm.md)
+- **[Zoho Desk](https://www.zoho.com/en-in/desk/)** — Cloud customer service and helpdesk ticketing software with omnichannel support, self-service portals, and AI automation. · [Zoho](directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](directory/details/zoho-desk.md)
+- **[Zoho People](https://www.zoho.com/people/)** — Cloud HRMS covering employee records, attendance, leave management, onboarding, performance appraisals, and timesheets. · [Zoho](directory/builders/README.md#zoho) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Zoho_Corporation) · [Details](directory/details/zoho-people.md)
 
 [↑ Back to contents](#contents)
 
@@ -227,6 +245,9 @@ _ERP systems, accounting suites, CRM, and business operations platforms._ · [Ca
 _Payment apps, brokerage platforms, banking tools, and financial infrastructure._ · [Category page](directory/categories/finance.md)
 
 - **[BHIM](https://www.bhimupi.org.in/)** — Send and receive instant bank-to-bank payments using India's Unified Payments Interface (UPI). · [National Payments Corporation of India](directory/builders/README.md#national-payments-corporation-of-india) · `proprietary` · [Origin](https://www.bhimupi.org.in/) · [Details](directory/details/bhim.md)
+- **[Cashfree Payments](https://www.cashfree.com/)** — Payment gateway, automated payouts, subscription billing, and API banking infrastructure for Indian and global businesses. · [Cashfree Payments](directory/builders/README.md#cashfree-payments) · `proprietary` · [Origin](https://www.ycombinator.com/companies/cashfree-payments) · [Details](directory/details/cashfree-payments.md)
+- **[Chargebee](https://www.chargebee.com/)** — Subscription billing, recurring invoicing, usage-based metering, dunning, and revenue recognition platform for SaaS businesses. · [Chargebee](directory/builders/README.md#chargebee) · `proprietary` · [Origin](https://www.insightpartners.com/portfolio/chargebee/) · [Details](directory/details/chargebee.md)
+- **[Clear](https://www.clear.in/)** — Enterprise tax and financial compliance platform covering GST returns, IRN e-invoicing, e-way bills, TDS, and income tax filing. · [Clear](directory/builders/README.md#clear) · `proprietary` · [Origin](https://www.ycombinator.com/companies/cleartax) · [Details](directory/details/clear.md)
 - **[CRED](https://cred.club/)** — Members-only financial app for credit card bill payments, UPI, credit score tracking, and wealth management. · [Dreamplug Technologies](directory/builders/README.md#dreamplug-technologies) · [Origin](https://en.wikipedia.org/wiki/Cred_(company)) · [Details](directory/details/cred.md)
 - **[Groww](https://groww.in/)** — Online investment and trading platform for stocks, direct mutual funds, ETFs, IPOs, and derivatives. · [Groww](directory/builders/README.md#groww) · [Origin](https://groww.in/blog/about-groww-founders-journey-investors-and-more) · [Details](directory/details/groww.md)
 - **[Juspay](https://juspay.io/in)** — Payments orchestration, 1-click UPI checkout SDK, and reconciliation platform for enterprises and banks. · [Juspay](directory/builders/README.md#juspay) · [Origin](https://juspay.io/in) · [Details](directory/details/juspay.md)
@@ -324,8 +345,10 @@ _Audio, publishing, typography, video, and content creation platforms._ · [Cate
 
 - **[Anek](https://fonts.google.com/specimen/Anek+Devanagari)** — Open-source variable multi-script type family supporting nine Indian scripts and Latin across weight and width axes. · [Ek Type](directory/builders/README.md#ek-type) · `open-source` · [Origin](https://fonts.google.com/specimen/Anek+Devanagari) · [Details](directory/details/anek.md)
 - **[Kuku FM](https://kukufm.com/)** — Listen to audiobooks, book summaries, and audio series in Indian regional languages. · [Kuku FM](directory/builders/README.md#kuku-fm) · `proprietary` · [Origin](https://kukufm.com/) · [Details](directory/details/kuku-fm.md)
+- **[Memoria](https://www.memorias.in/)** — Private social memory app using invite-only Circles and events for photos, voice notes, and AI search across English, Hindi, Marathi, and Hinglish. · [Quantaracore Technologies](directory/builders/README.md#quantaracore-technologies) · `proprietary` · [Origin](https://www.memorias.in/about) · [Details](directory/details/memoria.md)
 - **[Mukta](https://github.com/EkType/Mukta)** — Open-source, Unicode-compliant mono-linear font family supporting Devanagari, Gujarati, Gurmukhi, Tamil, and Latin scripts. · [Ek Type](directory/builders/README.md#ek-type) · `open-source` · [Origin](https://github.com/EkType/Mukta) · [Details](directory/details/mukta.md)
 - **[Pocket FM](https://pocketfm.com/about-us)** — Audio series and fiction platform offering serialized audio dramas and audiobooks across multiple languages. · [Pocket FM](directory/builders/README.md#pocket-fm) · [Origin](https://pocketfm.com/contact-us) · [Details](directory/details/pocket-fm.md)
+- **[Pratilipi](https://www.pratilipi.com/)** — Digital storytelling and self-publishing platform for stories, poems, novels, comics, and audio series across 12 Indian languages. · [Pratilipi](directory/builders/README.md#pratilipi) · `proprietary` · [Origin](https://en.wikipedia.org/wiki/Pratilipi) · [Details](directory/details/pratilipi.md)
 - **[ShareChat](https://sharechat.com/)** — Multilingual social media and content-sharing platform supporting 15 Indian languages. · [Mohalla Tech](directory/builders/README.md#mohalla-tech) · [Origin](https://sharechat.com/about) · [Details](directory/details/sharechat.md)
 - **[WAVES](https://prasarbharati.gov.in/en/waves/)** — Public-service OTT platform by Prasar Bharati offering live TV, Akashvani radio, video-on-demand, e-books, e-magazines, and creator content. · [Prasar Bharati](directory/builders/README.md#prasar-bharati) · [Origin](https://prasarbharati.gov.in/en/waves/) · [Details](directory/details/prasar-bharati-waves.md)
 
@@ -378,13 +401,13 @@ _Document scanners, file converters, desktop helpers, and general system tools._
 
 ## Curated Collections
 
-- **[Open-Source Software](collections/open-source.md)** (48) — Software with a verified open-source code license.
+- **[Open-Source Software](collections/open-source.md)** (49) — Software with a verified open-source code license.
 - **[Open-Weight AI Models](collections/open-weights.md)** (8) — AI models with publicly downloadable weights.
-- **[Indian-Language Tools](collections/indian-languages.md)** (47) — Software with documented support for one or more Indian languages.
-- **[Self-Hostable Software](collections/self-hostable.md)** (12) — Software documented as deployable on user-controlled infrastructure.
+- **[Indian-Language Tools](collections/indian-languages.md)** (52) — Software with documented support for one or more Indian languages.
+- **[Self-Hostable Software](collections/self-hostable.md)** (13) — Software documented as deployable on user-controlled infrastructure.
 - **[Public-Interest Technology](collections/public-interest.md)** (42) — Public services, education, health, agriculture, or public-institution software.
-- **[Independent Projects](collections/independent.md)** (4) — Software created by independent makers.
-- **[Historical Milestones](collections/historical-milestones.md)** (20) — Discontinued software or releases documented from 2015 or earlier.
+- **[Independent Projects](collections/independent.md)** (5) — Software created by independent makers.
+- **[Historical Milestones](collections/historical-milestones.md)** (25) — Discontinued software or releases documented from 2015 or earlier.
 
 ## Historical Archive
 

@@ -1,0 +1,68 @@
+{
+  "id": "zoho-desk",
+  "name": "Zoho Desk",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/en-in/desk/",
+  "summary": "Cloud customer service and helpdesk ticketing software with omnichannel support, self-service portals, and AI automation.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "helpdesk",
+    "customer-support",
+    "ticketing",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "wiki-zoho"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "zoho-desk-home",
+      "url": "https://www.zoho.com/en-in/desk/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Zoho Desk product page covering omnichannel ticketing and customer support workflows."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+    }
+  ]
+}

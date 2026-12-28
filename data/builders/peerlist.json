@@ -1,0 +1,35 @@
+{
+  "id": "peerlist",
+  "name": "Peerlist",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://peerlist.io/",
+  "summary": "Pune-headquartered company building a proof-of-work professional network and product launchpad for developers and designers.",
+  "location": "Pune, Maharashtra",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "peerlist-home",
+      "url": "https://peerlist.io/",
+      "publisher": "Peerlist",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Peerlist homepage."
+    },
+    {
+      "id": "cbinsights-peerlist",
+      "url": "https://www.cbinsights.com/company/peerlist",
+      "publisher": "CB Insights",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Company profile confirming Peerlist's headquarters in Pune, India."
+    }
+  ]
+}

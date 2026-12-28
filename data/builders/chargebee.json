@@ -1,0 +1,37 @@
+{
+  "id": "chargebee",
+  "name": "Chargebee",
+  "kind": "company",
+  "aliases": [
+    "Chargebee Inc."
+  ],
+  "homepage": "https://www.chargebee.com/",
+  "summary": "Subscription billing and revenue management SaaS company founded in Chennai in 2011.",
+  "location": "Chennai, Tamil Nadu",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "chargebee-home",
+      "url": "https://www.chargebee.com/",
+      "publisher": "Chargebee",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Chargebee website."
+    },
+    {
+      "id": "insight-chargebee",
+      "url": "https://www.insightpartners.com/portfolio/chargebee/",
+      "publisher": "Insight Partners",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Investor profile confirming Chargebee's founding and platform focus."
+    }
+  ]
+}

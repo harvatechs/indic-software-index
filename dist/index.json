@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "latest_reviewed_on": "2026-12-23",
+  "latest_reviewed_on": "2026-12-28",
   "counts": {
-    "active_software": 143,
+    "active_software": 166,
     "historical_software": 7,
-    "total_public_software": 150,
-    "builders": 115
+    "total_public_software": 173,
+    "builders": 133
   },
   "taxonomy": {
     "schema_version": "1.0.0",
@@ -754,6 +754,43 @@
       ]
     },
     {
+      "id": "cashfree-payments",
+      "name": "Cashfree Payments",
+      "kind": "company",
+      "aliases": [
+        "Cashfree"
+      ],
+      "homepage": "https://www.cashfree.com/",
+      "summary": "Bengaluru-headquartered payment gateway, payouts, and API banking company founded in 2015.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "cashfree-home",
+          "url": "https://www.cashfree.com/",
+          "publisher": "Cashfree Payments",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Cashfree Payments homepage."
+        },
+        {
+          "id": "yc-cashfree",
+          "url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "publisher": "Y Combinator",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Y Combinator company profile confirming Cashfree Payments is headquartered in Bengaluru, India."
+        }
+      ]
+    },
+    {
       "id": "cdac",
       "name": "Centre for Development of Advanced Computing",
       "kind": "public",
@@ -865,6 +902,84 @@
             "ownership"
           ],
           "note": "Interview with LitmusChaos community leader Prithvi Raj documenting MayaData origin, ChaosNative spinout in Bengaluru, and transition to Harness sponsorship."
+        }
+      ]
+    },
+    {
+      "id": "chargebee",
+      "name": "Chargebee",
+      "kind": "company",
+      "aliases": [
+        "Chargebee Inc."
+      ],
+      "homepage": "https://www.chargebee.com/",
+      "summary": "Subscription billing and revenue management SaaS company founded in Chennai in 2011.",
+      "location": "Chennai, Tamil Nadu",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "chargebee-home",
+          "url": "https://www.chargebee.com/",
+          "publisher": "Chargebee",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Chargebee website."
+        },
+        {
+          "id": "insight-chargebee",
+          "url": "https://www.insightpartners.com/portfolio/chargebee/",
+          "publisher": "Insight Partners",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Investor profile confirming Chargebee's founding and platform focus."
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Clear",
+      "kind": "company",
+      "aliases": [
+        "ClearTax",
+        "Defmacro Software Private Limited"
+      ],
+      "homepage": "https://www.clear.in/",
+      "summary": "Bengaluru-based fintech software company founded in 2011 building GST compliance, e-invoicing, and tax filing platforms.",
+      "location": "Bengaluru, Karnataka",
+      "previous_names": [
+        "ClearTax"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "clear-home",
+          "url": "https://www.clear.in/",
+          "publisher": "Clear",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Clear platform homepage."
+        },
+        {
+          "id": "yc-cleartax",
+          "url": "https://www.ycombinator.com/companies/cleartax",
+          "publisher": "Y Combinator",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Y Combinator company profile confirming Clear (ClearTax) is headquartered in Bengaluru, India."
         }
       ]
     },
@@ -1009,6 +1124,31 @@
             "identity"
           ],
           "note": "Credits DAD/IT, Ministry of Agriculture, New Delhi as designer and developer."
+        }
+      ]
+    },
+    {
+      "id": "desisle",
+      "name": "Desisle",
+      "kind": "company",
+      "aliases": [
+        "Desisle LLP"
+      ],
+      "homepage": "https://techproductindia.com/",
+      "summary": "Indian product studio behind TechProductIndia, a discovery and launch platform for Indian software and SaaS.",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "tpi-about",
+          "url": "https://techproductindia.com/about",
+          "publisher": "TechProductIndia",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official about page identifying Desisle LLP as the Indian builder of TechProductIndia."
         }
       ]
     },
@@ -1345,6 +1485,43 @@
       ]
     },
     {
+      "id": "flobiz",
+      "name": "FloBiz",
+      "kind": "company",
+      "aliases": [
+        "Valorem Stack Private Limited"
+      ],
+      "homepage": "https://mybillbook.in/",
+      "summary": "Bengaluru-headquartered software company founded in 2019 building myBillBook for Indian SMB GST billing and accounting.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "mybillbook-home",
+          "url": "https://mybillbook.in/",
+          "publisher": "FloBiz",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official myBillBook product website."
+        },
+        {
+          "id": "elevation-flobiz",
+          "url": "https://www.elevationcapital.com/portfolio/flobiz",
+          "publisher": "Elevation Capital",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Investor portfolio page documenting FloBiz and its myBillBook platform for Indian SMBs."
+        }
+      ]
+    },
+    {
       "id": "flock",
       "name": "Flock",
       "kind": "company",
@@ -1542,6 +1719,30 @@
             "identity"
           ],
           "note": "Verified GitHub organization for garudalinux.org."
+        }
+      ]
+    },
+    {
+      "id": "greytip-software",
+      "name": "Greytip Software",
+      "kind": "company",
+      "aliases": [],
+      "homepage": "https://www.greythr.com/",
+      "summary": "Bengaluru-headquartered HR software company founded in 1994 developing the greytHR HRMS and payroll platform.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "greythr-home",
+          "url": "https://www.greythr.com/",
+          "publisher": "Greytip Software",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official greytHR product site by Greytip Software."
         }
       ]
     },
@@ -1997,6 +2198,43 @@
       ]
     },
     {
+      "id": "keyshade",
+      "name": "Keyshade",
+      "kind": "community",
+      "aliases": [
+        "keyshade-xyz"
+      ],
+      "homepage": "https://keyshade.io/",
+      "summary": "Open-source project and team led by Rajdip Bhatta building real-time secret and configuration management software.",
+      "repository": "https://github.com/keyshade-xyz/keyshade",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "keyshade-home",
+          "url": "https://keyshade.io/",
+          "publisher": "Keyshade",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Keyshade website."
+        },
+        {
+          "id": "keyshade-github",
+          "url": "https://github.com/keyshade-xyz/keyshade",
+          "publisher": "GitHub",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Keyshade GitHub repository."
+        }
+      ]
+    },
+    {
       "id": "khatabook",
       "name": "Khatabook",
       "kind": "company",
@@ -2019,6 +2257,35 @@
             "origin"
           ],
           "note": "Official Khatabook website listing Bengaluru headquarters."
+        }
+      ]
+    },
+    {
+      "id": "kissflow",
+      "name": "Kissflow",
+      "kind": "company",
+      "aliases": [
+        "OrangeScape Technologies"
+      ],
+      "homepage": "https://kissflow.com/",
+      "summary": "Chennai-headquartered SaaS company founded in 2003 by Suresh Sambandam building low-code workflow and enterprise operations software.",
+      "location": "Chennai, Tamil Nadu",
+      "previous_names": [
+        "OrangeScape Technologies"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "kissflow-home",
+          "url": "https://kissflow.com/",
+          "publisher": "Kissflow",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Kissflow website."
         }
       ]
     },
@@ -2493,6 +2760,36 @@
       ]
     },
     {
+      "id": "oh-mynaa",
+      "name": "Oh Mynaa",
+      "kind": "independent",
+      "aliases": [
+        "OhMynaa",
+        "IndianFriends"
+      ],
+      "homepage": "https://ohmynaa.com/",
+      "summary": "Independent team behind Oh Mynaa (formerly IndianFriends), a multilingual microblogging and community platform for Indians globally.",
+      "previous_names": [
+        "IndianFriends"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "ohmynaa-about",
+          "url": "https://ohmynaa.com/about",
+          "publisher": "Oh Mynaa",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin",
+            "history"
+          ],
+          "note": "Official About Oh Mynaa page detailing the platform, 13 languages, and contact hello@indianfriends.site."
+        }
+      ]
+    },
+    {
       "id": "one97-communications",
       "name": "One97 Communications",
       "kind": "company",
@@ -2592,6 +2889,65 @@
             "identity"
           ],
           "note": "Official Kaagaz website identifying Ordenado Labs Pvt. Ltd."
+        }
+      ]
+    },
+    {
+      "id": "peerlist",
+      "name": "Peerlist",
+      "kind": "company",
+      "aliases": [],
+      "homepage": "https://peerlist.io/",
+      "summary": "Pune-headquartered company building a proof-of-work professional network and product launchpad for developers and designers.",
+      "location": "Pune, Maharashtra",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "peerlist-home",
+          "url": "https://peerlist.io/",
+          "publisher": "Peerlist",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Peerlist homepage."
+        },
+        {
+          "id": "cbinsights-peerlist",
+          "url": "https://www.cbinsights.com/company/peerlist",
+          "publisher": "CB Insights",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Company profile confirming Peerlist's headquarters in Pune, India."
+        }
+      ]
+    },
+    {
+      "id": "pepul",
+      "name": "Pepul",
+      "kind": "company",
+      "aliases": [],
+      "homepage": "https://www.pepul.com/",
+      "summary": "Chennai-based social media and community networking startup founded in 2020 by Suresh Kumar Gunasekaran.",
+      "location": "Chennai, Tamil Nadu",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "pepul-home",
+          "url": "https://www.pepul.com/",
+          "publisher": "Pepul",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Pepul website."
         }
       ]
     },
@@ -2717,6 +3073,43 @@
       ]
     },
     {
+      "id": "pratilipi",
+      "name": "Pratilipi",
+      "kind": "company",
+      "aliases": [
+        "Nasadiya Technologies"
+      ],
+      "homepage": "https://www.pratilipi.com/",
+      "summary": "Bengaluru-headquartered digital storytelling and self-publishing company supporting 12 Indian languages.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "pratilipi-home",
+          "url": "https://www.pratilipi.com/",
+          "publisher": "Pratilipi",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Pratilipi platform homepage."
+        },
+        {
+          "id": "wiki-pratilipi",
+          "url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Documents Pratilipi as a Bengaluru-headquartered self-publishing platform across 12 languages."
+        }
+      ]
+    },
+    {
       "id": "pysph-group-iit-bombay",
       "name": "PySPH Developers (IIT Bombay)",
       "kind": "lab",
@@ -2742,6 +3135,32 @@
             "ownership"
           ],
           "note": "Official PySPH documentation confirming primary development at the Department of Aerospace Engineering, IIT Bombay."
+        }
+      ]
+    },
+    {
+      "id": "quantaracore-technologies",
+      "name": "Quantaracore Technologies",
+      "kind": "company",
+      "aliases": [
+        "Quantaracore Technologies LLP"
+      ],
+      "homepage": "https://www.memorias.in/",
+      "summary": "Indian technology product company headquartered in Maharashtra building the Memoria social memory app.",
+      "location": "Maharashtra",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "memoria-about",
+          "url": "https://www.memorias.in/about",
+          "publisher": "Quantaracore Technologies",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Memoria about page identifying Quantaracore Technologies LLP as the India-based developer."
         }
       ]
     },
@@ -2839,6 +3258,56 @@
             "identity"
           ],
           "note": "The release announcement identifies Sarvam AI as the team behind Sarvam 30B and 105B."
+        }
+      ]
+    },
+    {
+      "id": "scikiq",
+      "name": "SCIKIQ",
+      "kind": "company",
+      "aliases": [],
+      "homepage": "https://scikiq.com/",
+      "summary": "Gurugram-based enterprise AI and data platform company building a no-code data lakehouse and governance hub.",
+      "location": "Gurugram, Haryana",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "scikiq-home",
+          "url": "https://scikiq.com/",
+          "publisher": "SCIKIQ",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official SCIKIQ website."
+        }
+      ]
+    },
+    {
+      "id": "scrut-automation",
+      "name": "Scrut Automation",
+      "kind": "company",
+      "aliases": [
+        "Scrut"
+      ],
+      "homepage": "https://www.scrut.io/",
+      "summary": "Compliance automation and GRC software company founded in 2021 with core operations and engineering in Bengaluru.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "scrut-about",
+          "url": "https://www.scrut.io/company/about-us",
+          "publisher": "Scrut Automation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Scrut Automation company about page."
         }
       ]
     },
@@ -2985,6 +3454,67 @@
             "identity"
           ],
           "note": "Official Django platform repository for spoken-tutorial.org."
+        }
+      ]
+    },
+    {
+      "id": "sprinto",
+      "name": "Sprinto",
+      "kind": "company",
+      "aliases": [],
+      "homepage": "https://sprinto.com/",
+      "summary": "Bengaluru-based security and compliance automation company founded in 2020.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "sprinto-home",
+          "url": "https://sprinto.com/",
+          "publisher": "Sprinto",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity"
+          ],
+          "note": "Official Sprinto homepage."
+        },
+        {
+          "id": "elevation-sprinto",
+          "url": "https://www.elevationcapital.com/portfolio/sprinto",
+          "publisher": "Elevation Capital",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Investor portfolio page documenting Sprinto's compliance automation platform."
+        }
+      ]
+    },
+    {
+      "id": "sumeru-software-solutions",
+      "name": "Sumeru Software Solutions",
+      "kind": "company",
+      "aliases": [
+        "Sumeru"
+      ],
+      "homepage": "https://sumeru.com/",
+      "summary": "Bengaluru-headquartered IT and software engineering company founded in 2000 that developed the Elyments app.",
+      "location": "Bengaluru, Karnataka",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "sumeru-home",
+          "url": "https://sumeru.com/",
+          "publisher": "Sumeru Software Solutions",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Sumeru website."
         }
       ]
     },
@@ -3204,6 +3734,32 @@
             "identity"
           ],
           "note": "Official GitHub repository maintained by virtualvinodh."
+        }
+      ]
+    },
+    {
+      "id": "wingify",
+      "name": "Wingify",
+      "kind": "company",
+      "aliases": [
+        "Wingify Software"
+      ],
+      "homepage": "https://wingify.com/",
+      "summary": "Software company founded in 2009 and headquartered in New Delhi, building the VWO digital experimentation platform.",
+      "location": "New Delhi, Delhi",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "wingify-about",
+          "url": "https://wingify.com/company/about-us/",
+          "publisher": "Wingify",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "origin"
+          ],
+          "note": "Official Wingify company page detailing its founding and New Delhi headquarters."
         }
       ]
     },
@@ -5162,6 +5718,81 @@
       ]
     },
     {
+      "id": "cashfree-payments",
+      "name": "Cashfree Payments",
+      "aliases": [
+        "Cashfree"
+      ],
+      "kind": "platform",
+      "homepage": "https://www.cashfree.com/",
+      "summary": "Payment gateway, automated payouts, subscription billing, and API banking infrastructure for Indian and global businesses.",
+      "builder_ids": [
+        "cashfree-payments"
+      ],
+      "category": "finance",
+      "tags": [
+        "payment-gateway",
+        "payouts",
+        "payments",
+        "finance",
+        "upi"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in 2015 in Bengaluru by Akash Sinha and Reeju Datta.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "yc-cashfree"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2015,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "cashfree-home",
+          "url": "https://www.cashfree.com/",
+          "publisher": "Cashfree Payments",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Cashfree Payments website covering payment gateway, payouts, and subscriptions."
+        },
+        {
+          "id": "yc-cashfree",
+          "url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "publisher": "Y Combinator",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "function",
+            "identity"
+          ],
+          "note": "Y Combinator profile confirming Bengaluru origin and digital payments focus."
+        }
+      ]
+    },
+    {
       "id": "chalo",
       "name": "Chalo",
       "aliases": [
@@ -5225,6 +5856,76 @@
             "identity"
           ],
           "note": "WEF profile confirming Navi Mumbai, India origin and deployments across 52+ Indian cities."
+        }
+      ]
+    },
+    {
+      "id": "chargebee",
+      "name": "Chargebee",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://www.chargebee.com/",
+      "summary": "Subscription billing, recurring invoicing, usage-based metering, dunning, and revenue recognition platform for SaaS businesses.",
+      "builder_ids": [
+        "chargebee"
+      ],
+      "category": "finance",
+      "tags": [
+        "billing",
+        "invoicing",
+        "payments",
+        "finance",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in Chennai in 2011 by Krish Subramanian, Rajaraman Santhanam, KP Saravanan, and Thiyagarajan T.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "insight-chargebee"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2011,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "chargebee-home",
+          "url": "https://www.chargebee.com/",
+          "publisher": "Chargebee",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Chargebee website detailing subscription billing, usage metering, and monetization."
+        },
+        {
+          "id": "insight-chargebee",
+          "url": "https://www.insightpartners.com/portfolio/chargebee/",
+          "publisher": "Insight Partners",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Investor portfolio page documenting Chargebee."
         }
       ]
     },
@@ -5296,6 +5997,84 @@
             "origin"
           ],
           "note": "Covers Chitralekha as an Indian Indic-language video annotation and dubbing tool."
+        }
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Clear",
+      "aliases": [
+        "ClearTax",
+        "ClearGST"
+      ],
+      "kind": "web-service",
+      "homepage": "https://www.clear.in/",
+      "summary": "Enterprise tax and financial compliance platform covering GST returns, IRN e-invoicing, e-way bills, TDS, and income tax filing.",
+      "builder_ids": [
+        "clear"
+      ],
+      "category": "finance",
+      "tags": [
+        "gst",
+        "invoicing",
+        "accounting",
+        "finance",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in 2011 by Archit Gupta with core engineering and headquarters in Bengaluru.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "yc-cleartax"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "previous_names": [
+        "ClearTax"
+      ],
+      "release_year": 2011,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "clear-home",
+          "url": "https://www.clear.in/",
+          "publisher": "Clear",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Clear platform covering GST, e-invoicing, e-way bills, and enterprise compliance."
+        },
+        {
+          "id": "yc-cleartax",
+          "url": "https://www.ycombinator.com/companies/cleartax",
+          "publisher": "Y Combinator",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity",
+            "function",
+            "history"
+          ],
+          "note": "Confirms Clear (formerly ClearTax) operates from Bengaluru, India."
         }
       ]
     },
@@ -6335,6 +7114,78 @@
       ]
     },
     {
+      "id": "elyments",
+      "name": "Elyments",
+      "aliases": [],
+      "kind": "app",
+      "homepage": "https://www.elyments.com/",
+      "summary": "Privacy-focused messaging, voice and video calling, and social feed super-app with Indian data hosting and regional language support.",
+      "builder_ids": [
+        "sumeru-software-solutions"
+      ],
+      "category": "communication",
+      "tags": [
+        "social-media",
+        "messaging",
+        "privacy",
+        "video-calls",
+        "indic-languages"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed in Bengaluru by Sumeru Software Solutions and launched in July 2020.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "elyments-home",
+          "sumeru-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2020,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "elyments-home",
+          "url": "https://www.elyments.com/",
+          "publisher": "Elyments",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official Elyments homepage describing encrypted messaging, calling, and social feeds hosted in India."
+        },
+        {
+          "id": "sumeru-home",
+          "url": "https://sumeru.com/",
+          "publisher": "Sumeru Software Solutions",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Official site of Bengaluru-based developer Sumeru Software Solutions."
+        }
+      ]
+    },
+    {
       "id": "ente-auth",
       "name": "Ente Auth",
       "aliases": [
@@ -7059,6 +7910,77 @@
       ]
     },
     {
+      "id": "freshsales",
+      "name": "Freshsales",
+      "aliases": [
+        "Freshworks CRM"
+      ],
+      "kind": "web-service",
+      "homepage": "https://www.freshworks.com/crm/sales/",
+      "summary": "Cloud sales CRM for lead management, deal pipelines, workflow automation, and omnichannel customer outreach.",
+      "builder_ids": [
+        "freshworks"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "crm",
+        "sales",
+        "automation",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Freshworks, founded in Chennai in 2010.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "wiki-freshworks"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "freshsales-home",
+          "url": "https://www.freshworks.com/crm/sales/",
+          "publisher": "Freshworks",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Freshsales product page detailing sales CRM and pipeline management."
+        },
+        {
+          "id": "wiki-freshworks",
+          "url": "https://en.wikipedia.org/wiki/Freshworks",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Confirms Freshworks was founded in 2010 in Chennai, India."
+        }
+      ]
+    },
+    {
       "id": "garuda-linux",
       "name": "Garuda Linux",
       "aliases": [],
@@ -7238,6 +8160,78 @@
             "upstream"
           ],
           "note": "Technical post documenting Navaneeth K.N.'s 2010 creation of Varnam and libvarnam architecture."
+        }
+      ]
+    },
+    {
+      "id": "greythr",
+      "name": "greytHR",
+      "aliases": [],
+      "kind": "web-service",
+      "homepage": "https://www.greythr.com/",
+      "summary": "Cloud HRMS and payroll software automating PF, ESI, PT, TDS, Form 16, leave, attendance, and employee self-service for Indian businesses.",
+      "builder_ids": [
+        "greytip-software"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "hrms",
+        "payroll",
+        "attendance",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Bengaluru-headquartered Greytip Software, founded in 1994 by Girish Rowjee and Sayeed Anjum.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "greythr-home",
+          "greythr-play"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "greythr-home",
+          "url": "https://www.greythr.com/",
+          "publisher": "Greytip Software",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official greytHR website covering payroll, Indian statutory compliance, leave, and core HR."
+        },
+        {
+          "id": "greythr-play",
+          "url": "https://play.google.com/store/apps/details?id=com.greytip.greythr",
+          "publisher": "Google Play",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status"
+          ],
+          "note": "Official Android app listing for greytHR Employee Self-Service portal."
         }
       ]
     },
@@ -8916,6 +9910,83 @@
       ]
     },
     {
+      "id": "keyshade",
+      "name": "Keyshade",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://keyshade.io/",
+      "summary": "Open-source secret and configuration management platform with public-key encryption, real-time syncing, RBAC, and versioning.",
+      "builder_ids": [
+        "keyshade"
+      ],
+      "category": "security",
+      "tags": [
+        "security",
+        "foss",
+        "self-hostable",
+        "cli",
+        "developer-platform"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Created and maintained by an India-based core team led by Rajdip Bhatta with active participation in FOSS United programs.",
+        "source_ids": [
+          "keyshade-github",
+          "keyshade-home"
+        ]
+      },
+      "access": {
+        "code": "open-source",
+        "weights": "not-applicable",
+        "license": "MIT",
+        "source_ids": [
+          "keyshade-github"
+        ]
+      },
+      "platforms": [
+        "web",
+        "cli",
+        "api",
+        "cross-platform"
+      ],
+      "languages": [
+        "en"
+      ],
+      "repository": "https://github.com/keyshade-xyz/keyshade",
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "keyshade-home",
+          "url": "https://keyshade.io/",
+          "publisher": "Keyshade",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "origin"
+          ],
+          "note": "Official Keyshade website describing real-time secret syncing, RBAC, and versioning."
+        },
+        {
+          "id": "keyshade-github",
+          "url": "https://github.com/keyshade-xyz/keyshade",
+          "publisher": "GitHub",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "license",
+            "origin"
+          ],
+          "note": "Official MIT-licensed repository documenting public-key encryption (ECC) and runtime configuration sync."
+        }
+      ]
+    },
+    {
       "id": "khatabook",
       "name": "Khatabook",
       "aliases": [
@@ -9132,6 +10203,79 @@
             "function"
           ],
           "note": "PIB release documenting Kisan Suvidha under the Ministry of Agriculture & Farmers Welfare."
+        }
+      ]
+    },
+    {
+      "id": "kissflow",
+      "name": "Kissflow",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://kissflow.com/",
+      "summary": "Low-code and no-code workflow automation and enterprise application platform for internal operations, approvals, and process governance.",
+      "builder_ids": [
+        "kissflow"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "low-code",
+        "automation",
+        "enterprise",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in Chennai in 2003 as OrangeScape Technologies by Suresh Sambandam; Kissflow launched in 2012.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "kissflow-home",
+          "kissflow-wiki"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2012,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "kissflow-home",
+          "url": "https://kissflow.com/",
+          "publisher": "Kissflow",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official Kissflow product site covering low-code workflows, AI builders, and enterprise governance."
+        },
+        {
+          "id": "kissflow-wiki",
+          "url": "https://en.wikipedia.org/wiki/OrangeScape",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "history"
+          ],
+          "note": "Documents OrangeScape/Kissflow's founding in Chennai in 2003 and launch of Kissflow in 2012."
         }
       ]
     },
@@ -9397,6 +10541,78 @@
             "function"
           ],
           "note": "Aug 2026 PIB parliamentary reply confirming active use of Krishi Mapper for geo-referencing farms."
+        }
+      ]
+    },
+    {
+      "id": "krutrim-cloud",
+      "name": "Krutrim Cloud",
+      "aliases": [
+        "Krutrim AI Cloud"
+      ],
+      "kind": "platform",
+      "homepage": "https://www.olakrutrim.com/",
+      "summary": "AI cloud platform offering Indian-hosted GPU and CPU compute, storage, networking, and APIs for Indian-language and frontier AI models.",
+      "builder_ids": [
+        "krutrim"
+      ],
+      "category": "cloud-data",
+      "tags": [
+        "ai",
+        "indic-languages",
+        "developer-platform",
+        "cloud-storage"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Built by Bengaluru-based Krutrim (Ola group) with Indian data centers and INR billing.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "krutrim-home",
+          "scaler"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "krutrim-home",
+          "url": "https://www.olakrutrim.com/",
+          "publisher": "Krutrim",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "origin",
+            "license"
+          ],
+          "note": "Official Krutrim Cloud site covering GPU/CPU compute, AI Studio, storage, and Indian-language APIs."
+        },
+        {
+          "id": "scaler",
+          "url": "https://www.scaler.com/topics/indian-llms-sarvam-krutrim-bharatgen/",
+          "publisher": "Scaler",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin"
+          ],
+          "note": "Confirms Krutrim is an Indian AI company building sovereign AI infrastructure and models."
         }
       ]
     },
@@ -10324,6 +11540,78 @@
       ]
     },
     {
+      "id": "memoria",
+      "name": "Memoria",
+      "aliases": [],
+      "kind": "app",
+      "homepage": "https://www.memorias.in/",
+      "summary": "Private social memory app using invite-only Circles and events for photos, voice notes, and AI search across English, Hindi, Marathi, and Hinglish.",
+      "builder_ids": [
+        "quantaracore-technologies"
+      ],
+      "category": "media-creative",
+      "tags": [
+        "social-media",
+        "privacy",
+        "indic-languages",
+        "ai"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed in India by Quantaracore Technologies LLP (Maharashtra), founded by Krishna Santosh Varma.",
+        "location": "Maharashtra",
+        "source_ids": [
+          "memoria-about",
+          "memoria-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en",
+        "hi",
+        "mr"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "memoria-home",
+          "url": "https://www.memorias.in/",
+          "publisher": "Quantaracore Technologies",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official Memoria homepage detailing private Circles, Events, and multilingual AI search."
+        },
+        {
+          "id": "memoria-about",
+          "url": "https://www.memorias.in/about",
+          "publisher": "Quantaracore Technologies",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "About page documenting Quantaracore Technologies LLP as the DPIIT-recognized Indian startup behind Memoria."
+        }
+      ]
+    },
+    {
       "id": "mosdac",
       "name": "MOSDAC",
       "aliases": [
@@ -10657,6 +11945,81 @@
       ]
     },
     {
+      "id": "mybillbook",
+      "name": "myBillBook",
+      "aliases": [],
+      "kind": "app",
+      "homepage": "https://mybillbook.in/",
+      "summary": "GST billing, invoicing, inventory tracking, e-way bill, and business accounting software built for Indian SMBs.",
+      "builder_ids": [
+        "flobiz"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "gst",
+        "invoicing",
+        "billing",
+        "accounting",
+        "inventory",
+        "msme"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Bengaluru-based FloBiz (Valorem Stack Private Limited), founded in 2019.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "elevation-flobiz",
+          "mybillbook-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "android",
+        "ios",
+        "windows",
+        "web"
+      ],
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "release_year": 2019,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "mybillbook-home",
+          "url": "https://mybillbook.in/",
+          "publisher": "FloBiz",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official product site documenting GST invoicing, e-way bills, inventory, and WhatsApp payment reminders."
+        },
+        {
+          "id": "elevation-flobiz",
+          "url": "https://www.elevationcapital.com/portfolio/flobiz",
+          "publisher": "Elevation Capital",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Confirms FloBiz is an Indian company building myBillBook for small and medium businesses."
+        }
+      ]
+    },
+    {
       "id": "mygov",
       "name": "MyGov",
       "aliases": [
@@ -10977,6 +12340,94 @@
             "status"
           ],
           "note": "PIB review confirming NextGen mParivahan as the mobile extension of Vahan and Sarathi on Android and iOS."
+        }
+      ]
+    },
+    {
+      "id": "oh-mynaa",
+      "name": "Oh Mynaa",
+      "aliases": [
+        "OhMynaa",
+        "IndianFriends"
+      ],
+      "kind": "platform",
+      "homepage": "https://ohmynaa.com/",
+      "summary": "Microblogging and community platform organized by place and topic, with posts, Spaces, Communities, Jobs, Reads, Haat, Marketplace, Launches, and Games in 13 languages.",
+      "builder_ids": [
+        "oh-mynaa"
+      ],
+      "category": "communication",
+      "tags": [
+        "social-media",
+        "messaging",
+        "indic-languages",
+        "privacy"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Created for Indians worldwide as a microblogging alternative to X/Twitter; formerly known as IndianFriends (contact hello@indianfriends.site).",
+        "source_ids": [
+          "ohmynaa-about",
+          "ohmynaa-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web"
+      ],
+      "languages": [
+        "en",
+        "hi",
+        "te",
+        "ta",
+        "mr",
+        "kn",
+        "or",
+        "bn",
+        "gu",
+        "ml",
+        "pa",
+        "as",
+        "ur"
+      ],
+      "previous_names": [
+        "IndianFriends"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "ohmynaa-home",
+          "url": "https://ohmynaa.com/",
+          "publisher": "Oh Mynaa",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official Oh Mynaa web platform."
+        },
+        {
+          "id": "ohmynaa-about",
+          "url": "https://ohmynaa.com/about",
+          "publisher": "Oh Mynaa",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "history"
+          ],
+          "note": "Official About Oh Mynaa page documenting place/topic organization, 13 Indian languages, founding members, and hello@indianfriends.site."
         }
       ]
     },
@@ -11467,6 +12918,148 @@
       ]
     },
     {
+      "id": "peerlist",
+      "name": "Peerlist",
+      "aliases": [
+        "Peerlist Launchpad"
+      ],
+      "kind": "platform",
+      "homepage": "https://peerlist.io/",
+      "summary": "Professional network, proof-of-work portfolio, and product launchpad built for software developers, designers, and independent builders.",
+      "builder_ids": [
+        "peerlist"
+      ],
+      "category": "developer-tools",
+      "tags": [
+        "social-media",
+        "developer-platform",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in 2021 in Pune by Akash Bhadange and Yogini Bende.",
+        "location": "Pune, Maharashtra",
+        "source_ids": [
+          "cbinsights-peerlist"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2021,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "peerlist-home",
+          "url": "https://peerlist.io/",
+          "publisher": "Peerlist",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Peerlist platform homepage."
+        },
+        {
+          "id": "cbinsights-peerlist",
+          "url": "https://www.cbinsights.com/company/peerlist",
+          "publisher": "CB Insights",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "CB Insights profile confirming Peerlist's Pune headquarters."
+        }
+      ]
+    },
+    {
+      "id": "pepul",
+      "name": "Pepul",
+      "aliases": [],
+      "kind": "app",
+      "homepage": "https://www.pepul.com/",
+      "summary": "Interest-based social networking and community platform featuring feeds, stories, short videos, dual-camera Pepul Now, and creator monetization.",
+      "builder_ids": [
+        "pepul"
+      ],
+      "category": "communication",
+      "tags": [
+        "social-media",
+        "video",
+        "indic-languages"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded and developed in Chennai in 2020 by Suresh Kumar Gunasekaran.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "pepul-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2020,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "pepul-home",
+          "url": "https://www.pepul.com/",
+          "publisher": "Pepul",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official Pepul platform page detailing creator tools, community channels, and social features."
+        },
+        {
+          "id": "pepul-play",
+          "url": "https://play.google.com/store/apps/details?id=com.pepul.socialnetworking",
+          "publisher": "Google Play",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status"
+          ],
+          "note": "Official Android distribution listing for Pepul."
+        }
+      ]
+    },
+    {
       "id": "phonepe",
       "name": "PhonePe",
       "aliases": [],
@@ -11776,6 +13369,87 @@
             "status"
           ],
           "note": "Nov 2026 profile documenting Practo's Bengaluru origin and ongoing active operations."
+        }
+      ]
+    },
+    {
+      "id": "pratilipi",
+      "name": "Pratilipi",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://www.pratilipi.com/",
+      "summary": "Digital storytelling and self-publishing platform for stories, poems, novels, comics, and audio series across 12 Indian languages.",
+      "builder_ids": [
+        "pratilipi"
+      ],
+      "category": "media-creative",
+      "tags": [
+        "storytelling",
+        "indic-languages",
+        "audio",
+        "social-media"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in India and headquartered in Bengaluru, supporting reading and writing across 12 languages.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "wiki-pratilipi"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "hi",
+        "en",
+        "bn",
+        "mr",
+        "gu",
+        "ta",
+        "te",
+        "kn",
+        "ml",
+        "pa",
+        "or",
+        "ur"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "pratilipi-home",
+          "url": "https://www.pratilipi.com/",
+          "publisher": "Pratilipi",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Pratilipi website for reading and publishing stories across Indian languages."
+        },
+        {
+          "id": "wiki-pratilipi",
+          "url": "https://en.wikipedia.org/wiki/Pratilipi",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "function",
+            "identity"
+          ],
+          "note": "Confirms Bengaluru headquarters and support for 12 languages including Hindi, English, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia, and Urdu."
         }
       ]
     },
@@ -12646,6 +14320,148 @@
       ]
     },
     {
+      "id": "scikiq",
+      "name": "SCIKIQ",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://scikiq.com/",
+      "summary": "No-code, AI-native enterprise data lakehouse, data hub, and governance platform for unifying siloed enterprise data.",
+      "builder_ids": [
+        "scikiq"
+      ],
+      "category": "cloud-data",
+      "tags": [
+        "ai",
+        "enterprise",
+        "analytics",
+        "data-quality"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded and developed in Gurugram, Haryana by Gaurav Shinh and Rohit Kumar.",
+        "location": "Gurugram, Haryana",
+        "source_ids": [
+          "scikiq-home",
+          "indiaai"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "scikiq-home",
+          "url": "https://scikiq.com/",
+          "publisher": "SCIKIQ",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official SCIKIQ platform site covering data lakehouse, data fabric, governance, and AI readiness."
+        },
+        {
+          "id": "indiaai",
+          "url": "https://indiaai.gov.in/",
+          "publisher": "IndiaAI",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "IndiaAI ecosystem portal listing SCIKIQ among Indian enterprise AI data platforms."
+        }
+      ]
+    },
+    {
+      "id": "scrut-automation",
+      "name": "Scrut Automation",
+      "aliases": [
+        "Scrut"
+      ],
+      "kind": "web-service",
+      "homepage": "https://www.scrut.io/",
+      "summary": "AI-powered GRC and compliance automation platform for SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS, and India's DPDP Act.",
+      "builder_ids": [
+        "scrut-automation"
+      ],
+      "category": "security",
+      "tags": [
+        "security",
+        "automation",
+        "saas",
+        "enterprise"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in 2021 by Aayush Ghosh Choudhury, Jayesh Gadewar, and Kush Kaushik with core engineering in Bengaluru.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "scrut-about",
+          "scrut-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2021,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "scrut-home",
+          "url": "https://www.scrut.io/",
+          "publisher": "Scrut Automation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Scrut Automation product site covering continuous control monitoring and GRC workflows."
+        },
+        {
+          "id": "scrut-about",
+          "url": "https://www.scrut.io/company/about-us",
+          "publisher": "Scrut Automation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Official company story page detailing Scrut Automation's founding team and mission."
+        }
+      ]
+    },
+    {
       "id": "seqrite",
       "name": "Seqrite",
       "aliases": [
@@ -13176,6 +14992,75 @@
       ]
     },
     {
+      "id": "sprinto",
+      "name": "Sprinto",
+      "aliases": [],
+      "kind": "web-service",
+      "homepage": "https://sprinto.com/",
+      "summary": "Security and compliance automation platform supporting continuous monitoring and audit readiness for SOC 2, ISO 27001, GDPR, and HIPAA.",
+      "builder_ids": [
+        "sprinto"
+      ],
+      "category": "security",
+      "tags": [
+        "security",
+        "automation",
+        "saas",
+        "enterprise"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Founded in 2020 in Bengaluru by Girish Redekar and Raghuveer Kancherla.",
+        "location": "Bengaluru, Karnataka",
+        "source_ids": [
+          "elevation-sprinto"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2020,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "sprinto-home",
+          "url": "https://sprinto.com/",
+          "publisher": "Sprinto",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Sprinto website describing automated compliance workflows and continuous control monitoring."
+        },
+        {
+          "id": "elevation-sprinto",
+          "url": "https://www.elevationcapital.com/portfolio/sprinto",
+          "publisher": "Elevation Capital",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "Investor portfolio page confirming Sprinto as an Indian compliance automation company."
+        }
+      ]
+    },
+    {
       "id": "sunbird",
       "name": "Sunbird",
       "aliases": [
@@ -13482,6 +15367,72 @@
             "origin"
           ],
           "note": "Identifies Tally Solutions as Bengaluru-based provider of TallyPrime."
+        }
+      ]
+    },
+    {
+      "id": "techproductindia",
+      "name": "TechProductIndia",
+      "aliases": [],
+      "kind": "platform",
+      "homepage": "https://techproductindia.com/",
+      "summary": "Product discovery directory and launchpad built for showcasing Indian-made SaaS, mobile apps, and AI tools.",
+      "builder_ids": [
+        "desisle"
+      ],
+      "category": "developer-tools",
+      "tags": [
+        "saas",
+        "developer-platform"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Built in India by Desisle LLP (Ishtiaq Shaheer) for Indian software founders and indie builders.",
+        "source_ids": [
+          "tpi-about",
+          "tpi-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "tpi-home",
+          "url": "https://techproductindia.com/",
+          "publisher": "TechProductIndia",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "origin",
+            "status",
+            "license"
+          ],
+          "note": "Official TechProductIndia homepage showcasing Indian software products."
+        },
+        {
+          "id": "tpi-about",
+          "url": "https://techproductindia.com/about",
+          "publisher": "TechProductIndia",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "identity"
+          ],
+          "note": "About page detailing TechProductIndia's mission and builder Desisle LLP."
         }
       ]
     },
@@ -14056,6 +16007,77 @@
       ]
     },
     {
+      "id": "vwo",
+      "name": "VWO",
+      "aliases": [
+        "Visual Website Optimizer"
+      ],
+      "kind": "web-service",
+      "homepage": "https://wingify.com/",
+      "summary": "Digital experimentation, A/B testing, feature flagging, and behavioral analytics platform built by Wingify.",
+      "builder_ids": [
+        "wingify"
+      ],
+      "category": "developer-tools",
+      "tags": [
+        "testing",
+        "analytics",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Created in 2009 by Paras Chopra and developed by New Delhi-headquartered Wingify.",
+        "location": "New Delhi, Delhi",
+        "source_ids": [
+          "wingify-about",
+          "wingify-home"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "api"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_year": 2009,
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "wingify-home",
+          "url": "https://wingify.com/",
+          "publisher": "Wingify",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official VWO / Wingify product homepage covering experimentation and conversion optimization."
+        },
+        {
+          "id": "wingify-about",
+          "url": "https://wingify.com/company/about-us/",
+          "publisher": "Wingify",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin",
+            "history"
+          ],
+          "note": "Company history documenting Wingify's founding in New Delhi."
+        }
+      ]
+    },
+    {
       "id": "vyapar",
       "name": "Vyapar",
       "aliases": [
@@ -14529,6 +16551,74 @@
       ]
     },
     {
+      "id": "zoho-campaigns",
+      "name": "Zoho Campaigns",
+      "aliases": [],
+      "kind": "web-service",
+      "homepage": "https://www.zoho.com/campaigns/",
+      "summary": "Email and omnichannel marketing automation platform for newsletters, drip workflows, SMS, and WhatsApp campaigns.",
+      "builder_ids": [
+        "zoho"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "email",
+        "newsletter",
+        "automation",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Chennai-headquartered Zoho Corporation.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "wiki-zoho"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "zoho-campaigns-home",
+          "url": "https://www.zoho.com/campaigns/",
+          "publisher": "Zoho Corporation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Zoho Campaigns product page covering email, SMS, and workflow automation."
+        },
+        {
+          "id": "wiki-zoho",
+          "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin"
+          ],
+          "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+        }
+      ]
+    },
+    {
       "id": "zoho-cliq",
       "name": "Zoho Cliq",
       "aliases": [],
@@ -14760,6 +16850,74 @@
       ]
     },
     {
+      "id": "zoho-desk",
+      "name": "Zoho Desk",
+      "aliases": [],
+      "kind": "web-service",
+      "homepage": "https://www.zoho.com/en-in/desk/",
+      "summary": "Cloud customer service and helpdesk ticketing software with omnichannel support, self-service portals, and AI automation.",
+      "builder_ids": [
+        "zoho"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "helpdesk",
+        "customer-support",
+        "ticketing",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Chennai-headquartered Zoho Corporation.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "wiki-zoho"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "zoho-desk-home",
+          "url": "https://www.zoho.com/en-in/desk/",
+          "publisher": "Zoho Corporation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Zoho Desk product page covering omnichannel ticketing and customer support workflows."
+        },
+        {
+          "id": "wiki-zoho",
+          "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin"
+          ],
+          "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+        }
+      ]
+    },
+    {
       "id": "zoho-mail",
       "name": "Zoho Mail",
       "aliases": [],
@@ -14895,6 +17053,73 @@
             "origin"
           ],
           "note": "Confirms all Zoho products are developed in India with global HQ in Chennai."
+        }
+      ]
+    },
+    {
+      "id": "zoho-people",
+      "name": "Zoho People",
+      "aliases": [],
+      "kind": "web-service",
+      "homepage": "https://www.zoho.com/people/",
+      "summary": "Cloud HRMS covering employee records, attendance, leave management, onboarding, performance appraisals, and timesheets.",
+      "builder_ids": [
+        "zoho"
+      ],
+      "category": "enterprise",
+      "tags": [
+        "hrms",
+        "attendance",
+        "saas"
+      ],
+      "status": "available",
+      "origin": {
+        "basis": "created-in-india",
+        "note": "Developed by Chennai-headquartered Zoho Corporation.",
+        "location": "Chennai, Tamil Nadu",
+        "source_ids": [
+          "wiki-zoho"
+        ]
+      },
+      "access": {
+        "code": "proprietary",
+        "weights": "not-applicable",
+        "license": null
+      },
+      "platforms": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-28",
+      "sources": [
+        {
+          "id": "zoho-people-home",
+          "url": "https://www.zoho.com/people/",
+          "publisher": "Zoho Corporation",
+          "type": "primary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "identity",
+            "function",
+            "status",
+            "license"
+          ],
+          "note": "Official Zoho People HRMS product page."
+        },
+        {
+          "id": "wiki-zoho",
+          "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+          "publisher": "Wikipedia",
+          "type": "secondary",
+          "checked_on": "2026-12-28",
+          "claims": [
+            "origin"
+          ],
+          "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
         }
       ]
     },

@@ -1,0 +1,72 @@
+{
+  "id": "memoria",
+  "name": "Memoria",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.memorias.in/",
+  "summary": "Private social memory app using invite-only Circles and events for photos, voice notes, and AI search across English, Hindi, Marathi, and Hinglish.",
+  "builder_ids": [
+    "quantaracore-technologies"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "social-media",
+    "privacy",
+    "indic-languages",
+    "ai"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed in India by Quantaracore Technologies LLP (Maharashtra), founded by Krishna Santosh Varma.",
+    "location": "Maharashtra",
+    "source_ids": [
+      "memoria-about",
+      "memoria-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "mr"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "memoria-home",
+      "url": "https://www.memorias.in/",
+      "publisher": "Quantaracore Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Memoria homepage detailing private Circles, Events, and multilingual AI search."
+    },
+    {
+      "id": "memoria-about",
+      "url": "https://www.memorias.in/about",
+      "publisher": "Quantaracore Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "About page documenting Quantaracore Technologies LLP as the DPIIT-recognized Indian startup behind Memoria."
+    }
+  ]
+}

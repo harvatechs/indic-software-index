@@ -1,0 +1,67 @@
+{
+  "id": "zoho-people",
+  "name": "Zoho People",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/people/",
+  "summary": "Cloud HRMS covering employee records, attendance, leave management, onboarding, performance appraisals, and timesheets.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "hrms",
+    "attendance",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "wiki-zoho"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "zoho-people-home",
+      "url": "https://www.zoho.com/people/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Zoho People HRMS product page."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "peerlist",
+  "name": "Peerlist",
+  "aliases": [
+    "Peerlist Launchpad"
+  ],
+  "kind": "platform",
+  "homepage": "https://peerlist.io/",
+  "summary": "Professional network, proof-of-work portfolio, and product launchpad built for software developers, designers, and independent builders.",
+  "builder_ids": [
+    "peerlist"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "social-media",
+    "developer-platform",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2021 in Pune by Akash Bhadange and Yogini Bende.",
+    "location": "Pune, Maharashtra",
+    "source_ids": [
+      "cbinsights-peerlist"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2021,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "peerlist-home",
+      "url": "https://peerlist.io/",
+      "publisher": "Peerlist",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Peerlist platform homepage."
+    },
+    {
+      "id": "cbinsights-peerlist",
+      "url": "https://www.cbinsights.com/company/peerlist",
+      "publisher": "CB Insights",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "CB Insights profile confirming Peerlist's Pune headquarters."
+    }
+  ]
+}

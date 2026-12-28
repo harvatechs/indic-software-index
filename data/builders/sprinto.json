@@ -1,0 +1,35 @@
+{
+  "id": "sprinto",
+  "name": "Sprinto",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://sprinto.com/",
+  "summary": "Bengaluru-based security and compliance automation company founded in 2020.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "sprinto-home",
+      "url": "https://sprinto.com/",
+      "publisher": "Sprinto",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Sprinto homepage."
+    },
+    {
+      "id": "elevation-sprinto",
+      "url": "https://www.elevationcapital.com/portfolio/sprinto",
+      "publisher": "Elevation Capital",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Investor portfolio page documenting Sprinto's compliance automation platform."
+    }
+  ]
+}

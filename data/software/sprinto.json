@@ -1,0 +1,69 @@
+{
+  "id": "sprinto",
+  "name": "Sprinto",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://sprinto.com/",
+  "summary": "Security and compliance automation platform supporting continuous monitoring and audit readiness for SOC 2, ISO 27001, GDPR, and HIPAA.",
+  "builder_ids": [
+    "sprinto"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "automation",
+    "saas",
+    "enterprise"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2020 in Bengaluru by Girish Redekar and Raghuveer Kancherla.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "elevation-sprinto"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "sprinto-home",
+      "url": "https://sprinto.com/",
+      "publisher": "Sprinto",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Sprinto website describing automated compliance workflows and continuous control monitoring."
+    },
+    {
+      "id": "elevation-sprinto",
+      "url": "https://www.elevationcapital.com/portfolio/sprinto",
+      "publisher": "Elevation Capital",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Investor portfolio page confirming Sprinto as an Indian compliance automation company."
+    }
+  ]
+}

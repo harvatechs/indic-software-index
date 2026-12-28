@@ -1,0 +1,24 @@
+{
+  "id": "pepul",
+  "name": "Pepul",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.pepul.com/",
+  "summary": "Chennai-based social media and community networking startup founded in 2020 by Suresh Kumar Gunasekaran.",
+  "location": "Chennai, Tamil Nadu",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "pepul-home",
+      "url": "https://www.pepul.com/",
+      "publisher": "Pepul",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Pepul website."
+    }
+  ]
+}

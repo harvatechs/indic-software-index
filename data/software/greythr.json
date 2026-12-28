@@ -1,0 +1,72 @@
+{
+  "id": "greythr",
+  "name": "greytHR",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.greythr.com/",
+  "summary": "Cloud HRMS and payroll software automating PF, ESI, PT, TDS, Form 16, leave, attendance, and employee self-service for Indian businesses.",
+  "builder_ids": [
+    "greytip-software"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "hrms",
+    "payroll",
+    "attendance",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Bengaluru-headquartered Greytip Software, founded in 1994 by Girish Rowjee and Sayeed Anjum.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "greythr-home",
+      "greythr-play"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "greythr-home",
+      "url": "https://www.greythr.com/",
+      "publisher": "Greytip Software",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official greytHR website covering payroll, Indian statutory compliance, leave, and core HR."
+    },
+    {
+      "id": "greythr-play",
+      "url": "https://play.google.com/store/apps/details?id=com.greytip.greythr",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Android app listing for greytHR Employee Self-Service portal."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "pepul",
+  "name": "Pepul",
+  "aliases": [],
+  "kind": "app",
+  "homepage": "https://www.pepul.com/",
+  "summary": "Interest-based social networking and community platform featuring feeds, stories, short videos, dual-camera Pepul Now, and creator monetization.",
+  "builder_ids": [
+    "pepul"
+  ],
+  "category": "communication",
+  "tags": [
+    "social-media",
+    "video",
+    "indic-languages"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and developed in Chennai in 2020 by Suresh Kumar Gunasekaran.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "pepul-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "android",
+    "ios",
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2020,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "pepul-home",
+      "url": "https://www.pepul.com/",
+      "publisher": "Pepul",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Pepul platform page detailing creator tools, community channels, and social features."
+    },
+    {
+      "id": "pepul-play",
+      "url": "https://play.google.com/store/apps/details?id=com.pepul.socialnetworking",
+      "publisher": "Google Play",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status"
+      ],
+      "note": "Official Android distribution listing for Pepul."
+    }
+  ]
+}

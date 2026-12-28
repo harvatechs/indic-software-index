@@ -15,17 +15,24 @@ builder,bobble-ai,bobble-home,primary,Bobble AI,https://www.bobble.ai/,2026-12-1
 builder,bombinate-technologies,ref,secondary,Wikipedia,https://en.wikipedia.org/wiki/Koo_(social_network),2026-12-15,identity;history,Historical reference for Bombinate Technologies following Koo's shutdown in 2024.
 builder,browserstack,company,primary,BrowserStack,https://www.browserstack.com/company,2026-12-23,identity;ownership;history,Official BrowserStack company overview page documenting its 2011 founding.
 builder,mapmyindia,mappls-about,primary,C.E. Info Systems Ltd.,https://about.mappls.com/about/,2026-12-15,identity,Official company history and New Delhi headquarters details.
+builder,cashfree-payments,cashfree-home,primary,Cashfree Payments,https://www.cashfree.com/,2026-12-28,identity,Official Cashfree Payments homepage.
+builder,cashfree-payments,yc-cashfree,secondary,Y Combinator,https://www.ycombinator.com/companies/cashfree-payments,2026-12-28,identity;origin,"Y Combinator company profile confirming Cashfree Payments is headquartered in Bengaluru, India."
 builder,cdac,home,primary,C-DAC,https://www.cdac.in/,2026-12-15,identity;origin,Official C-DAC portal.
 builder,cris,cris-home,primary,Centre for Railway Information Systems,https://cris.org.in/,2026-12-15,identity,Official CRIS portal documenting its railway IT systems.
 builder,chalo-mobility,chalo-wef,secondary,World Economic Forum,https://www.weforum.org/organizations/chalo-mobility-private-limited,2026-12-15,identity,"WEF organization profile confirming Chalo Mobility Private Limited in Navi Mumbai, India."
 builder,chaosnative,home,primary,LitmusChaos,https://litmuschaos.io/,2026-12-23,identity,Official LitmusChaos project website.
 builder,chaosnative,interview,secondary,Parth Goswami,https://www.parthgoswami.com/contributorblog_9/,2026-12-23,origin;history;ownership,"Interview with LitmusChaos community leader Prithvi Raj documenting MayaData origin, ChaosNative spinout in Bengaluru, and transition to Harness sponsorship."
+builder,chargebee,chargebee-home,primary,Chargebee,https://www.chargebee.com/,2026-12-28,identity,Official Chargebee website.
+builder,chargebee,insight-chargebee,secondary,Insight Partners,https://www.insightpartners.com/portfolio/chargebee/,2026-12-28,identity;origin,Investor profile confirming Chargebee's founding and platform focus.
+builder,clear,clear-home,primary,Clear,https://www.clear.in/,2026-12-28,identity,Official Clear platform homepage.
+builder,clear,yc-cleartax,secondary,Y Combinator,https://www.ycombinator.com/companies/cleartax,2026-12-28,identity;origin,"Y Combinator company profile confirming Clear (ClearTax) is headquartered in Bengaluru, India."
 builder,cloudsek,contact,primary,CloudSEK,https://www.cloudsek.com/contact,2026-12-15,identity,"Lists CloudSEK Information Security Pvt Ltd in Bengaluru, Karnataka, India."
 builder,cropin,cropin-about,primary,Cropin,https://www.cropin.com/company/,2026-12-15,identity,Official Cropin company page detailing its founding in 2010 and leadership.
 builder,darwinbox,darwinbox-story,primary,Darwinbox,https://darwinbox.com/about-us/our-story,2026-12-15,identity,Official story naming co-founders and company mission.
 builder,datazip,tracxn,secondary,Tracxn,https://tracxn.com/d/companies/datazip/__RZSXPRC_4I3djG-EBwnK4PbI1KuV7Z5EYMJcnt0N-U8,2026-12-15,identity,"Identifies Datazip Solutions India Private Limited and founders Shubham Satish Baldava, Sandeep Devarapalli, and Rohan Khameshra."
 builder,drdo,ddnews,secondary,DD News,https://ddnews.gov.in/%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%AF-%E0%A4%A8%E0%A5%87-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%B8%E0%A4%BF%E0%A4%A4/,2026-12-15,identity,"Government broadcaster report identifying DRDO, C-DAC, and NIC as the agencies behind Maya OS."
 builder,moafw,krishimapper-footer,primary,Department of Agriculture & Farmers Welfare,https://krishimapper.dac.gov.in/,2026-12-15,identity,"Credits DAD/IT, Ministry of Agriculture, New Delhi as designer and developer."
+builder,desisle,tpi-about,primary,TechProductIndia,https://techproductindia.com/about,2026-12-28,identity;origin,Official about page identifying Desisle LLP as the Indian builder of TechProductIndia.
 builder,devtron,github,primary,GitHub,https://github.com/devtron-labs,2026-12-15,identity,Official GitHub organization listing India location and devtron.ai homepage.
 builder,digiboxx,digiboxx-about,primary,Digiboxx Technologies,https://digiboxx.com/about-us,2026-12-15,identity,Official about page detailing founding and Indian data-residency cloud storage products.
 builder,digital-india-bhashini-division,about,primary,BHASHINI,https://bhashini.gov.in/about-bhashini,2026-12-15,identity,Official BHASHINI about page describing its mission and voice-first multilingual AI solutions.
@@ -40,6 +47,8 @@ builder,ek-type,official,primary,Ek Type,https://ektype.in/,2026-12-15,identity,
 builder,ekstep-foundation,home,primary,EkStep Foundation,https://ekstep.org/,2026-12-15,identity;origin,Official EkStep Foundation website.
 builder,ente,home,primary,Ente,https://ente.io/auth/,2026-12-23,identity;ownership,"Official Ente product website listing Photos, Auth, and open-source repositories."
 builder,exotel,about,primary,Exotel Techcom Pvt. Ltd.,https://exotel.com/about-us/,2026-12-23,identity;origin;ownership,"Official Exotel company overview page confirming Domlur, Bengaluru headquarters."
+builder,flobiz,mybillbook-home,primary,FloBiz,https://mybillbook.in/,2026-12-28,identity,Official myBillBook product website.
+builder,flobiz,elevation-flobiz,secondary,Elevation Capital,https://www.elevationcapital.com/portfolio/flobiz,2026-12-28,identity;origin,Investor portfolio page documenting FloBiz and its myBillBook platform for Indian SMBs.
 builder,flock,official,primary,Flock,https://www.flock.com/,2026-12-15,identity,Official Flock website describing its team messenger and collaboration platform.
 builder,floydwiz-technologies,primebook,primary,Primebook,https://www.primebook.in/,2026-12-15,identity,"Footer identifies Floydwiz Technologies Pvt Ltd in Sultanpur, Delhi."
 builder,fossee-iit-bombay,home,primary,"FOSSEE, IIT Bombay",https://fossee.in/,2026-12-15,identity;origin,Official FOSSEE portal hosted by IIT Bombay.
@@ -48,6 +57,7 @@ builder,freshworks,freshworks-story,primary,Freshworks,https://www.freshworks.co
 builder,gameeon-studios,steam,secondary,Steam,https://store.steampowered.com/app/1569890/Mumbai_Gullies/,2026-12-15,identity,Steam store listing identifying GameEon Studios as developer and publisher.
 builder,gametion-technologies,official,primary,Gametion Technologies,https://gametion.com/,2026-12-15,identity,Official Gametion Technologies website listing Ludo King and other casual games.
 builder,garuda-linux-team,github,primary,GitHub,https://github.com/garuda-linux,2026-12-15,identity,Verified GitHub organization for garudalinux.org.
+builder,greytip-software,greythr-home,primary,Greytip Software,https://www.greythr.com/,2026-12-28,identity;origin,Official greytHR product site by Greytip Software.
 builder,groww,groww-blog,primary,Groww,https://groww.in/blog/about-groww-founders-journey-investors-and-more,2026-12-15,identity,Official Groww blog detailing founders and product origins.
 builder,hasura,forbes-india,secondary,Forbes India,https://www.forbesindia.com/article/take-one-big-story-of-the-day/daemon-demon-daredevilry-how-hasura-became-indias-first-opensource-unicorn/74257/1,2026-12-15,identity,Profiles co-founders Tanmai Gopal and Rajoshi Ghosh and Hasura's origins in Chennai and Bengaluru.
 builder,hiver,about,primary,Hiver,https://hiverhq.com/about-us,2026-12-15,identity,Official Hiver About Us page identifying co-founders Niraj Ranjan Rout and Nitesh Nandy and its products.
@@ -66,7 +76,10 @@ builder,kailash-nadh,github,primary,GitHub,https://github.com/knadh,2026-12-23,i
 builder,keka,keka-about,primary,Keka HR,https://www.keka.com/about-keka,2026-12-15,identity,Official company story describing Keka's founding and product development.
 builder,keploy,github,primary,GitHub,https://github.com/keploy/keploy,2026-12-15,identity,Official Keploy repository.
 builder,kite-kerala,downloads,primary,KITE (Government of Kerala),https://kite.kerala.gov.in/KITE/index.php/welcome/downloads,2026-12-23,identity;origin;ownership,"Official KITE portal displaying Poojappura, Thiruvananthapuram address and SPV registration details."
+builder,keyshade,keyshade-home,primary,Keyshade,https://keyshade.io/,2026-12-28,identity,Official Keyshade website.
+builder,keyshade,keyshade-github,primary,GitHub,https://github.com/keyshade-xyz/keyshade,2026-12-28,identity;origin,Official Keyshade GitHub repository.
 builder,khatabook,home,primary,Khatabook,https://khatabook.com/,2026-12-15,identity;origin,Official Khatabook website listing Bengaluru headquarters.
+builder,kissflow,kissflow-home,primary,Kissflow,https://kissflow.com/,2026-12-28,identity;origin,Official Kissflow website.
 builder,krutrim,labs,primary,Krutrim AI Labs,https://ai-labs.olakrutrim.com/,2026-12-15,identity,"Official Krutrim AI Labs website detailing its Indic LLM, speech, and vision milestones."
 builder,kuku-fm,home,primary,Kuku FM,https://kukufm.com/,2026-12-15,identity,Official Kuku FM website.
 builder,last9,blog,primary,Last9,https://last9.io/blog/one-year-at-last9/,2026-12-15,identity,Company blog identifies founders Nishant Modak and Piyush Verma from the Pune tech community.
@@ -86,26 +99,38 @@ builder,isro-nrsc,isro,primary,ISRO,https://www.isro.gov.in/SpaceApplications.ht
 builder,ncert,sop,primary,CIET-NCERT,https://ciet.ncert.gov.in/storage/app/public/files/14/nishtha-resources/NISHTHA_3.0_(FLN)_SoP.pdf,2026-12-15,identity,NCERT document stating DIKSHA is an initiative of NCERT under the Ministry of Education.
 builder,nodding-heads-games,home,primary,Nodding Heads Games,https://www.noddingheadsgames.com/,2026-12-15,identity;origin,Official Nodding Heads Games studio website.
 builder,ogre-head-studio,steam,secondary,Valve / Steam,https://store.steampowered.com/app/524640/Asura_Vengeance_Edition/,2026-12-15,identity,"Steam store page identifying Ogre Head Studio as an indie game company based in Hyderabad, India."
+builder,oh-mynaa,ohmynaa-about,primary,Oh Mynaa,https://ohmynaa.com/about,2026-12-28,identity;origin;history,"Official About Oh Mynaa page detailing the platform, 13 languages, and contact hello@indianfriends.site."
 builder,one97-communications,paytm-contact,primary,Paytm,https://paytm.com/contact-us,2026-12-15,identity,Official corporate headquarters and office details for One97 Communications in Noida.
 builder,open-healthcare-network,home,primary,Open Healthcare Network Foundation,https://ohc.network/,2026-12-23,identity;origin;ownership,"Official OHC Foundation website listing Kochi, Kerala registered address and nonprofit CIN."
 builder,ondc,ondc-about,primary,ONDC,https://www.ondc.org/pages/about-us.html,2026-12-15,identity,Documents incorporation as a Section 8 company in India in December 2021.
 builder,ordenado-labs,home,primary,Kaagaz (Ordenado Labs),https://kaagaz.app/,2026-12-15,identity,Official Kaagaz website identifying Ordenado Labs Pvt. Ltd.
+builder,peerlist,peerlist-home,primary,Peerlist,https://peerlist.io/,2026-12-28,identity,Official Peerlist homepage.
+builder,peerlist,cbinsights-peerlist,secondary,CB Insights,https://www.cbinsights.com/company/peerlist,2026-12-28,identity;origin,"Company profile confirming Peerlist's headquarters in Pune, India."
+builder,pepul,pepul-home,primary,Pepul,https://www.pepul.com/,2026-12-28,identity;origin,Official Pepul website.
 builder,phonepe,phonepe-home,primary,PhonePe,https://www.phonepe.com/,2026-12-15,identity,Official PhonePe website describing consumer and merchant payment products.
 builder,plane-software,copyright,primary,GitHub,https://github.com/makeplane/plane/blob/preview/COPYRIGHT.txt,2026-12-15,identity,"Copyright notice identifies Plane Software, Inc. and contributors."
 builder,pocket-fm,contact,primary,Pocket FM,https://pocketfm.com/contact-us,2026-12-15,identity,"Official Contact Us page listing registered office addresses in Bengaluru and Mumbai, India."
 builder,practo,practo-leadership,primary,Practo,https://www.practo.com/company/leadership,2026-12-15,identity,"Official Practo leadership page naming co-founders Shashank ND, Abhinav Lal, and Siddhartha Nihalani."
 builder,prasar-bharati,official,primary,Prasar Bharati,https://prasarbharati.gov.in/en/waves/,2026-12-15,identity,Official Prasar Bharati WAVES portal.
+builder,pratilipi,pratilipi-home,primary,Pratilipi,https://www.pratilipi.com/,2026-12-28,identity,Official Pratilipi platform homepage.
+builder,pratilipi,wiki-pratilipi,secondary,Wikipedia,https://en.wikipedia.org/wiki/Pratilipi,2026-12-28,identity;origin,Documents Pratilipi as a Bengaluru-headquartered self-publishing platform across 12 languages.
 builder,pysph-group-iit-bombay,docs,primary,Read the Docs / PySPH developers,https://pysph.readthedocs.io/en/main/overview.html,2026-12-23,identity;origin;ownership,"Official PySPH documentation confirming primary development at the Department of Aerospace Engineering, IIT Bombay."
+builder,quantaracore-technologies,memoria-about,primary,Quantaracore Technologies,https://www.memorias.in/about,2026-12-28,identity;origin,Official Memoria about page identifying Quantaracore Technologies LLP as the India-based developer.
 builder,quick-heal,home,primary,Quick Heal Technologies,https://www.quickheal.com/,2026-12-15,identity,Official Quick Heal corporate website.
 builder,quick-heal-technologies,seqrite-contact,primary,Seqrite,https://www.seqrite.com/contact-us/,2026-12-15,identity,"Lists Quick Heal Technologies Limited corporate registration and registered office in Pune, Maharashtra, India."
 builder,razorpay,razorpay-about,primary,Razorpay,https://razorpay.com/about/,2026-12-15,identity,Official about page listing Bengaluru headquarters and product suite.
 builder,sarvam-ai,release,primary,Sarvam AI,https://www.sarvam.ai/blogs/sarvam-30b-105b,2026-12-15,identity,The release announcement identifies Sarvam AI as the team behind Sarvam 30B and 105B.
+builder,scikiq,scikiq-home,primary,SCIKIQ,https://scikiq.com/,2026-12-28,identity;origin,Official SCIKIQ website.
+builder,scrut-automation,scrut-about,primary,Scrut Automation,https://www.scrut.io/company/about-us,2026-12-28,identity;origin,Official Scrut Automation company about page.
 builder,shiprocket,shiprocket-facts,primary,Shiprocket,https://www.shiprocket.in/ai-instructions/,2026-12-15,identity,Official facts page listing Gurugram corporate office and Shiprocket Limited details.
 builder,sigmoid-labs,home,primary,Where is My Train,https://whereismytrain.in/,2026-12-15,identity,Official Where is My Train website.
 builder,signoz,home,primary,SigNoz,https://signoz.io/,2026-12-15,identity,Official SigNoz website.
 builder,simply-vyapar-apps,vyapar-contact,primary,Simply Vyapar Apps,https://vyaparapp.in/contact-us,2026-12-15,identity,Lists the Bengaluru office address and official support channels for Vyapar.
 builder,isro-sac,isro,primary,ISRO,https://www.isro.gov.in/SpaceApplications.html,2026-12-15,identity,ISRO official page identifying SAC Ahmedabad as a major ISRO centre.
 builder,spoken-tutorial-iit-bombay,github,primary,GitHub,https://github.com/Spoken-tutorial/spoken-website,2026-12-15,identity,Official Django platform repository for spoken-tutorial.org.
+builder,sprinto,sprinto-home,primary,Sprinto,https://sprinto.com/,2026-12-28,identity,Official Sprinto homepage.
+builder,sprinto,elevation-sprinto,secondary,Elevation Capital,https://www.elevationcapital.com/portfolio/sprinto,2026-12-28,identity;origin,Investor portfolio page documenting Sprinto's compliance automation platform.
+builder,sumeru-software-solutions,sumeru-home,primary,Sumeru Software Solutions,https://sumeru.com/,2026-12-28,identity;origin,Official Sumeru website.
 builder,supergaming,official,primary,SuperGaming,https://www.supergaming.com/,2026-12-15,identity,Official SuperGaming site listing its Pune studio (SuperGaming Indus Studio) and Singapore HQ.
 builder,smc,smc-blog,primary,Swathanthra Malayalam Computing,https://blog.smc.org.in/tag/announcements/page/2/,2026-12-15,identity,Official SMC announcement blog referencing Indic Keyboard releases.
 builder,tally-solutions,tally-about,primary,Tally Solutions,https://tallysolutions.com/about-tally/,2026-12-15,identity,Official company history documenting incorporation in 1991 and development of TallyPrime.
@@ -115,6 +140,7 @@ builder,tooljet,github,primary,GitHub,https://github.com/tooljet,2026-12-15,iden
 builder,uidai,uidai-videos,primary,UIDAI,https://uidai.gov.in/ml/how-to-videos?page=7&limit=8,2026-12-15,identity,Official UIDAI portal documenting its Aadhaar mobile applications.
 builder,varnamproject,home,primary,Varnam Contributors,https://varnamproject.com/,2026-12-23,identity;ownership,Official Varnamproject portal.
 builder,vinod-rajan,github,primary,GitHub,https://github.com/virtualvinodh/aksharamukha,2026-12-15,identity,Official GitHub repository maintained by virtualvinodh.
+builder,wingify,wingify-about,primary,Wingify,https://wingify.com/company/about-us/,2026-12-28,identity;origin,Official Wingify company page detailing its founding and New Delhi headquarters.
 builder,zerodha,zerodha-home,primary,Zerodha,https://zerodha.com/,2026-12-15,identity,Official Zerodha website showcasing Kite and its trading ecosystem.
 builder,zoho,credits,primary,Arattai,https://www.arattai.in/,2026-12-15,identity,The Arattai FAQ credits Zoho as the developer.
 software,aadhaar-app,uidai-guide,primary,UIDAI,https://uidai.gov.in/ml/how-to-videos?page=7&limit=8,2026-12-15,identity;function;status,Official UIDAI documentation linking to the Android and iOS Aadhaar app and describing its services.
@@ -177,10 +203,16 @@ software,care,ohc-home,primary,Open Healthcare Network Foundation,https://ohc.ne
 software,care,ohc-github,primary,GitHub (ohcnetwork),https://github.com/ohcnetwork,2026-12-23,identity;function;status;license,Verified GitHub organization hosting CARE backend and frontend repositories under MIT license.
 software,care,dpga-care,secondary,Digital Public Goods Alliance,https://www.digitalpublicgoods.net/r/care,2026-12-23,identity;function;origin;status;license;ownership,"DPGA registry listing verifying India origin, MIT license, and Digital Public Good status."
 software,care,keralatech-ohc,secondary,Kerala Technology,https://keralatechnology.com/blog/kerala-team-crafts-a-robust-digital-model-for-healthcare,2026-12-23,identity;function;origin;status;history,"Independent report detailing Kochi nonprofit roots, 10-Bed ICU deployments, and Kerala Care grid."
+software,cashfree-payments,cashfree-home,primary,Cashfree Payments,https://www.cashfree.com/,2026-12-28,identity;function;status;license,"Official Cashfree Payments website covering payment gateway, payouts, and subscriptions."
+software,cashfree-payments,yc-cashfree,secondary,Y Combinator,https://www.ycombinator.com/companies/cashfree-payments,2026-12-28,origin;function;identity,Y Combinator profile confirming Bengaluru origin and digital payments focus.
 software,chalo,chalo-home,primary,Chalo Mobility,https://chalo.com/,2026-12-15,identity;function;status,"Official Chalo site detailing live bus tracking, mobile tickets/passes, and Navi Mumbai office."
 software,chalo,chalo-wef,secondary,World Economic Forum,https://www.weforum.org/organizations/chalo-mobility-private-limited,2026-12-15,origin;identity,"WEF profile confirming Navi Mumbai, India origin and deployments across 52+ Indian cities."
+software,chargebee,chargebee-home,primary,Chargebee,https://www.chargebee.com/,2026-12-28,identity;function;status;license,"Official Chargebee website detailing subscription billing, usage metering, and monetization."
+software,chargebee,insight-chargebee,secondary,Insight Partners,https://www.insightpartners.com/portfolio/chargebee/,2026-12-28,origin;identity,Investor portfolio page documenting Chargebee.
 software,chitralekha,github,primary,GitHub,https://github.com/AI4Bharat/Chitralekha,2026-12-15,identity;function;origin;status;license,Official repository specifying MIT license and IIT Madras AI4Bharat authorship.
 software,chitralekha,aim,secondary,Analytics India Magazine,https://analyticsindiamag.com/ai-trends/indian-ai-models-that-made-history-in-2024,2026-12-15,identity;function;origin,Covers Chitralekha as an Indian Indic-language video annotation and dubbing tool.
+software,clear,clear-home,primary,Clear,https://www.clear.in/,2026-12-28,identity;function;status;license,"Official Clear platform covering GST, e-invoicing, e-way bills, and enterprise compliance."
+software,clear,yc-cleartax,secondary,Y Combinator,https://www.ycombinator.com/companies/cleartax,2026-12-28,origin;identity;function;history,"Confirms Clear (formerly ClearTax) operates from Bengaluru, India."
 software,cloudsek,product,primary,CloudSEK,https://www.cloudsek.com/,2026-12-15,identity;function;status,"Homepage details XVigil, BeVigil, SVigil, AIVigil, and Nexus AI."
 software,cloudsek,about,primary,CloudSEK,https://www.cloudsek.com/company/about-us,2026-12-15,origin,Documents founding by Rahul Sasi and early XVigil development.
 software,cloudsek,contact,primary,CloudSEK,https://www.cloudsek.com/contact,2026-12-15,origin,"Lists CloudSEK Information Security Pvt Ltd in Bengaluru, Karnataka, India."
@@ -215,6 +247,8 @@ software,e-yantra-iot-platform,github,primary,GitHub,https://github.com/E-yantra
 software,e-yantra-iot-platform,eyantra-site,primary,"e-Yantra, IIT Bombay",https://e-yantra.org/,2026-12-15,origin;identity,Official e-Yantra portal hosted at IIT Bombay and funded by the Ministry of Education.
 software,ecourts-services,ecourts-home,primary,"eCommittee, Supreme Court of India / NIC",https://services.ecourts.gov.in/,2026-12-15,identity;function;origin;status,"Official portal footer confirms design, hosting, and maintenance by NIC for the eCommittee."
 software,ecourts-services,pib-ecourts,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2332743&reg=21&lang=1,2026-12-15,status;origin,Nov 2026 PIB release referencing active eCourts Services Mobile App and NIC/eCommittee collaboration.
+software,elyments,elyments-home,primary,Elyments,https://www.elyments.com/,2026-12-28,identity;function;origin;status;license,"Official Elyments homepage describing encrypted messaging, calling, and social feeds hosted in India."
+software,elyments,sumeru-home,primary,Sumeru Software Solutions,https://sumeru.com/,2026-12-28,origin;identity,Official site of Bengaluru-based developer Sumeru Software Solutions.
 software,ente-auth,ente-auth-home,primary,Ente,https://ente.io/auth/,2026-12-23,identity;function;status;license,"Official product page confirming E2EE cloud backups, externally audited cryptography, offline mode, and AGPL-3.0 license."
 software,ente-auth,ente-auth-launch,primary,Ente,https://ente.io/blog/auth/,2026-12-23,identity;function;history;ownership,December 2022 launch post by founder Vishnu Mohandas introducing Ente Auth.
 software,ente-auth,ente-license,primary,GitHub (ente),https://github.com/ente/ente/blob/main/LICENSE,2026-12-23,license,Monorepo LICENSE file confirming GNU Affero General Public License Version 3.
@@ -238,11 +272,15 @@ software,frappe-framework,swadeshiapps-frappe,secondary,Swadeshi Apps,https://sw
 software,freshdesk,freshdesk-home,primary,Freshworks,https://www.freshworks.com/freshdesk/,2026-12-15,identity;function;status;license,Official Freshdesk product page.
 software,freshdesk,freshdesk-story,primary,Freshworks,https://www.freshworks.com/theworks/company-news/the-freshdesk-story/,2026-12-15,origin,First-party account of building Freshdesk in Chennai.
 software,freshdesk,wiki-freshworks,secondary,Wikipedia,https://en.wikipedia.org/wiki/Freshworks,2026-12-15,origin;identity,"Confirms Freshworks was founded in 2010 in Chennai, India as Freshdesk."
+software,freshsales,freshsales-home,primary,Freshworks,https://www.freshworks.com/crm/sales/,2026-12-28,identity;function;status;license,Official Freshsales product page detailing sales CRM and pipeline management.
+software,freshsales,wiki-freshworks,secondary,Wikipedia,https://en.wikipedia.org/wiki/Freshworks,2026-12-28,origin;identity,"Confirms Freshworks was founded in 2010 in Chennai, India."
 software,garuda-linux,github,primary,GitHub,https://github.com/garuda-linux,2026-12-15,identity;status;license,Verified GitHub organization shows GPL-3.0 licensing across core Garuda Linux tools and PKGBUILDs.
 software,garuda-linux,wikipedia,secondary,Wikipedia,https://en.wikipedia.org/wiki/Garuda_Linux,2026-12-15,function;origin,Documents initial release in 2020 by Shrinivas Vishnu Kumbhar from India and SGS from Germany.
 software,govarnam,varnam-home,primary,Varnam Contributors,https://varnamproject.com/,2026-12-23,identity;function;license;status,"Official portal describing offline phonetic transliteration, on-device word learning, and free software status."
 software,govarnam,fossradar,secondary,FOSSRadar.dev,https://www.fossradar.dev/projects/govarnam,2026-12-23,identity;function;origin;license;status,"Lists GoVarnam as an open-source Go project from Kochi, Kerala under LGPL-3.0."
 software,govarnam,subins-blog,secondary,Subin Siby,https://subinsb.com/varnam-easily-type-malayalam-indian-languages/,2026-12-23,identity;function;origin;history;upstream,Technical post documenting Navaneeth K.N.'s 2010 creation of Varnam and libvarnam architecture.
+software,greythr,greythr-home,primary,Greytip Software,https://www.greythr.com/,2026-12-28,identity;function;origin;status;license,"Official greytHR website covering payroll, Indian statutory compliance, leave, and core HR."
+software,greythr,greythr-play,secondary,Google Play,https://play.google.com/store/apps/details?id=com.greytip.greythr,2026-12-28,identity;function;status,Official Android app listing for greytHR Employee Self-Service portal.
 software,groww,groww-home,primary,Groww,https://groww.in/,2026-12-15,identity;function;status,"Official site for stock trading, mutual funds, ETFs, and IPO investing."
 software,groww,groww-blog,primary,Groww,https://groww.in/blog/about-groww-founders-journey-investors-and-more,2026-12-15,origin,Documents Groww's founding and product development in India.
 software,groww,techcrunch-groww,secondary,TechCrunch,https://techcrunch.com/2025/09/16/groww-backed-by-satya-nadella-set-to-become-first-indian-startup-to-go-public-after-u-s-to-india-move/,2026-12-15,origin;identity,Confirms Groww as an Indian retail brokerage firm.
@@ -296,12 +334,16 @@ software,keploy,github,primary,GitHub,https://github.com/keploy/keploy,2026-12-1
 software,keploy,citation,primary,GitHub,https://github.com/keploy/keploy/blob/main/CITATION.cff,2026-12-15,license,CITATION.cff specifies Apache License 2.0.
 software,keploy,deep-dive,secondary,Indian Startup Times,https://www.indianstartuptimes.com/startup-deep-dive/keploy-deep-dive/,2026-12-15,origin,"Documents 2021 founding by Neha Gupta and Shubham Jain, Indian entity Hybridk8s Private Limited, and Bengaluru engineering team."
 software,keploy,flipkart,secondary,Flipkart Stories,https://stories.flipkart.com/announcement/flipkart-ventures-backs-alive-and-keploy-supporting-ai-led-innovation-in-india,2026-12-15,origin,Bengaluru announcement highlighting Keploy as an Indian AI-led innovation startup.
+software,keyshade,keyshade-home,primary,Keyshade,https://keyshade.io/,2026-12-28,identity;function;status;origin,"Official Keyshade website describing real-time secret syncing, RBAC, and versioning."
+software,keyshade,keyshade-github,primary,GitHub,https://github.com/keyshade-xyz/keyshade,2026-12-28,identity;function;license;origin,Official MIT-licensed repository documenting public-key encryption (ECC) and runtime configuration sync.
 software,khatabook,home,primary,Khatabook,https://khatabook.com/,2026-12-15,identity;function;origin;status;license,Official Khatabook site listing Bengaluru headquarters and ledger features.
 software,khatabook,play,secondary,Google Play,https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook,2026-12-15,origin;identity,Google Play listing identifying Khatabook's Bengaluru developer address.
 software,kisan-sarathi,kisansarathi-home,primary,ICAR / Digital India Corporation,https://kisansarathi.in/,2026-12-15,identity;function;origin;status,"Official portal documenting 3.08 crore registered farmers and implementation by ICAR and DIC, MeitY."
 software,kisan-sarathi,pib-kisansarathi,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1,2026-12-15,status;function,June 2026 PIB release describing Kisan Sarathi's active farmer advisory operations.
 software,kisan-suvidha,kisansuvidha-home,primary,National Informatics Centre (NIC),https://kisansuvidha.gov.in/,2026-12-15,identity;function;origin;status,"Official portal stating it is an initiative of NIC, MeitY."
 software,kisan-suvidha,pib-kisansuvidha,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1847506,2026-12-15,origin;function,PIB release documenting Kisan Suvidha under the Ministry of Agriculture & Farmers Welfare.
+software,kissflow,kissflow-home,primary,Kissflow,https://kissflow.com/,2026-12-28,identity;function;origin;status;license,"Official Kissflow product site covering low-code workflows, AI builders, and enterprise governance."
+software,kissflow,kissflow-wiki,secondary,Wikipedia,https://en.wikipedia.org/wiki/OrangeScape,2026-12-28,origin;history,Documents OrangeScape/Kissflow's founding in Chennai in 2003 and launch of Kissflow in 2012.
 software,kite-gnu-linux,kite-downloads,primary,KITE (Government of Kerala),https://kite.kerala.gov.in/KITE/index.php/welcome/downloads,2026-12-23,identity;function;origin;status;ownership;upstream,"Official portal hosting KITE GNU/Linux 22.04.5-1 (Ubuntu LTS base), installation guides, and Thiruvananthapuram SPV details."
 software,kite-gnu-linux,wiki-kite,secondary,Wikipedia,https://en.wikipedia.org/wiki/KITE_Kerala,2026-12-23,identity;function;origin;status;ownership;upstream;history,"Documents IT@School FOSS transition in 2006, KITE SPV formation, and Debian/Ubuntu base."
 software,kite-gnu-linux,osfeed-kite,secondary,OpenSourceFeed,https://www.opensourcefeed.org/kite-linux-2204-and-opensource-education/,2026-12-23,identity;function;origin;status;license;upstream;history,"Article documenting the FOSS educational Linux distribution, Ubuntu LTS transition, and 125+ bundled open-source applications."
@@ -309,6 +351,8 @@ software,koo,wiki,secondary,Wikipedia,https://en.wikipedia.org/wiki/Koo_(social_
 software,koo,forbes,primary,Forbes,https://www.forbes.com/sites/siladityaray/2024/07/03/indian-x-rival-koo-shuts-down-after-failing-to-find-buyer/,2026-12-15,status;origin;history,Reports the July 2024 shutdown announcement by Koo's founders.
 software,krishi-mapper,krishimapper-home,primary,Department of Agriculture & Farmers Welfare,https://krishimapper.dac.gov.in/,2026-12-15,identity;function;origin;status,"Official portal crediting DAD/IT, Ministry of Agriculture, New Delhi."
 software,krishi-mapper,pib-krishimapper,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297646&reg=48&lang=1,2026-12-15,status;function,Aug 2026 PIB parliamentary reply confirming active use of Krishi Mapper for geo-referencing farms.
+software,krutrim-cloud,krutrim-home,primary,Krutrim,https://www.olakrutrim.com/,2026-12-28,identity;function;status;origin;license,"Official Krutrim Cloud site covering GPU/CPU compute, AI Studio, storage, and Indian-language APIs."
+software,krutrim-cloud,scaler,secondary,Scaler,https://www.scaler.com/topics/indian-llms-sarvam-krutrim-bharatgen/,2026-12-28,origin,Confirms Krutrim is an Indian AI company building sovereign AI infrastructure and models.
 software,krutrim-2,github,primary,GitHub,https://github.com/ola-krutrim/Krutrim-2-12B,2026-12-15,identity;function;status;license;weights,Official repository specifying code and weights are licensed under the custom Krutrim Community License.
 software,krutrim-2,scaler,secondary,Scaler,https://www.scaler.com/topics/indian-llms-sarvam-krutrim-bharatgen/,2026-12-15,origin;license;weights,Confirms Krutrim is an Indian AI company and Krutrim-2 uses a custom non-commercial/community license.
 software,kuku-fm,home,primary,Kuku FM,https://kukufm.com/,2026-12-15,identity;function;status;license,Official Kuku FM platform page.
@@ -341,6 +385,8 @@ software,meesho,wiki-meesho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Me
 software,meesho,bs-meesho,secondary,Business Standard,https://www.business-standard.com/companies/start-ups/meesho-co-founder-built-e-commerce-price-conscious-india-126021800847_1.html,2026-12-15,origin,Profiles Meesho's engineering in Bengaluru for low-end smartphones and regional shoppers.
 software,meghdoot,icrisat,primary,ICRISAT,https://www.icrisat.org/,2026-12-15,identity;function;origin;status;license,Official ICRISAT portal.
 software,meghdoot,pib,secondary,Press Information Bureau (Government of India),https://pib.gov.in/PressReleasePage.aspx?PRID=1581709,2026-12-15,origin;identity,Government of India launch release for Meghdoot.
+software,memoria,memoria-home,primary,Quantaracore Technologies,https://www.memorias.in/,2026-12-28,identity;function;origin;status;license,"Official Memoria homepage detailing private Circles, Events, and multilingual AI search."
+software,memoria,memoria-about,primary,Quantaracore Technologies,https://www.memorias.in/about,2026-12-28,origin;identity,About page documenting Quantaracore Technologies LLP as the DPIIT-recognized Indian startup behind Memoria.
 software,mosdac,portal,primary,SAC / ISRO,https://mosdac.gov.in/,2026-12-15,identity;function;status,"Live MOSDAC portal displaying forecasts, radar, and satellite imagery."
 software,mosdac,brochure,primary,SAC / ISRO,https://www.mosdac.gov.in/sites/default/files/docs/Brochure_SMART.pdf,2026-12-15,origin,"States MOSDAC is designed and developed by Space Applications Centre (SAC), Ahmedabad."
 software,mosdac,isro,primary,ISRO,https://www.isro.gov.in/MOSDAC.html,2026-12-15,identity;function,ISRO overview of MOSDAC satellite data products and forecasts.
@@ -351,6 +397,8 @@ software,mukta,github,primary,GitHub / Ek Type,https://github.com/EkType/Mukta,2
 software,mukta,google-fonts,secondary,Google Fonts,https://fonts.google.com/specimen/Mukta,2026-12-15,identity;origin;status,"Credits Ek Type designers (Girish Dalvi, Yashodeep Gholap, Noopur Datye, Pallavi Karambelkar, Aadarsh Rajan, Shuchita Grover)."
 software,mumbai-gullies,steam,primary,Steam,https://store.steampowered.com/app/1569890/Mumbai_Gullies/,2026-12-15,identity;function;license;origin,Steam store listing showing 'Coming soon' status and GameEon Studios as developer.
 software,mumbai-gullies,ign,secondary,IGN India,https://in.ign.com/mumbai-gullies,2026-12-15,status;origin;history,IGN India coverage documenting Mumbai development and April 2026 halt of Mumbai Gullies.
+software,mybillbook,mybillbook-home,primary,FloBiz,https://mybillbook.in/,2026-12-28,identity;function;status;license,"Official product site documenting GST invoicing, e-way bills, inventory, and WhatsApp payment reminders."
+software,mybillbook,elevation-flobiz,secondary,Elevation Capital,https://www.elevationcapital.com/portfolio/flobiz,2026-12-28,origin;identity,Confirms FloBiz is an Indian company building myBillBook for small and medium businesses.
 software,mygov,mygov-portal,primary,MyGov India,https://www.mygov.in/,2026-12-15,identity;function;status,Official portal active in Dec 2026 with NIC attribution and Android/iOS mobile apps.
 software,mygov,pib-mygov,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240506&lang=2&reg=48,2026-12-15,origin;status,"Feb 2026 PIB release citing MeitY collaboration with NIC, NeGD, and MyGov."
 software,namma-yatri,home,primary,Namma Yatri,https://nammayatri.in/,2026-12-15,identity;function;origin;status,Official Namma Yatri website.
@@ -359,6 +407,8 @@ software,ndli,ndli-home,primary,NDLI / IIT Kharagpur,https://www.ndl.gov.in/,202
 software,ndli,wiki-ndli,secondary,Wikipedia,https://en.wikipedia.org/wiki/National_Digital_Library_of_India,2026-12-23,identity;function;origin;status;ownership;history,"Independent encyclopedia article documenting the 2015 pilot, June 2018 official inauguration, and IIT Kharagpur operations."
 software,mparivahan,parivahan-home,primary,Ministry of Road Transport & Highways / NIC,https://parivahan.gov.in/,2026-12-15,identity;function,"Official Parivahan Sewa portal documenting Vahan, Sarathi, eChallan, and mParivahan."
 software,mparivahan,pib-mparivahan,secondary,Press Information Bureau (PIB),https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091508,2026-12-15,origin;status,PIB review confirming NextGen mParivahan as the mobile extension of Vahan and Sarathi on Android and iOS.
+software,oh-mynaa,ohmynaa-home,primary,Oh Mynaa,https://ohmynaa.com/,2026-12-28,identity;function;origin;status;license,Official Oh Mynaa web platform.
+software,oh-mynaa,ohmynaa-about,primary,Oh Mynaa,https://ohmynaa.com/about,2026-12-28,identity;function;origin;history,"Official About Oh Mynaa page documenting place/topic organization, 13 Indian languages, founding members, and hello@indianfriends.site."
 software,olabs,amrita,primary,Amrita Vishwa Vidyapeetham,https://www.amrita.edu/project/online-labs/,2026-12-15,identity;function;origin,Official project page describing 170+ simulations in 5 Indian languages plus English.
 software,olabs,olabs,primary,OLabs (Amrita & C-DAC Mumbai),https://www.olabs.edu.in/OlabsNextG_cdac/Simple%20pendulum/olab/html5/index7233.html,2026-12-15,origin;status,"Live HTML5 simulation crediting Amrita University, C-DAC Mumbai, and MeitY."
 software,olake,product,primary,OLake,https://olake.io/compare/what-is-airbyte/,2026-12-15,identity;function;status,Documents OLake Go as an Apache-2.0 open-source EL engine for Apache Iceberg.
@@ -377,6 +427,10 @@ software,param-1,arxiv,secondary,arXiv,https://arxiv.org/abs/2507.13390,2026-12-
 software,paytm,paytm-home,primary,Paytm,https://paytm.com/,2026-12-15,identity;function;status,"Official site for UPI payments, recharges, bill payments, and travel booking."
 software,paytm,wiki-paytm,secondary,Wikipedia,https://en.wikipedia.org/wiki/Paytm,2026-12-15,origin;identity,"Documents Paytm's headquarters in Noida, Uttar Pradesh."
 software,paytm,wiki-one97,secondary,Wikipedia,https://en.wikipedia.org/wiki/One97_Communications,2026-12-15,origin,Confirms One97 Communications launched Paytm in 2009 from Noida.
+software,peerlist,peerlist-home,primary,Peerlist,https://peerlist.io/,2026-12-28,identity;function;status;license,Official Peerlist platform homepage.
+software,peerlist,cbinsights-peerlist,secondary,CB Insights,https://www.cbinsights.com/company/peerlist,2026-12-28,origin;identity,CB Insights profile confirming Peerlist's Pune headquarters.
+software,pepul,pepul-home,primary,Pepul,https://www.pepul.com/,2026-12-28,identity;function;origin;status;license,"Official Pepul platform page detailing creator tools, community channels, and social features."
+software,pepul,pepul-play,secondary,Google Play,https://play.google.com/store/apps/details?id=com.pepul.socialnetworking,2026-12-28,identity;function;status,Official Android distribution listing for Pepul.
 software,phonepe,phonepe-home,primary,PhonePe,https://www.phonepe.com/,2026-12-15,identity;function;status,"Official site detailing UPI payments, bill recharges, lending, and merchant solutions."
 software,phonepe,wiki-phonepe,secondary,Wikipedia,https://en.wikipedia.org/wiki/PhonePe,2026-12-15,origin;identity,Documents PhonePe's founding in 2015 and headquarters in Bengaluru.
 software,phonepe,inc42-phonepe,secondary,Inc42,https://inc42.com/company/phonepe/,2026-12-15,origin,"Confirms PhonePe Limited is headquartered in Bengaluru, India."
@@ -389,6 +443,8 @@ software,pocket-fm,contact,primary,Pocket FM,https://pocketfm.com/contact-us,202
 software,pocket-fm,techcrunch,secondary,TechCrunch,https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/,2026-12-15,origin;status,Covers Pocket FM as an Indian audio storytelling platform led by CEO Rohan Nayak.
 software,practo,practo-leadership,primary,Practo,https://www.practo.com/company/leadership,2026-12-15,identity;function;origin,"Official leadership page detailing Practo's founding in 2008 and products (Practo Consult, Practo Prime)."
 software,practo,practo-story,secondary,FoundersFeed,https://foundersfeed.in/shashank-nd-practo-founder-story/,2026-12-15,origin;status,Nov 2026 profile documenting Practo's Bengaluru origin and ongoing active operations.
+software,pratilipi,pratilipi-home,primary,Pratilipi,https://www.pratilipi.com/,2026-12-28,identity;function;status;license,Official Pratilipi website for reading and publishing stories across Indian languages.
+software,pratilipi,wiki-pratilipi,secondary,Wikipedia,https://en.wikipedia.org/wiki/Pratilipi,2026-12-28,origin;function;identity,"Confirms Bengaluru headquarters and support for 12 languages including Hindi, English, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia, and Urdu."
 software,primeos,primebook-blog,primary,Primebook,https://www.primebook.in/blog/chromeos-vs-primeos-whats-the-difference,2026-12-15,identity;function;status,"Details PrimeOS's multi-window desktop interface, PrimeLinux, PrimeOffice, and PrimeAGNT."
 software,primeos,sourceforge,secondary,SourceForge,https://sourceforge.net/projects/primeos/,2026-12-15,origin;license;status,Notes legacy free builds ended in July 2022 as active development moved exclusively to Primebook laptops.
 software,pysph,pysph-github,primary,GitHub (pypr),https://github.com/pypr/pysph,2026-12-23,identity;function;origin;status;history,Official repository confirming Python/Cython SPH simulation framework and IIT Bombay aerospace credits.
@@ -415,6 +471,10 @@ software,sarvam-30b,news,secondary,Gadgets Now,https://gadgetsnow.indiatimes.com
 software,sarvam-1,sarvam-1-blog,primary,Sarvam AI,https://www.sarvam.ai/blogs/sarvam-1,2026-12-23,identity;function;origin;ownership;history,"Release post detailing Sarvam-2T corpus, 68k Indic tokenizer, Yotta Shakti training, and Bengaluru engineering team."
 software,sarvam-1,hf-card,primary,Hugging Face,https://huggingface.co/sarvamai/sarvam-1,2026-12-23,identity;function;license;weights;status,"Official model card confirming publicly downloadable BF16 weights, 10 Indian languages, and Sarvam non-commercial license."
 software,sarvam-1,indian-express,secondary,The Indian Express,https://indianexpress.com/article/technology/artificial-intelligence/what-is-sarvam-1-a-new-ai-model-optimised-for-10-indian-languages-9638492/,2026-12-23,identity;function;origin;status;history,Independent report corroborating Bengaluru-based Sarvam AI's launch of the 2B Indic language model.
+software,scikiq,scikiq-home,primary,SCIKIQ,https://scikiq.com/,2026-12-28,identity;function;origin;status;license,"Official SCIKIQ platform site covering data lakehouse, data fabric, governance, and AI readiness."
+software,scikiq,indiaai,secondary,IndiaAI,https://indiaai.gov.in/,2026-12-28,origin;identity,IndiaAI ecosystem portal listing SCIKIQ among Indian enterprise AI data platforms.
+software,scrut-automation,scrut-home,primary,Scrut Automation,https://www.scrut.io/,2026-12-28,identity;function;status;license,Official Scrut Automation product site covering continuous control monitoring and GRC workflows.
+software,scrut-automation,scrut-about,primary,Scrut Automation,https://www.scrut.io/company/about-us,2026-12-28,origin;identity,Official company story page detailing Scrut Automation's founding team and mission.
 software,seqrite,product,primary,Seqrite,https://www.seqrite.com/,2026-12-15,identity;function;status,"Official site details XDR, ZTNA, EPP, EDR, MDM, DLP, and SIA AI security analyst."
 software,seqrite,about,primary,Seqrite,https://www.seqrite.com/about/,2026-12-15,origin;identity,Identifies Seqrite as the enterprise arm of Quick Heal Technologies Limited.
 software,seqrite,wikipedia,secondary,Wikipedia,https://en.wikipedia.org/wiki/Quick_Heal,2026-12-15,origin,Confirms Pune headquarters of parent company Quick Heal Technologies Limited.
@@ -432,6 +492,8 @@ software,son-of-thanjai,studio,primary,Ayelet Studio,https://ayelet.studio/,2026
 software,son-of-thanjai,steam,secondary,Steam,https://store.steampowered.com/app/2879790/Son_of_Thanjai/,2026-12-15,status;license;origin,Steam store listing showing 'Coming soon' status and Ayelet Studio as developer.
 software,spoken-tutorial,github,primary,GitHub,https://github.com/Spoken-tutorial/spoken-website,2026-12-15,identity;license;status,Django web platform repository licensed under GPL-3.0.
 software,spoken-tutorial,process,primary,"Spoken Tutorial, IIT Bombay",https://process.spoken-tutorial.org/index.php/Software-Training,2026-12-15,origin;function;status,Official IIT Bombay Spoken Tutorial training portal documenting 75+ courses and 5.8M+ learners.
+software,sprinto,sprinto-home,primary,Sprinto,https://sprinto.com/,2026-12-28,identity;function;status;license,Official Sprinto website describing automated compliance workflows and continuous control monitoring.
+software,sprinto,elevation-sprinto,secondary,Elevation Capital,https://www.elevationcapital.com/portfolio/sprinto,2026-12-28,origin;identity,Investor portfolio page confirming Sprinto as an Indian compliance automation company.
 software,sunbird,home,primary,Sunbird (EkStep Foundation),https://www.sunbird.org/,2026-12-15,identity;function;origin;status,Official Sunbird documentation detailing modular building blocks and EkStep stewardship.
 software,sunbird,repo,secondary,GitHub (project-sunbird),https://github.com/project-sunbird,2026-12-15,license;origin,GitHub organization hosting MIT-licensed Sunbird repositories.
 software,swarachakra,idc,primary,"IDC, IIT Bombay",https://www.idc.iitb.ac.in/,2026-12-15,identity;origin,Official IDC School of Design portal at IIT Bombay.
@@ -441,6 +503,8 @@ software,swayam,wiki,secondary,Wikipedia,https://en.wikipedia.org/wiki/SWAYAM,20
 software,tallyprime,tally-home,primary,Tally Solutions,https://tallysolutions.com/,2026-12-15,identity;function;status;license,"Official product site describing TallyPrime subscription plans, billing, inventory, and GST features."
 software,tallyprime,wiki-tally,secondary,Wikipedia,https://en.wikipedia.org/wiki/Tally_Solutions,2026-12-15,origin;identity,Documents Tally Solutions as headquartered in Bangalore and launching TallyPrime in 2020.
 software,tallyprime,et-tally,secondary,The Economic Times,https://economictimes.indiatimes.com/topic/tally-solutions,2026-12-15,origin,Identifies Tally Solutions as Bengaluru-based provider of TallyPrime.
+software,techproductindia,tpi-home,primary,TechProductIndia,https://techproductindia.com/,2026-12-28,identity;function;origin;status;license,Official TechProductIndia homepage showcasing Indian software products.
+software,techproductindia,tpi-about,primary,TechProductIndia,https://techproductindia.com/about,2026-12-28,origin;identity,About page detailing TechProductIndia's mission and builder Desisle LLP.
 software,testsigma,github,primary,GitHub,https://github.com/testsigmahq/testsigma,2026-12-15,identity;function;status;origin;license,Official repository states Apache License 2.0 and notes engineering teams in Bangalore and Chennai.
 software,testsigma,license,primary,GitHub,https://github.com/testsigmahq/testsigma/blob/dev/LICENSE,2026-12-15,license,Repository LICENSE file confirms Apache License 2.0.
 software,testsigma,astaqc,secondary,AstaQC,https://www.astaqc.com/software-testing-blog/top-qa-outsourcing-companies-india-2026,2026-12-15,origin;function,Describes Testsigma as an AI-powered test automation platform built in Bangalore.
@@ -459,6 +523,8 @@ software,vedas,portal,primary,SAC / ISRO,https://vedas.sac.gov.in/,2026-12-15,id
 software,vedas,isro,primary,ISRO,https://www.isro.gov.in/VedasServices.html,2026-12-15,function;status,ISRO services page documenting free public access to VEDAS thematic applications.
 software,virtual-labs,site,primary,Virtual Labs (Ministry of Education),https://www.vlab.co.in/,2026-12-15,identity;function;origin;status,Official Virtual Labs portal.
 software,virtual-labs,faq,primary,Virtual Labs (Ministry of Education),https://www.vlab.co.in/faq,2026-12-15,function;status,Confirms free 24x7 web access to simulation-based engineering and science labs.
+software,vwo,wingify-home,primary,Wingify,https://wingify.com/,2026-12-28,identity;function;status;license,Official VWO / Wingify product homepage covering experimentation and conversion optimization.
+software,vwo,wingify-about,primary,Wingify,https://wingify.com/company/about-us/,2026-12-28,origin;history,Company history documenting Wingify's founding in New Delhi.
 software,vyapar,vyapar-home,primary,Simply Vyapar Apps,https://vyaparapp.in/,2026-12-15,identity;function;status;license,"Official product site describing GST billing, inventory, and mobile/desktop apps."
 software,vyapar,vyapar-contact,primary,Simply Vyapar Apps,https://vyaparapp.in/contact-us,2026-12-15,origin,Lists Bengaluru headquarters and Indian language support.
 software,vyapar,inc42-vyapar,secondary,Inc42,https://inc42.com/company/vyapar-app/,2026-12-15,origin;identity,"Confirms Simply Vyapar Apps Private Limited is headquartered in Bengaluru, Karnataka."
@@ -474,6 +540,8 @@ software,zerodha-kite,et-kite,secondary,The Economic Times,https://m.economictim
 software,zoho-books,zoho-books-home,primary,Zoho Corporation,https://www.zoho.com/in/books/,2026-12-15,identity;function;status;license,"Official product page detailing GST accounting, e-invoicing, and subscription pricing."
 software,zoho-books,zoho-aboutus,primary,Zoho Corporation,https://www.zoho.com/aboutus.html,2026-12-15,identity,Credits Zoho Corporation for developing Zoho Books.
 software,zoho-books,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Zoho_Corporation,2026-12-15,origin,"Documents Zoho Corporation's headquarters and primary engineering base in Chennai, Tamil Nadu."
+software,zoho-campaigns,zoho-campaigns-home,primary,Zoho Corporation,https://www.zoho.com/campaigns/,2026-12-28,identity;function;status;license,"Official Zoho Campaigns product page covering email, SMS, and workflow automation."
+software,zoho-campaigns,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Zoho_Corporation,2026-12-28,origin,Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots.
 software,zoho-cliq,product,primary,Zoho Corporation,https://www.zoho.com/cliq/,2026-12-15,identity;function;status,"Official Zoho Cliq product page detailing team communication, automation, and AI features."
 software,zoho-cliq,indiatoday,secondary,India Today,https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30,2026-12-15,origin,Attributes development of all Zoho products to India with global HQ in Chennai.
 software,zoho-cliq,precisiontech,secondary,PrecisionTech,https://precisiontech.in/software/zoho/zoho-cliq/zoho-cliq-in-chennai/,2026-12-15,origin;function,"States Zoho Cliq is a team chat and collaboration platform built by Zoho Corporation (Chennai, India)."
@@ -483,11 +551,15 @@ software,zoho-commerce,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wi
 software,zoho-crm,zoho-crm-home,primary,Zoho Corporation,https://www.zoho.com/en-in/crm/,2026-12-15,identity;function;status,Official Zoho CRM product page.
 software,zoho-crm,zoho-crm-pricing,primary,Zoho Corporation,https://www.zoho.com/crm/zohocrm-pricing.html,2026-12-15,license;function,Documents proprietary SaaS plans and free tier.
 software,zoho-crm,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Zoho_Corporation,2026-12-15,origin,Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots.
+software,zoho-desk,zoho-desk-home,primary,Zoho Corporation,https://www.zoho.com/en-in/desk/,2026-12-28,identity;function;status;license,Official Zoho Desk product page covering omnichannel ticketing and customer support workflows.
+software,zoho-desk,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Zoho_Corporation,2026-12-28,origin,Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots.
 software,zoho-mail,product,primary,Zoho Corporation,https://www.zoho.com/mail/,2026-12-15,identity;function;status,Official Zoho Mail page describing business email hosting.
 software,zoho-mail,whatsnew,primary,Zoho Corporation,https://www.zoho.com/workplace/whats-new.html,2026-12-15,status;function,Zoho Workplace release notes documenting active Zoho Mail updates.
 software,zoho-mail,indiatoday,secondary,India Today,https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30,2026-12-15,origin,Confirms all Zoho products are developed in India with global HQ in Chennai.
 software,zoho-notebook,product,primary,Zoho Corporation,https://www.zoho.com/notebook/,2026-12-15,identity;function;status,Official Zoho Notebook page describing card-based note-taking and cross-platform sync.
 software,zoho-notebook,indiatoday,secondary,India Today,https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30,2026-12-15,origin,Confirms all Zoho products are developed in India with global HQ in Chennai.
+software,zoho-people,zoho-people-home,primary,Zoho Corporation,https://www.zoho.com/people/,2026-12-28,identity;function;status;license,Official Zoho People HRMS product page.
+software,zoho-people,wiki-zoho,secondary,Wikipedia,https://en.wikipedia.org/wiki/Zoho_Corporation,2026-12-28,origin,Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots.
 software,zoho-sheet,product,primary,Zoho Corporation,https://www.zoho.com/sheet/,2026-12-15,identity;function;status,"Official Zoho Sheet page detailing collaboration, pivot tables, and Windows/macOS/Android/iOS/CLI support."
 software,zoho-sheet,indiatoday,secondary,India Today,https://www.indiatoday.in/business/story/zoho-made-in-india-founder-sridhar-vembu-arattai-free-of-cost-whatsapp-competition-2795665-2025-09-30,2026-12-15,origin,Confirms all Zoho products are developed in India with global HQ in Chennai.
 software,zoho-workdrive,product,primary,Zoho Corporation,https://www.zoho.com/workdrive/,2026-12-15,identity;function;status,Official Zoho WorkDrive page describing team file storage and collaboration.

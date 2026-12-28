@@ -1,0 +1,77 @@
+{
+  "id": "keyshade",
+  "name": "Keyshade",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://keyshade.io/",
+  "summary": "Open-source secret and configuration management platform with public-key encryption, real-time syncing, RBAC, and versioning.",
+  "builder_ids": [
+    "keyshade"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "foss",
+    "self-hostable",
+    "cli",
+    "developer-platform"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created and maintained by an India-based core team led by Rajdip Bhatta with active participation in FOSS United programs.",
+    "source_ids": [
+      "keyshade-github",
+      "keyshade-home"
+    ]
+  },
+  "access": {
+    "code": "open-source",
+    "weights": "not-applicable",
+    "license": "MIT",
+    "source_ids": [
+      "keyshade-github"
+    ]
+  },
+  "platforms": [
+    "web",
+    "cli",
+    "api",
+    "cross-platform"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": "https://github.com/keyshade-xyz/keyshade",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "keyshade-home",
+      "url": "https://keyshade.io/",
+      "publisher": "Keyshade",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin"
+      ],
+      "note": "Official Keyshade website describing real-time secret syncing, RBAC, and versioning."
+    },
+    {
+      "id": "keyshade-github",
+      "url": "https://github.com/keyshade-xyz/keyshade",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "license",
+        "origin"
+      ],
+      "note": "Official MIT-licensed repository documenting public-key encryption (ECC) and runtime configuration sync."
+    }
+  ]
+}

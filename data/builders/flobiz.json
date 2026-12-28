@@ -1,0 +1,37 @@
+{
+  "id": "flobiz",
+  "name": "FloBiz",
+  "kind": "company",
+  "aliases": [
+    "Valorem Stack Private Limited"
+  ],
+  "homepage": "https://mybillbook.in/",
+  "summary": "Bengaluru-headquartered software company founded in 2019 building myBillBook for Indian SMB GST billing and accounting.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "mybillbook-home",
+      "url": "https://mybillbook.in/",
+      "publisher": "FloBiz",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official myBillBook product website."
+    },
+    {
+      "id": "elevation-flobiz",
+      "url": "https://www.elevationcapital.com/portfolio/flobiz",
+      "publisher": "Elevation Capital",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Investor portfolio page documenting FloBiz and its myBillBook platform for Indian SMBs."
+    }
+  ]
+}

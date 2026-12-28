@@ -1,0 +1,26 @@
+{
+  "id": "scrut-automation",
+  "name": "Scrut Automation",
+  "kind": "company",
+  "aliases": [
+    "Scrut"
+  ],
+  "homepage": "https://www.scrut.io/",
+  "summary": "Compliance automation and GRC software company founded in 2021 with core operations and engineering in Bengaluru.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "scrut-about",
+      "url": "https://www.scrut.io/company/about-us",
+      "publisher": "Scrut Automation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Scrut Automation company about page."
+    }
+  ]
+}

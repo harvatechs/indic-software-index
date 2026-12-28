@@ -1,0 +1,30 @@
+{
+  "id": "oh-mynaa",
+  "name": "Oh Mynaa",
+  "kind": "independent",
+  "aliases": [
+    "OhMynaa",
+    "IndianFriends"
+  ],
+  "homepage": "https://ohmynaa.com/",
+  "summary": "Independent team behind Oh Mynaa (formerly IndianFriends), a multilingual microblogging and community platform for Indians globally.",
+  "previous_names": [
+    "IndianFriends"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "ohmynaa-about",
+      "url": "https://ohmynaa.com/about",
+      "publisher": "Oh Mynaa",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin",
+        "history"
+      ],
+      "note": "Official About Oh Mynaa page detailing the platform, 13 languages, and contact hello@indianfriends.site."
+    }
+  ]
+}

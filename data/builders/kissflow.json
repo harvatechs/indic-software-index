@@ -1,0 +1,29 @@
+{
+  "id": "kissflow",
+  "name": "Kissflow",
+  "kind": "company",
+  "aliases": [
+    "OrangeScape Technologies"
+  ],
+  "homepage": "https://kissflow.com/",
+  "summary": "Chennai-headquartered SaaS company founded in 2003 by Suresh Sambandam building low-code workflow and enterprise operations software.",
+  "location": "Chennai, Tamil Nadu",
+  "previous_names": [
+    "OrangeScape Technologies"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "kissflow-home",
+      "url": "https://kissflow.com/",
+      "publisher": "Kissflow",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Kissflow website."
+    }
+  ]
+}

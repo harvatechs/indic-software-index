@@ -1,0 +1,75 @@
+{
+  "id": "cashfree-payments",
+  "name": "Cashfree Payments",
+  "aliases": [
+    "Cashfree"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.cashfree.com/",
+  "summary": "Payment gateway, automated payouts, subscription billing, and API banking infrastructure for Indian and global businesses.",
+  "builder_ids": [
+    "cashfree-payments"
+  ],
+  "category": "finance",
+  "tags": [
+    "payment-gateway",
+    "payouts",
+    "payments",
+    "finance",
+    "upi"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2015 in Bengaluru by Akash Sinha and Reeju Datta.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "yc-cashfree"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2015,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "cashfree-home",
+      "url": "https://www.cashfree.com/",
+      "publisher": "Cashfree Payments",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Cashfree Payments website covering payment gateway, payouts, and subscriptions."
+    },
+    {
+      "id": "yc-cashfree",
+      "url": "https://www.ycombinator.com/companies/cashfree-payments",
+      "publisher": "Y Combinator",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "function",
+        "identity"
+      ],
+      "note": "Y Combinator profile confirming Bengaluru origin and digital payments focus."
+    }
+  ]
+}

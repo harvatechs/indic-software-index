@@ -1,0 +1,26 @@
+{
+  "id": "quantaracore-technologies",
+  "name": "Quantaracore Technologies",
+  "kind": "company",
+  "aliases": [
+    "Quantaracore Technologies LLP"
+  ],
+  "homepage": "https://www.memorias.in/",
+  "summary": "Indian technology product company headquartered in Maharashtra building the Memoria social memory app.",
+  "location": "Maharashtra",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "memoria-about",
+      "url": "https://www.memorias.in/about",
+      "publisher": "Quantaracore Technologies",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Memoria about page identifying Quantaracore Technologies LLP as the India-based developer."
+    }
+  ]
+}

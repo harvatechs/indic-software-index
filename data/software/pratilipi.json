@@ -1,0 +1,81 @@
+{
+  "id": "pratilipi",
+  "name": "Pratilipi",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.pratilipi.com/",
+  "summary": "Digital storytelling and self-publishing platform for stories, poems, novels, comics, and audio series across 12 Indian languages.",
+  "builder_ids": [
+    "pratilipi"
+  ],
+  "category": "media-creative",
+  "tags": [
+    "storytelling",
+    "indic-languages",
+    "audio",
+    "social-media"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in India and headquartered in Bengaluru, supporting reading and writing across 12 languages.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "wiki-pratilipi"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "hi",
+    "en",
+    "bn",
+    "mr",
+    "gu",
+    "ta",
+    "te",
+    "kn",
+    "ml",
+    "pa",
+    "or",
+    "ur"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "pratilipi-home",
+      "url": "https://www.pratilipi.com/",
+      "publisher": "Pratilipi",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Pratilipi website for reading and publishing stories across Indian languages."
+    },
+    {
+      "id": "wiki-pratilipi",
+      "url": "https://en.wikipedia.org/wiki/Pratilipi",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "function",
+        "identity"
+      ],
+      "note": "Confirms Bengaluru headquarters and support for 12 languages including Hindi, English, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia, and Urdu."
+    }
+  ]
+}

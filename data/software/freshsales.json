@@ -1,0 +1,71 @@
+{
+  "id": "freshsales",
+  "name": "Freshsales",
+  "aliases": [
+    "Freshworks CRM"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.freshworks.com/crm/sales/",
+  "summary": "Cloud sales CRM for lead management, deal pipelines, workflow automation, and omnichannel customer outreach.",
+  "builder_ids": [
+    "freshworks"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "crm",
+    "sales",
+    "automation",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Freshworks, founded in Chennai in 2010.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "wiki-freshworks"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "freshsales-home",
+      "url": "https://www.freshworks.com/crm/sales/",
+      "publisher": "Freshworks",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Freshsales product page detailing sales CRM and pipeline management."
+    },
+    {
+      "id": "wiki-freshworks",
+      "url": "https://en.wikipedia.org/wiki/Freshworks",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Confirms Freshworks was founded in 2010 in Chennai, India."
+    }
+  ]
+}

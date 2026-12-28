@@ -1,0 +1,26 @@
+{
+  "id": "wingify",
+  "name": "Wingify",
+  "kind": "company",
+  "aliases": [
+    "Wingify Software"
+  ],
+  "homepage": "https://wingify.com/",
+  "summary": "Software company founded in 2009 and headquartered in New Delhi, building the VWO digital experimentation platform.",
+  "location": "New Delhi, Delhi",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "wingify-about",
+      "url": "https://wingify.com/company/about-us/",
+      "publisher": "Wingify",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Wingify company page detailing its founding and New Delhi headquarters."
+    }
+  ]
+}

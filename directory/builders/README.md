@@ -91,6 +91,16 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Mappls](../details/mappls.md)
 
+### Cashfree Payments
+
+- **ID**: `cashfree-payments`
+- **Homepage**: [https://www.cashfree.com/](https://www.cashfree.com/)
+- **Summary**: Bengaluru-headquartered payment gateway, payouts, and API banking company founded in 2015.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Cashfree
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Cashfree Payments](../details/cashfree-payments.md)
+
 ### Chalo Mobility Private Limited
 
 - **ID**: `chalo-mobility`
@@ -109,6 +119,26 @@
 - **Aliases**: MayaData
 - **Last reviewed**: `2026-12-23`
 - **Software**: [LitmusChaos](../details/litmuschaos.md)
+
+### Chargebee
+
+- **ID**: `chargebee`
+- **Homepage**: [https://www.chargebee.com/](https://www.chargebee.com/)
+- **Summary**: Subscription billing and revenue management SaaS company founded in Chennai in 2011.
+- **Location**: Chennai, Tamil Nadu
+- **Aliases**: Chargebee Inc.
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Chargebee](../details/chargebee.md)
+
+### Clear
+
+- **ID**: `clear`
+- **Homepage**: [https://www.clear.in/](https://www.clear.in/)
+- **Summary**: Bengaluru-based fintech software company founded in 2011 building GST compliance, e-invoicing, and tax filing platforms.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: ClearTax, Defmacro Software Private Limited
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Clear](../details/clear.md)
 
 ### CloudSEK
 
@@ -144,6 +174,15 @@
 - **Aliases**: Datazip Solutions India Private Limited
 - **Last reviewed**: `2026-12-15`
 - **Software**: [OLake](../details/olake.md)
+
+### Desisle
+
+- **ID**: `desisle`
+- **Homepage**: [https://techproductindia.com/](https://techproductindia.com/)
+- **Summary**: Indian product studio behind TechProductIndia, a discovery and launch platform for Indian software and SaaS.
+- **Aliases**: Desisle LLP
+- **Last reviewed**: `2026-12-28`
+- **Software**: [TechProductIndia](../details/techproductindia.md)
 
 ### Devtron
 
@@ -209,6 +248,16 @@
 - **Last reviewed**: `2026-12-23`
 - **Software**: [Exotel](../details/exotel.md)
 
+### FloBiz
+
+- **ID**: `flobiz`
+- **Homepage**: [https://mybillbook.in/](https://mybillbook.in/)
+- **Summary**: Bengaluru-headquartered software company founded in 2019 building myBillBook for Indian SMB GST billing and accounting.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Valorem Stack Private Limited
+- **Last reviewed**: `2026-12-28`
+- **Software**: [myBillBook](../details/mybillbook.md)
+
 ### Flock
 
 - **ID**: `flock`
@@ -243,7 +292,7 @@
 - **Summary**: Cloud SaaS company founded in Chennai building customer service, IT service, and CRM software.
 - **Aliases**: Freshworks Inc., Freshdesk
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Freshdesk](../details/freshdesk.md)
+- **Software**: [Freshdesk](../details/freshdesk.md), [Freshsales](../details/freshsales.md)
 
 ### GameEon Studios
 
@@ -263,6 +312,15 @@
 - **Aliases**: Gametion
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Ludo King](../details/ludo-king.md)
+
+### Greytip Software
+
+- **ID**: `greytip-software`
+- **Homepage**: [https://www.greythr.com/](https://www.greythr.com/)
+- **Summary**: Bengaluru-headquartered HR software company founded in 1994 developing the greytHR HRMS and payroll platform.
+- **Location**: Bengaluru, Karnataka
+- **Last reviewed**: `2026-12-28`
+- **Software**: [greytHR](../details/greythr.md)
 
 ### Groww
 
@@ -363,6 +421,16 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Khatabook](../details/khatabook.md)
 
+### Kissflow
+
+- **ID**: `kissflow`
+- **Homepage**: [https://kissflow.com/](https://kissflow.com/)
+- **Summary**: Chennai-headquartered SaaS company founded in 2003 by Suresh Sambandam building low-code workflow and enterprise operations software.
+- **Location**: Chennai, Tamil Nadu
+- **Aliases**: OrangeScape Technologies
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Kissflow](../details/kissflow.md)
+
 ### Krutrim AI Labs
 
 - **ID**: `krutrim`
@@ -370,7 +438,7 @@
 - **Summary**: AI research lab and company of the Ola group building Indic language, speech, and vision models.
 - **Aliases**: Krutrim, Ola Krutrim
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Krutrim-2](../details/krutrim-2.md)
+- **Software**: [Krutrim Cloud](../details/krutrim-cloud.md), [Krutrim-2](../details/krutrim-2.md)
 
 ### Kuku FM
 
@@ -452,6 +520,24 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Kaagaz](../details/kaagaz.md)
 
+### Peerlist
+
+- **ID**: `peerlist`
+- **Homepage**: [https://peerlist.io/](https://peerlist.io/)
+- **Summary**: Pune-headquartered company building a proof-of-work professional network and product launchpad for developers and designers.
+- **Location**: Pune, Maharashtra
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Peerlist](../details/peerlist.md)
+
+### Pepul
+
+- **ID**: `pepul`
+- **Homepage**: [https://www.pepul.com/](https://www.pepul.com/)
+- **Summary**: Chennai-based social media and community networking startup founded in 2020 by Suresh Kumar Gunasekaran.
+- **Location**: Chennai, Tamil Nadu
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Pepul](../details/pepul.md)
+
 ### PhonePe
 
 - **ID**: `phonepe`
@@ -487,6 +573,26 @@
 - **Aliases**: Practo
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Practo](../details/practo.md)
+
+### Pratilipi
+
+- **ID**: `pratilipi`
+- **Homepage**: [https://www.pratilipi.com/](https://www.pratilipi.com/)
+- **Summary**: Bengaluru-headquartered digital storytelling and self-publishing company supporting 12 Indian languages.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Nasadiya Technologies
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Pratilipi](../details/pratilipi.md)
+
+### Quantaracore Technologies
+
+- **ID**: `quantaracore-technologies`
+- **Homepage**: [https://www.memorias.in/](https://www.memorias.in/)
+- **Summary**: Indian technology product company headquartered in Maharashtra building the Memoria social memory app.
+- **Location**: Maharashtra
+- **Aliases**: Quantaracore Technologies LLP
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Memoria](../details/memoria.md)
 
 ### Quick Heal Technologies
 
@@ -525,6 +631,25 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Sarvam 105B](../details/sarvam-105b.md), [Sarvam 30B](../details/sarvam-30b.md), [Sarvam-1](../details/sarvam-1.md)
 
+### SCIKIQ
+
+- **ID**: `scikiq`
+- **Homepage**: [https://scikiq.com/](https://scikiq.com/)
+- **Summary**: Gurugram-based enterprise AI and data platform company building a no-code data lakehouse and governance hub.
+- **Location**: Gurugram, Haryana
+- **Last reviewed**: `2026-12-28`
+- **Software**: [SCIKIQ](../details/scikiq.md)
+
+### Scrut Automation
+
+- **ID**: `scrut-automation`
+- **Homepage**: [https://www.scrut.io/](https://www.scrut.io/)
+- **Summary**: Compliance automation and GRC software company founded in 2021 with core operations and engineering in Bengaluru.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Scrut
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Scrut Automation](../details/scrut-automation.md)
+
 ### Shiprocket
 
 - **ID**: `shiprocket`
@@ -560,6 +685,25 @@
 - **Aliases**: Vyapar, Simply Vyapar Apps Pvt. Ltd.
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Vyapar](../details/vyapar.md)
+
+### Sprinto
+
+- **ID**: `sprinto`
+- **Homepage**: [https://sprinto.com/](https://sprinto.com/)
+- **Summary**: Bengaluru-based security and compliance automation company founded in 2020.
+- **Location**: Bengaluru, Karnataka
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Sprinto](../details/sprinto.md)
+
+### Sumeru Software Solutions
+
+- **ID**: `sumeru-software-solutions`
+- **Homepage**: [https://sumeru.com/](https://sumeru.com/)
+- **Summary**: Bengaluru-headquartered IT and software engineering company founded in 2000 that developed the Elyments app.
+- **Location**: Bengaluru, Karnataka
+- **Aliases**: Sumeru
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Elyments](../details/elyments.md)
 
 ### SuperGaming
 
@@ -603,6 +747,16 @@
 - **Last reviewed**: `2026-12-15`
 - **Software**: [ToolJet](../details/tooljet.md)
 
+### Wingify
+
+- **ID**: `wingify`
+- **Homepage**: [https://wingify.com/](https://wingify.com/)
+- **Summary**: Software company founded in 2009 and headquartered in New Delhi, building the VWO digital experimentation platform.
+- **Location**: New Delhi, Delhi
+- **Aliases**: Wingify Software
+- **Last reviewed**: `2026-12-28`
+- **Software**: [VWO](../details/vwo.md)
+
 ### Zerodha
 
 - **ID**: `zerodha`
@@ -620,7 +774,7 @@
 - **Location**: Chennai, Tamil Nadu
 - **Aliases**: Zoho Corporation
 - **Last reviewed**: `2026-12-15`
-- **Software**: [Arattai](../details/arattai.md), [Zoho Books](../details/zoho-books.md), [Zoho Cliq](../details/zoho-cliq.md), [Zoho Commerce](../details/zoho-commerce.md), [Zoho CRM](../details/zoho-crm.md), [Zoho Mail](../details/zoho-mail.md), [Zoho Notebook](../details/zoho-notebook.md), [Zoho Sheet](../details/zoho-sheet.md), [Zoho WorkDrive](../details/zoho-workdrive.md), [Zoho Writer](../details/zoho-writer.md)
+- **Software**: [Arattai](../details/arattai.md), [Zoho Books](../details/zoho-books.md), [Zoho Campaigns](../details/zoho-campaigns.md), [Zoho Cliq](../details/zoho-cliq.md), [Zoho Commerce](../details/zoho-commerce.md), [Zoho CRM](../details/zoho-crm.md), [Zoho Desk](../details/zoho-desk.md), [Zoho Mail](../details/zoho-mail.md), [Zoho Notebook](../details/zoho-notebook.md), [Zoho People](../details/zoho-people.md), [Zoho Sheet](../details/zoho-sheet.md), [Zoho WorkDrive](../details/zoho-workdrive.md), [Zoho Writer](../details/zoho-writer.md)
 
 ## Independent Makers
 
@@ -653,6 +807,15 @@
 - **Aliases**: knadh
 - **Last reviewed**: `2026-12-23`
 - **Software**: [listmonk](../details/listmonk.md)
+
+### Oh Mynaa
+
+- **ID**: `oh-mynaa`
+- **Homepage**: [https://ohmynaa.com/](https://ohmynaa.com/)
+- **Summary**: Independent team behind Oh Mynaa (formerly IndianFriends), a multilingual microblogging and community platform for Indians globally.
+- **Aliases**: OhMynaa, IndianFriends
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Oh Mynaa](../details/oh-mynaa.md)
 
 ### Vinod Rajan
 
@@ -797,6 +960,15 @@
 - **Aliases**: Garuda Linux
 - **Last reviewed**: `2026-12-15`
 - **Software**: [Garuda Linux](../details/garuda-linux.md)
+
+### Keyshade
+
+- **ID**: `keyshade`
+- **Homepage**: [https://keyshade.io/](https://keyshade.io/)
+- **Summary**: Open-source project and team led by Rajdip Bhatta building real-time secret and configuration management software.
+- **Aliases**: keyshade-xyz
+- **Last reviewed**: `2026-12-28`
+- **Software**: [Keyshade](../details/keyshade.md)
 
 ### Namma Yatri
 

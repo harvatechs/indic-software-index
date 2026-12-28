@@ -1,0 +1,37 @@
+{
+  "id": "keyshade",
+  "name": "Keyshade",
+  "kind": "community",
+  "aliases": [
+    "keyshade-xyz"
+  ],
+  "homepage": "https://keyshade.io/",
+  "summary": "Open-source project and team led by Rajdip Bhatta building real-time secret and configuration management software.",
+  "repository": "https://github.com/keyshade-xyz/keyshade",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "keyshade-home",
+      "url": "https://keyshade.io/",
+      "publisher": "Keyshade",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Keyshade website."
+    },
+    {
+      "id": "keyshade-github",
+      "url": "https://github.com/keyshade-xyz/keyshade",
+      "publisher": "GitHub",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Keyshade GitHub repository."
+    }
+  ]
+}

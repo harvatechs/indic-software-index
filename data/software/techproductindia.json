@@ -1,0 +1,66 @@
+{
+  "id": "techproductindia",
+  "name": "TechProductIndia",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://techproductindia.com/",
+  "summary": "Product discovery directory and launchpad built for showcasing Indian-made SaaS, mobile apps, and AI tools.",
+  "builder_ids": [
+    "desisle"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "saas",
+    "developer-platform"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built in India by Desisle LLP (Ishtiaq Shaheer) for Indian software founders and indie builders.",
+    "source_ids": [
+      "tpi-about",
+      "tpi-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "tpi-home",
+      "url": "https://techproductindia.com/",
+      "publisher": "TechProductIndia",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official TechProductIndia homepage showcasing Indian software products."
+    },
+    {
+      "id": "tpi-about",
+      "url": "https://techproductindia.com/about",
+      "publisher": "TechProductIndia",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "About page detailing TechProductIndia's mission and builder Desisle LLP."
+    }
+  ]
+}

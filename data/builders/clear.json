@@ -1,0 +1,41 @@
+{
+  "id": "clear",
+  "name": "Clear",
+  "kind": "company",
+  "aliases": [
+    "ClearTax",
+    "Defmacro Software Private Limited"
+  ],
+  "homepage": "https://www.clear.in/",
+  "summary": "Bengaluru-based fintech software company founded in 2011 building GST compliance, e-invoicing, and tax filing platforms.",
+  "location": "Bengaluru, Karnataka",
+  "previous_names": [
+    "ClearTax"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "clear-home",
+      "url": "https://www.clear.in/",
+      "publisher": "Clear",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Clear platform homepage."
+    },
+    {
+      "id": "yc-cleartax",
+      "url": "https://www.ycombinator.com/companies/cleartax",
+      "publisher": "Y Combinator",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Y Combinator company profile confirming Clear (ClearTax) is headquartered in Bengaluru, India."
+    }
+  ]
+}

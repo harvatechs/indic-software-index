@@ -1,0 +1,70 @@
+{
+  "id": "chargebee",
+  "name": "Chargebee",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://www.chargebee.com/",
+  "summary": "Subscription billing, recurring invoicing, usage-based metering, dunning, and revenue recognition platform for SaaS businesses.",
+  "builder_ids": [
+    "chargebee"
+  ],
+  "category": "finance",
+  "tags": [
+    "billing",
+    "invoicing",
+    "payments",
+    "finance",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in Chennai in 2011 by Krish Subramanian, Rajaraman Santhanam, KP Saravanan, and Thiyagarajan T.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "insight-chargebee"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2011,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "chargebee-home",
+      "url": "https://www.chargebee.com/",
+      "publisher": "Chargebee",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Chargebee website detailing subscription billing, usage metering, and monetization."
+    },
+    {
+      "id": "insight-chargebee",
+      "url": "https://www.insightpartners.com/portfolio/chargebee/",
+      "publisher": "Insight Partners",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Investor portfolio page documenting Chargebee."
+    }
+  ]
+}

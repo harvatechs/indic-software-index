@@ -1,0 +1,78 @@
+{
+  "id": "clear",
+  "name": "Clear",
+  "aliases": [
+    "ClearTax",
+    "ClearGST"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.clear.in/",
+  "summary": "Enterprise tax and financial compliance platform covering GST returns, IRN e-invoicing, e-way bills, TDS, and income tax filing.",
+  "builder_ids": [
+    "clear"
+  ],
+  "category": "finance",
+  "tags": [
+    "gst",
+    "invoicing",
+    "accounting",
+    "finance",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2011 by Archit Gupta with core engineering and headquarters in Bengaluru.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "yc-cleartax"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "previous_names": [
+    "ClearTax"
+  ],
+  "release_year": 2011,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "clear-home",
+      "url": "https://www.clear.in/",
+      "publisher": "Clear",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Clear platform covering GST, e-invoicing, e-way bills, and enterprise compliance."
+    },
+    {
+      "id": "yc-cleartax",
+      "url": "https://www.ycombinator.com/companies/cleartax",
+      "publisher": "Y Combinator",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity",
+        "function",
+        "history"
+      ],
+      "note": "Confirms Clear (formerly ClearTax) operates from Bengaluru, India."
+    }
+  ]
+}

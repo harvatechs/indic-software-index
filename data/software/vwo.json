@@ -1,0 +1,71 @@
+{
+  "id": "vwo",
+  "name": "VWO",
+  "aliases": [
+    "Visual Website Optimizer"
+  ],
+  "kind": "web-service",
+  "homepage": "https://wingify.com/",
+  "summary": "Digital experimentation, A/B testing, feature flagging, and behavioral analytics platform built by Wingify.",
+  "builder_ids": [
+    "wingify"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "testing",
+    "analytics",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created in 2009 by Paras Chopra and developed by New Delhi-headquartered Wingify.",
+    "location": "New Delhi, Delhi",
+    "source_ids": [
+      "wingify-about",
+      "wingify-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2009,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "wingify-home",
+      "url": "https://wingify.com/",
+      "publisher": "Wingify",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official VWO / Wingify product homepage covering experimentation and conversion optimization."
+    },
+    {
+      "id": "wingify-about",
+      "url": "https://wingify.com/company/about-us/",
+      "publisher": "Wingify",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "history"
+      ],
+      "note": "Company history documenting Wingify's founding in New Delhi."
+    }
+  ]
+}

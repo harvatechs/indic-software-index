@@ -1,0 +1,68 @@
+{
+  "id": "zoho-campaigns",
+  "name": "Zoho Campaigns",
+  "aliases": [],
+  "kind": "web-service",
+  "homepage": "https://www.zoho.com/campaigns/",
+  "summary": "Email and omnichannel marketing automation platform for newsletters, drip workflows, SMS, and WhatsApp campaigns.",
+  "builder_ids": [
+    "zoho"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "email",
+    "newsletter",
+    "automation",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Developed by Chennai-headquartered Zoho Corporation.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "wiki-zoho"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "zoho-campaigns-home",
+      "url": "https://www.zoho.com/campaigns/",
+      "publisher": "Zoho Corporation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Zoho Campaigns product page covering email, SMS, and workflow automation."
+    },
+    {
+      "id": "wiki-zoho",
+      "url": "https://en.wikipedia.org/wiki/Zoho_Corporation",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Zoho Corporation's Chennai headquarters and Indian engineering roots."
+    }
+  ]
+}

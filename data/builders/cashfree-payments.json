@@ -1,0 +1,37 @@
+{
+  "id": "cashfree-payments",
+  "name": "Cashfree Payments",
+  "kind": "company",
+  "aliases": [
+    "Cashfree"
+  ],
+  "homepage": "https://www.cashfree.com/",
+  "summary": "Bengaluru-headquartered payment gateway, payouts, and API banking company founded in 2015.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "cashfree-home",
+      "url": "https://www.cashfree.com/",
+      "publisher": "Cashfree Payments",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Cashfree Payments homepage."
+    },
+    {
+      "id": "yc-cashfree",
+      "url": "https://www.ycombinator.com/companies/cashfree-payments",
+      "publisher": "Y Combinator",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Y Combinator company profile confirming Cashfree Payments is headquartered in Bengaluru, India."
+    }
+  ]
+}

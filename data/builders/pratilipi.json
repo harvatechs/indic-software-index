@@ -1,0 +1,37 @@
+{
+  "id": "pratilipi",
+  "name": "Pratilipi",
+  "kind": "company",
+  "aliases": [
+    "Nasadiya Technologies"
+  ],
+  "homepage": "https://www.pratilipi.com/",
+  "summary": "Bengaluru-headquartered digital storytelling and self-publishing company supporting 12 Indian languages.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "pratilipi-home",
+      "url": "https://www.pratilipi.com/",
+      "publisher": "Pratilipi",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity"
+      ],
+      "note": "Official Pratilipi platform homepage."
+    },
+    {
+      "id": "wiki-pratilipi",
+      "url": "https://en.wikipedia.org/wiki/Pratilipi",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Documents Pratilipi as a Bengaluru-headquartered self-publishing platform across 12 languages."
+    }
+  ]
+}

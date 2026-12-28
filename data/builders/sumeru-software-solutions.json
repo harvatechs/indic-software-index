@@ -1,0 +1,26 @@
+{
+  "id": "sumeru-software-solutions",
+  "name": "Sumeru Software Solutions",
+  "kind": "company",
+  "aliases": [
+    "Sumeru"
+  ],
+  "homepage": "https://sumeru.com/",
+  "summary": "Bengaluru-headquartered IT and software engineering company founded in 2000 that developed the Elyments app.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "sumeru-home",
+      "url": "https://sumeru.com/",
+      "publisher": "Sumeru Software Solutions",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official Sumeru website."
+    }
+  ]
+}

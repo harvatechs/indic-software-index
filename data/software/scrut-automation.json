@@ -1,0 +1,72 @@
+{
+  "id": "scrut-automation",
+  "name": "Scrut Automation",
+  "aliases": [
+    "Scrut"
+  ],
+  "kind": "web-service",
+  "homepage": "https://www.scrut.io/",
+  "summary": "AI-powered GRC and compliance automation platform for SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS, and India's DPDP Act.",
+  "builder_ids": [
+    "scrut-automation"
+  ],
+  "category": "security",
+  "tags": [
+    "security",
+    "automation",
+    "saas",
+    "enterprise"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in 2021 by Aayush Ghosh Choudhury, Jayesh Gadewar, and Kush Kaushik with core engineering in Bengaluru.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "scrut-about",
+      "scrut-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2021,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "scrut-home",
+      "url": "https://www.scrut.io/",
+      "publisher": "Scrut Automation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "license"
+      ],
+      "note": "Official Scrut Automation product site covering continuous control monitoring and GRC workflows."
+    },
+    {
+      "id": "scrut-about",
+      "url": "https://www.scrut.io/company/about-us",
+      "publisher": "Scrut Automation",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "Official company story page detailing Scrut Automation's founding team and mission."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "oh-mynaa",
+  "name": "Oh Mynaa",
+  "aliases": [
+    "OhMynaa",
+    "IndianFriends"
+  ],
+  "kind": "platform",
+  "homepage": "https://ohmynaa.com/",
+  "summary": "Microblogging and community platform organized by place and topic, with posts, Spaces, Communities, Jobs, Reads, Haat, Marketplace, Launches, and Games in 13 languages.",
+  "builder_ids": [
+    "oh-mynaa"
+  ],
+  "category": "communication",
+  "tags": [
+    "social-media",
+    "messaging",
+    "indic-languages",
+    "privacy"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Created for Indians worldwide as a microblogging alternative to X/Twitter; formerly known as IndianFriends (contact hello@indianfriends.site).",
+    "source_ids": [
+      "ohmynaa-about",
+      "ohmynaa-home"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "ta",
+    "mr",
+    "kn",
+    "or",
+    "bn",
+    "gu",
+    "ml",
+    "pa",
+    "as",
+    "ur"
+  ],
+  "previous_names": [
+    "IndianFriends"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "ohmynaa-home",
+      "url": "https://ohmynaa.com/",
+      "publisher": "Oh Mynaa",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Oh Mynaa web platform."
+    },
+    {
+      "id": "ohmynaa-about",
+      "url": "https://ohmynaa.com/about",
+      "publisher": "Oh Mynaa",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "history"
+      ],
+      "note": "Official About Oh Mynaa page documenting place/topic organization, 13 Indian languages, founding members, and hello@indianfriends.site."
+    }
+  ]
+}

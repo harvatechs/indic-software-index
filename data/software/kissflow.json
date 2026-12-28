@@ -1,0 +1,73 @@
+{
+  "id": "kissflow",
+  "name": "Kissflow",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://kissflow.com/",
+  "summary": "Low-code and no-code workflow automation and enterprise application platform for internal operations, approvals, and process governance.",
+  "builder_ids": [
+    "kissflow"
+  ],
+  "category": "enterprise",
+  "tags": [
+    "low-code",
+    "automation",
+    "enterprise",
+    "saas"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded in Chennai in 2003 as OrangeScape Technologies by Suresh Sambandam; Kissflow launched in 2012.",
+    "location": "Chennai, Tamil Nadu",
+    "source_ids": [
+      "kissflow-home",
+      "kissflow-wiki"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "android",
+    "ios",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "release_year": 2012,
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "kissflow-home",
+      "url": "https://kissflow.com/",
+      "publisher": "Kissflow",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official Kissflow product site covering low-code workflows, AI builders, and enterprise governance."
+    },
+    {
+      "id": "kissflow-wiki",
+      "url": "https://en.wikipedia.org/wiki/OrangeScape",
+      "publisher": "Wikipedia",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "history"
+      ],
+      "note": "Documents OrangeScape/Kissflow's founding in Chennai in 2003 and launch of Kissflow in 2012."
+    }
+  ]
+}

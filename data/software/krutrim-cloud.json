@@ -1,0 +1,72 @@
+{
+  "id": "krutrim-cloud",
+  "name": "Krutrim Cloud",
+  "aliases": [
+    "Krutrim AI Cloud"
+  ],
+  "kind": "platform",
+  "homepage": "https://www.olakrutrim.com/",
+  "summary": "AI cloud platform offering Indian-hosted GPU and CPU compute, storage, networking, and APIs for Indian-language and frontier AI models.",
+  "builder_ids": [
+    "krutrim"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "ai",
+    "indic-languages",
+    "developer-platform",
+    "cloud-storage"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Built by Bengaluru-based Krutrim (Ola group) with Indian data centers and INR billing.",
+    "location": "Bengaluru, Karnataka",
+    "source_ids": [
+      "krutrim-home",
+      "scaler"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "krutrim-home",
+      "url": "https://www.olakrutrim.com/",
+      "publisher": "Krutrim",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "status",
+        "origin",
+        "license"
+      ],
+      "note": "Official Krutrim Cloud site covering GPU/CPU compute, AI Studio, storage, and Indian-language APIs."
+    },
+    {
+      "id": "scaler",
+      "url": "https://www.scaler.com/topics/indian-llms-sarvam-krutrim-bharatgen/",
+      "publisher": "Scaler",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin"
+      ],
+      "note": "Confirms Krutrim is an Indian AI company building sovereign AI infrastructure and models."
+    }
+  ]
+}

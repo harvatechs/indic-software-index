@@ -1,0 +1,70 @@
+{
+  "id": "scikiq",
+  "name": "SCIKIQ",
+  "aliases": [],
+  "kind": "platform",
+  "homepage": "https://scikiq.com/",
+  "summary": "No-code, AI-native enterprise data lakehouse, data hub, and governance platform for unifying siloed enterprise data.",
+  "builder_ids": [
+    "scikiq"
+  ],
+  "category": "cloud-data",
+  "tags": [
+    "ai",
+    "enterprise",
+    "analytics",
+    "data-quality"
+  ],
+  "status": "available",
+  "origin": {
+    "basis": "created-in-india",
+    "note": "Founded and developed in Gurugram, Haryana by Gaurav Shinh and Rohit Kumar.",
+    "location": "Gurugram, Haryana",
+    "source_ids": [
+      "scikiq-home",
+      "indiaai"
+    ]
+  },
+  "access": {
+    "code": "proprietary",
+    "weights": "not-applicable",
+    "license": null
+  },
+  "platforms": [
+    "web",
+    "api"
+  ],
+  "languages": [
+    "en"
+  ],
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "scikiq-home",
+      "url": "https://scikiq.com/",
+      "publisher": "SCIKIQ",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "function",
+        "origin",
+        "status",
+        "license"
+      ],
+      "note": "Official SCIKIQ platform site covering data lakehouse, data fabric, governance, and AI readiness."
+    },
+    {
+      "id": "indiaai",
+      "url": "https://indiaai.gov.in/",
+      "publisher": "IndiaAI",
+      "type": "secondary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "origin",
+        "identity"
+      ],
+      "note": "IndiaAI ecosystem portal listing SCIKIQ among Indian enterprise AI data platforms."
+    }
+  ]
+}

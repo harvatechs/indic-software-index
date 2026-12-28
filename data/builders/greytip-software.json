@@ -1,0 +1,24 @@
+{
+  "id": "greytip-software",
+  "name": "Greytip Software",
+  "kind": "company",
+  "aliases": [],
+  "homepage": "https://www.greythr.com/",
+  "summary": "Bengaluru-headquartered HR software company founded in 1994 developing the greytHR HRMS and payroll platform.",
+  "location": "Bengaluru, Karnataka",
+  "reviewed_on": "2026-12-28",
+  "sources": [
+    {
+      "id": "greythr-home",
+      "url": "https://www.greythr.com/",
+      "publisher": "Greytip Software",
+      "type": "primary",
+      "checked_on": "2026-12-28",
+      "claims": [
+        "identity",
+        "origin"
+      ],
+      "note": "Official greytHR product site by Greytip Software."
+    }
+  ]
+}
